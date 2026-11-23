@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-24",
+  "items": [
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>\n                      The present study reports an upper central incisor (I\n                      <jats:sup>1</jats:sup>\n                      ) dated to approximately 20,000–21,000 years ago. This finding enriches our knowledge of hominin morphology during the Last Glacial Maximum (LGM) and helps construct the evolutionary sequence of\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>Homo sapiens</jats:italic>\n                      </jats:styled-content>\n                      (\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>H. sapiens</jats:italic>\n                      </jats:styled-content>\n                      ) over the past 40,000 years.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>\n                      We provide a detailed description of both metric and non‐metric traits of this incisor and conduct comparative analyses with the samples of mid‐Middle Pleistocene\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>H. erectus</jats:italic>\n                      </jats:styled-content>\n                      , Neanderthals, fossil\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>H. sapiens</jats:italic>\n                      </jats:styled-content>\n                      before and after the LGM, and recent\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>H. sapiens</jats:italic>\n                      </jats:styled-content>\n                      .\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      In addition to relatively primitive traits including a prominent lingual basal eminence and trace tuberculum dentale, the Shizitan incisor exhibits more derived traits, such as a flat labial surface and a relatively slender root. In terms of crown dimensions, it is more closely aligned with those of recent\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>H. sapiens</jats:italic>\n                      </jats:styled-content>\n                      from East Asia.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>\n                      The mosaic of primitive and derived traits of the Shizitan incisor may indicate a gradual evolution of dental traits in East Asia over the past 40,000 years. In particular, the emergence of derived traits such as the flat labial surface at Shizitan suggests that traits commonly found in recent\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>H. sapiens</jats:italic>\n                      </jats:styled-content>\n                      began to appear during the Last Glacial Maximum (LGM). However, the absence of the double‐shoveling of incisors in the Shizitan and Dushan Cave populations suggests that population differentiation may not have emerged until the Holocene.\n                    </jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Song Xing",
+        "Yanhua Song",
+        "Zhiqi Su",
+        "Zhiqi Su, Yanhua Song, Song Xing"
+      ],
+      "doi": "10.1002/ajpa.70402",
+      "id": "doi:10.1002/ajpa.70402",
+      "publication_date": "2026-11-22",
+      "sources": [
+        "crossref",
+        "openalex",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《中国北方柿子滩晚更新世古人类牙齿》：该研究报道了一枚距今约2万至2.1万年的上颌中门齿，通过形态测量与对比分析，将其与中更新世直立人、尼安德特人及末次冰期前后化石智人标本进行比较，发现其兼具原始与衍生特征，为理解东亚过去4万年间牙齿特征的渐变演化及现代智人特征在末次盛冰期开始出现提供了新证据。",
+      "title": "Late Pleistocene Hominin Tooth From Shizitan, Northern China",
+      "topics": [
+        "hominin",
+        "Middle Pleistocene",
+        "Neanderthal"
+      ],
+      "url": "https://doi.org/10.1002/ajpa.70402",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Poster presented at the 2026 ESHE meeting (Burgos, Spain)",
+      "authors": [
+        "Lucía López‐Polín",
+        "Andrea Díaz-Cortés",
+        "Luisa Straulino",
+        "Noé Valtierra"
+      ],
+      "doi": "",
+      "id": "openalex:w7236554201",
+      "publication_date": "2026-09-17",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《从过去到未来：西班牙阿塔普埃尔卡山脉格兰多利纳遗址先驱人保护方法的演变》：该研究梳理格兰多利纳遗址先驱人化石保护方法的演进，值得关注旧石器时代人类遗存保护与遗址管理的研究者阅读。",
+      "title": "From past to future: evolving conservation methods for Homo antecessor from Gran Dolina site (Sierra de Atapuerca, Spain)",
+      "topics": [
+        "Atapuerca",
+        "Gran Dolina",
+        "Homo antecessor"
+      ],
+      "url": "https://hdl.handle.net/2072/494995",
+      "venue": "RECERCAT (Consorci de Serveis Universitaris de Catalunya)",
+      "work_type": "conference-paper"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "A. Reiß",
+        "A. Vött",
+        "H. Hadler",
+        "S. Fiedler",
+        "S. Scherer",
+        "U. Schmölcke"
+      ],
+      "doi": "10.1016/j.qeh.2026.100129",
+      "id": "doi:10.1016/j.qeh.2026.100129",
+      "publication_date": "2026-11-23",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《中世纪土地利用重建的双生物标志物工具包测试：德国北弗里斯兰公元1362年前海岸表层沉积物中的正构烷烃与粪便脂质生物标志物》：该研究检验正构烷烃与粪便脂质生物标志物这一双标志物工具包在中世纪土地利用重建中的适用性，值得关注其方法设计与案例价值。",
+      "title": "Testing a dual-biomarker toolkit for medieval land use reconstruction: n-alkanes and faecal lipid biomarkers in a pre-1362 AD coastal surface sediment of North Frisia (Germany)",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.qeh.2026.100129",
+      "venue": "Quaternary Environments and Humans",
+      "work_type": "journal_article"
+    }
+  ],
+  "schema_version": 1
+}
