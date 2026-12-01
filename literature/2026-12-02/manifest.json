@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2f4e87280e6a4b797429822cde707a7c17ee289fa7cb771900482a2cc5450d69",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《反思简单预制石核技术：对格兰多利纳TD10.2野牛层中更新世石核的高分辨率体积研究》：该研究以高分辨率体积分析考察西班牙格兰多利纳遗址中更新世石核，重新审视简单预制石核技术的认识，适合关注旧石器技术演变与中更新世石器工业的读者。",
+      "title": "Rethinking simple prepared core technologies: A high-resolution volumetric study of Middle Pleistocene cores from the Gran Dolina TD10. 2 Bison Bed (Sierra de ...",
+      "topics": [
+        "Gran Dolina",
+        "Middle Pleistocene"
+      ],
+      "url": "https://www.sciencedirect.com/science/article/pii/S0047248426001156",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:64ef124a7a7485cb05e58c1da30846f3ab9c0e77e2422c6b9bede307d1c3df9a",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《质谱动物考古学揭示塞瑟尔斯岩洞与舒勒洛赫一号岩厦的物种多样性与晚期尼安德特人生计》：该研究运用ZooMS方法分析两处遗址，呈现物种多样性及晚期尼安德特人的生计状况，可供关注尼安德特人、动物考古与生计研究的读者参考。",
+      "title": "Zooarchaeology by Mass Spectrometry (ZooMS) highlights species diversity and late Neanderthal subsistence at Sesselfelsgrotte and Abri I am Schulerloch (Lower ...",
+      "topics": [
+        "Neanderthal",
+        "subsistence",
+        "zooarchaeology"
+      ],
+      "url": "https://www.sciencedirect.com/science/article/pii/S1040618226004519",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "Forensic taphonomy, the discipline that studies the decomposition and postmortem alteration processes of human remains, finds in the tropical Cuban context a particularly challenging environment for forensic interpretation. The interaction of high temperatures, persistent humidity, intense solar radiation, biologically active soils, diverse scavenger and decomposer communities accelerates the degradation of bodies and alters human remains and associated evidence. For the forensic investigator, correctly interpreting these traces means reconstructing the postmortem history of the remains, overcoming the obstacles that the island’s unique environment presents in estimating the postmortem interval, and identifying the victim. This chapter explores the main taphonomic agents and processes at work in the Cuban archipelago, highlighting the need for local models that refine expert practice, based on cases handled in this century.",
+      "authors": [
+        "Dodany Machado Mendoza",
+        "Yoel Monzón González"
+      ],
+      "doi": "10.5772/intechopen.1018875",
+      "id": "doi:10.5772/intechopen.1018875",
+      "publication_date": "2026-11-22",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《热带环境中的法医埋藏学：古巴经验》：该研究探讨高温、持续潮湿、强烈日照、生物活性土壤及多样食腐与分解生物群落如何加速遗体降解并改变遗骸与关联证据，进而影响死亡时间推断与身份识别，并基于本世纪案例强调建立本地化模型的必要性，适合关注法医埋藏学与环境差异的研究者阅读。",
+      "title": "Forensic Taphonomy in Tropical Context: Cuban’s Experiences",
+      "topics": [
+        "taphonomy"
+      ],
+      "url": "https://doi.org/10.5772/intechopen.1018875",
+      "venue": "IntechOpen eBooks",
+      "work_type": "book-chapter"
+    },
+    {
+      "abstract": "This work presents the LSED (Late Stage Energy-Driven / Limit-Stress Driven Evolution) framework — a unified physical theory of cognitive transition, longevity, and information conservation. Drawing on non-equilibrium phase transitions, the framework proposes that the emergence of Homo sapiens and the cognitive revolution of the Late Pleistocene can be understood as a quench-driven phase transition governed by a dual-parameter criterion: r>1 (stress intensity exceeding the critical threshold) and τ≪1 (environmental switching rate far exceeding the system's relaxation rate). The framework is built on six foundational ordinances, anchored by the Time-Dependent Ginzburg-Landau (TDGL) equation, Kibble-Zurek (KZ) scaling, and the Directed Percolation (DP) universality class. A standardized quench intensity Qstd is defined and calibrated against Pleistocene climatic records, identifying the MIS 6→5 termination window (∼130 ka) as the strongest recorded quench event, with Qstd=15.2 exceeding the critical threshold Qc=15, and τ≈0.17. The framework extends across quantum systems (as the mother theory), earthquake nucleation, AI emergence, ecosystem transitions, and social dynamics, unified by a common mathematical skeleton. Sixteen explicitly falsifiable predictions (P1–P16) are presented, each with quantitative falsification criteria and a self-destruct clause (Ordinance 5). A molecular triple-lock criterion (AMBN A253G, FOXP2 regulatory networks, OXTR/AVPR1A) defines the Energy-Information Network (EIN) state, distinguishing Homo sapiens from Neanderthals and Denisovans. The final chapter extends the framework to longevity thermodynamics, deriving Lmax∼Qmet/S˙acc and information conservation Itotal=Ilocked+Iν=const, concluding that consciousness cannot migrate across substrates and that death is the settlement of the energy account. Appendix OOA establishes a mandatory academic protocol for the Out-of-Africa paradigm, shifting the burden of proof from \"prove East Asian origins\" to \"refute LSED through physical rules.\"",
+      "authors": [
+        "Jing Zhang"
+      ],
+      "doi": "10.5281/zenodo.21926145",
+      "id": "doi:10.5281/zenodo.21926145",
+      "publication_date": "2026-08-15",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《“LSED”自然天道法则》：该文提出LSED框架，以非平衡相变、TDGL方程、Kibble-Zurek标度和有向渗流普适类为基础，将智人出现与晚更新世认知革命解释为淬火驱动的相变，并给出16项可证伪预测及区分智人与尼安德特人、丹尼索瓦人的分子三重锁判据，值得关注其跨量子系统、地震成核、AI涌现等领域的统一数学骨架及可检验性。",
+      "title": "\"LSED\" The Natural Heavenly Dao Code",
+      "topics": [
+        "Denisovan",
+        "Neanderthal"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.21926145",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:0e2b4cdb7c9b9555ea521c091156c43a92a9acd9fa22348d9ac612300e81bab7",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《伊比利亚半岛东部一处新的早更新世喀斯特遗址群的年代学与古生态学：以Els Saldonets（Vilanova d'Alcolea）为例》：该研究对伊比利亚半岛东部新发现的早更新世喀斯特遗址群进行年代学与古生态学分析，以Els Saldonets为案例，值得关注早期人类演化与古环境背景的读者阅读。",
+      "title": "Chronology and paleoecology of a new Early Pleistocene karstic site complex in the eastern Iberian Peninsula: The case of Els Saldonets (Vilanova d'Alcolea ...",
+      "topics": [],
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031018226008503",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2c8ac129be0962543074414fd90d3186949f457cf96f449c59e7bbd4eb53e255",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《黑曜石交换的复杂网络》：该研究以复杂网络视角考察黑曜石交换，值得关注其如何用网络方法呈现交换关系与结构。",
+      "title": "Complex Networks of Obsidian Exchange",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.google.com/books%3Fhl%3Dzh-CN%26lr%3D%26id%3DI90zEgAAQBAJ%26oi%3Dfnd%26pg%3DPA329%26ots%3DDvN_FQh2iM%26sig%3Di-nnYJOBpMYWGKr5OIxbhrByKAA&hl=zh-CN&sa=X&d=3440126792779935530&ei=amkOa-3uLNLA6rQPzJim2Aw&scisig=AIL1Nv6YCiA6snWKUn8g3ZFC6Ab-&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AIL1Nv5v5_hCrcExK_8R77-fRVjo&html=&pos=7&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:b5e8b648f4972544172e1cd88fab117918e52343bf9a50185df217ab5b0cf84b",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《新石器时代狩猎采集者合葬仪式中的遗传亲缘关系》：该研究探讨遗传亲缘关系在新石器时代狩猎采集者合葬仪式中的作用，值得关注其如何从遗传角度揭示合葬行为与亲缘联系。",
+      "title": "Genetic relatedness mattered in the co-burial ritual of Neolithic hunter–gatherers Tiina Maria Mattila1, 3, Magdalena Fraser1, Julian Koelman1, Maja Krzewińska4, 5 ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://oulurepo.oulu.fi/server/api/core/bitstreams/fd518482-238d-4fb4-899c-1dd0cf9a6b23/content&hl=zh-CN&sa=X&d=16637185091800552766&ei=amkOa-3uLNLA6rQPzJim2Aw&scisig=AIL1Nv6QuAocQij8gkvAVfxipyxv&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AIL1Nv5v5_hCrcExK_8R77-fRVjo&html=&pos=2&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:0e5a0f1b3ef5fe059727b4c6957b26558b63cfb81fcd3f0d716ecca3081e93fa",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《重新审视克拉西斯河主遗址晚更新世人类额骨的个体发育状态》：该研究围绕克拉西斯河主遗址出土的晚更新世人类额骨，重新考察其个体发育状态，值得关注旧石器时代人类化石个体发育与分类问题的读者阅读。",
+      "title": "Revisiting the ontogenetic status of the Late Pleistocene human frontal bone from Klasies River Main Site",
+      "topics": [],
+      "url": "https://anatomypubs.onlinelibrary.wiley.com/doi/abs/10.1002/ar.70402",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:d9fd2092850d25e604b3963b85f48310e81082480704d9116357b078584d6b62",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《直接来自马嘴：用于研究马饮食及其……的高分辨率替代指标》：该文探讨利用高分辨率替代指标研究马饮食，方法具体且对相关领域研究有参考价值，值得阅读。",
+      "title": "Straight from the horse's mouth: High-resolution proxies for the study of horse diet and its",
+      "topics": [],
+      "url": "https://repositori.urv.cat/fourrepo/rest/audit/digitalobjects/DS?objectId=imarina%3A6389341&label=Straight+from+the+horse%27s+mouth%3A+High-resolution+proxies+for+the+study+of+horse+diet+and+its+relation+to+the+seasonal+occupation+patterns+at+Divnogor%27ye+9+%28Middle+Don%2C+Central+Russia%29&lang=ca&datastreamId=DocumentPrincipal&mime=application%2Fpdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:a79b49bd9b131949f3f273833eea8fcc1dc30c8866709590edca09815f5feb64",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《盈余、稀缺与社会复杂性：希腊新石器时代与青铜时代研究》：该论文探讨希腊新石器时代与青铜时代盈余与稀缺如何关联社会复杂性，值得关注其对该地区社会演变的分析。",
+      "title": "Surplus, Scarcity and Social Complexity in the Neolithic and Bronze Age of Greece",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.google.com/books%3Fhl%3Dzh-CN%26lr%3D%26id%3Dh-8zEgAAQBAJ%26oi%3Dfnd%26pg%3DPA1%26ots%3DKzoBRrKJyM%26sig%3DkB4Ms7KZfAGhSpMUxoAlzhK-O8U&hl=zh-CN&sa=X&d=16048129290547697058&ei=a2kOa4qBB8-NieoPx9rzyAs&scisig=AIL1Nv6J2lr4jMNdCLfZ7nV20B3-&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AIL1Nv6dQC8TKJSa2ezRDYmsx_xF&html=&pos=1&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:0d92a191c42303bdb32a21e666a9ecdc130424f35d739b8dd16b90e86e790f41",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《考塔普莱考古遗址（晚更新世至早全新世）的石制品组合：狩猎采集者技术行为的变异性》：该研究分析该遗址石制品组合，探讨晚更新世至早全新世狩猎采集者技术行为的变异性，可供关注东南亚史前石器技术与狩猎采集者行为的研究者参考。",
+      "title": "The Lithic Assemblage of the Khao Ta Plai Archaeological Site (Late Pleistocene-Early Holocene): Variability of the Technical Behaviours of the Hunter-Gatherer ...",
+      "topics": [],
+      "url": "https://hal.science/hal-05868979/",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
