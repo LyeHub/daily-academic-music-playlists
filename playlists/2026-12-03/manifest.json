@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "artists": [
+        "King Gizzard & the Lizard Wizard"
+      ],
+      "release_date": "2026-12-04",
+      "release_type": "album",
+      "title": "Entropy"
+    },
+    {
+      "artists": [
+        "Acidgvrl",
+        "iilith",
+        "XoXPoppi",
+        "xôx"
+      ],
+      "release_date": "2026-12-03",
+      "release_type": "single",
+      "title": "Genocide"
+    },
+    {
+      "artists": [
+        "rum 8"
+      ],
+      "release_date": "2026-12-02",
+      "release_type": "album",
+      "title": "Dundrande delirium, Vol 3"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-03",
+  "schema_version": 1
+}

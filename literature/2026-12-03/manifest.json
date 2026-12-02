@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Morphological diversity and taxonomy of Late Middle Pleistocene hominins in East Asia remain controversial. This study presents the first systematic comparative analysis of four mandibles from this period—Hualongdong 6, Xiahe 1, Penghu 1 and Xujiayao 14—using multivariate non-metric traits and three-dimensional geometric morphometrics. These specimens are compared with Pleistocene archaic Homo and modern human samples from Asia, Europe and Africa to clarify their morphological affinities and evolutionary relationships. Results reveal two distinct morphotypes. Hualongdong 6 exhibits a mosaic pattern, combining primitive traits with incipient modern-like symphyseal features. After accounting for ontogenetic effects, this configuration suggests a potential transitional role towards Homo sapiens. By contrast, Xiahe 1 and Penghu 1 (and Xujiayao 14) are characterized by a low, robust corpus, primitive symphysis and a ramus with some Neanderthal-like features. Notably, while Xiahe 1 and Penghu 1 have been molecularly identified as Denisovans, their mandibular morphology lacks clear autapomorphic traits or unique combinations distinguishing them as a separate morphotaxon. These findings highlight morphological diversity in East Asian Late Middle Pleistocene hominins and underscore the challenge of reconciling molecular taxa with fossil morphotypes, emphasizing the need for integrated approaches in human evolutionary studies.</jats:p>",
+      "authors": [
+        "Chun-Hsiang Chang",
+        "Letian He",
+        "Wu Liu",
+        "Xiujie Wu",
+        "Yousuke Kaifu"
+      ],
+      "doi": "10.1098/rspb.2026.1954",
+      "id": "doi:10.1098/rspb.2026.1954",
+      "publication_date": "2026-12-02",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《东亚晚中更新世古人类下颌骨：形态多样性及其对丹尼索瓦人的启示》：研究对华龙洞6号、夏河1号、澎湖1号和许家窑14号四件下颌骨进行多变量非度量特征与三维几何形态测量比较，识别出两种形态类型，并指出夏河1号和澎湖1号虽经分子鉴定为丹尼索瓦人，其下颌形态却缺乏可区分该分类群的独有特征，值得关注分子分类与化石形态分类如何协调。",
+      "title": "Late Middle Pleistocene hominin mandibles from East Asia: morphological diversity and implications for Denisovans",
+      "topics": [
+        "Denisovan",
+        "geometric morphometrics",
+        "hominin",
+        "Hualongdong",
+        "Middle Pleistocene",
+        "Neanderthal",
+        "Xujiayao"
+      ],
+      "url": "https://doi.org/10.1098/rspb.2026.1954",
+      "venue": "Proceedings of the Royal Society B: Biological Sciences",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Albert López-Bonet",
+        "Amanda Merino-Pelaz",
+        "Eudald Carbonell",
+        "Josep Vallverdú",
+        "Lila Warnitz",
+        "Lucía Cobo-Sánchez",
+        "M. Gema Chacón",
+        "Palmira Saladié"
+      ],
+      "doi": "10.1007/s41982-026-00283-0",
+      "id": "doi:10.1007/s41982-026-00283-0",
+      "publication_date": "2026-12-02",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《更正：通过燃烧结构的空间组织识别阿布里罗马尼（西班牙巴塞罗那）旧石器时代中期的居住单元》：该文以阿布里罗马尼遗址燃烧结构的空间组织为线索识别旧石器时代中期居住单元，可供关注旧石器时代中期居住形态与遗址空间利用的研究者参考。",
+      "title": "Correction to: Identifying Middle Paleolithic Residential Units Through the Spatial Organization of Combustion Structures at Abric Romaní (Barcelona, Spain)",
+      "topics": [
+        "Middle Paleolithic"
+      ],
+      "url": "https://doi.org/10.1007/s41982-026-00283-0",
+      "venue": "Journal of Paleolithic Archaeology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "The development of agropastoral lifeways in northeastern South Africa formed part of the broader expansion of Bantu-speaking communities during the first millennium CE. While ceramic style has long provided the main framework for defining cultural phases and tracing population movements in southern Africa, faunal remains offer a complementary line of evidence for reconstructing aspects of subsistence. Yet, many Early Farming Communities (EFCs) assemblages are highly fragmented, with the uneven faunal representation across the region and the lack of directly dated faunal remains representing a major hurdle in understanding animal procurement and the timing of livestock introduction in the region. Here, we explore the potential of combining biomolecular methods for developing a more temporally resolved understanding of subsistence practices, using Zooarchaeology by Mass Spectrometry (ZooMS) to analyse 68 fragmentary faunal specimens from five EFC sites − Lebalelo, Lydenburg Heads, Doornkop, Langdraai and Riverside − in combination with direct radiocarbon dating of cattle from Riverside. The overall good collagen preservation, which enabled identification of 60% of the analysed specimens, was likely driven by the favourable burial conditions, suggesting wider applicability of the method to other sites. Both wild and domestic taxa were identified, supporting previous evidence on the persistence of hunting alongside agropastoral practices. Notably, no specimens were securely assigned to browsers despite EFCs' settlement preferences in river valleys and wooded environments. Although the small sample size prevents robust interpretations, we nonetheless propose tentative explanations for this pattern to be tested in future studies. Direct dates on ZooMS-identified cattle from Riverside highlight the importance of directly dating faunal remains to establish the chronology of livestock presence at EFC sites.",
+      "authors": [
+        "Alex Schoeman",
+        "Beatrice Demarchi",
+        "Cynthianne Debono Spiteri",
+        "Cynthianne Spiteri",
+        "Emanuele Grotto Maffiotti",
+        "Sarah Sandron"
+      ],
+      "doi": "10.1016/j.jasrep.2026.106218",
+      "id": "doi:10.1016/j.jasrep.2026.106218",
+      "publication_date": "2026-12-01",
+      "sources": [
+        "crossref",
+        "openalex",
+        "rss",
+        "rss:Journal of Archaeological Science: Reports"
+      ],
+      "summary": "《超越碎片：南非东北部早期铁器时代动物遗存中的生计信号》：该研究用质谱动物考古学分析五个早期农耕遗址的68件破碎动物遗骸，并结合直接碳十四测年，探讨家畜引入时间与狩猎并存的生计模式，值得关注其方法组合与初步发现。",
+      "title": "Beyond fragments: subsistence signals from Early Iron Age faunal remains in northeastern South Africa",
+      "topics": [
+        "subsistence",
+        "zooarchaeology"
+      ],
+      "url": "https://doi.org/10.1016/j.jasrep.2026.106218",
+      "venue": "Journal of Archaeological Science: Reports",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Southwestern Europe has long been seen as the exemplar of a glacial refugium where humans have continuously survived climatic challenges\n                    <jats:sup>1</jats:sup>\n                    . Consequently, the rich archaeological record of southwestern France is key to understanding European population dynamics in the Upper Palaeolithic. Here we present a genomic transect (23–13 thousand years (kyr)\n                    <jats:sc>bp</jats:sc>\n                    ) that shows the persistence of a Franco-Iberian glacial refugium legacy, but one that is punctuated by pulses of non-local ancestry. The earliest, Badegoulian\n                    <jats:sup>2</jats:sup>\n                    , genome contains unexpected Ancient North Eurasian ancestry of Siberian origin during the Last Glacial Maximum and separately provides the earliest evidence of Balko-Italian refugium ancestry. This three-way mix subsequently disappears. However, persistent Franco-Iberian ancestry is later perturbed by two separate influxes of Balko-Italian ancestry, each of which coincides with climate upturns—one during the Middle Magdalenian (around 19.2 kyr\n                    <jats:sc>bp</jats:sc>\n                    ) and another at around 14.2 kyr\n                    <jats:sc>bp</jats:sc>\n                    that was part of a major population turnover at the end of the Upper Palaeolithic. These transient admixtures speak to the long-distance connectivity but ultimate fragility of human populations in glacial Europe. A higher level of Neanderthal ancestry persists in genomes with Franco-Iberian ancestry, suggesting that this refugium avoided a dilution of archaic heritage that affected other ancient Eurasian populations.\n                  </jats:p>",
+      "authors": [
+        "Andrea Manica",
+        "Daniel G. Bradley",
+        "Emilia Huerta-Sanchez",
+        "Emily M. Breslin",
+        "Francesco d’Errico",
+        "Lara M. Cassidy",
+        "Linda Ongaro",
+        "Mathieu Langlais",
+        "Sylvain Ducasse",
+        "Valeria Mattiangeli",
+        "William E. Banks"
+      ],
+      "doi": "10.1038/s41586-026-11193-0",
+      "id": "doi:10.1038/s41586-026-11193-0",
+      "publication_date": "2026-12-02",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Nature"
+      ],
+      "summary": "《冰川期西欧的动态基因组史前史》：该研究基于距今2.3万至1.3万年的基因组横断面，揭示法伊比利亚冰川避难所遗产的延续及其被多次外来血统流入打断的过程，包括末次盛冰期巴德古利安基因组中源自西伯利亚的古北欧亚血统与巴尔科意大利避难所血统的最早证据，以及两次与气候转暖重合的巴尔科意大利血统流入；值得关注的是，具有法伊比利亚血统的基因组保留更高水平的尼安德特人血…",
+      "title": "The dynamic genomic prehistory of glacial western Europe",
+      "topics": [
+        "Neanderthal"
+      ],
+      "url": "https://doi.org/10.1038/s41586-026-11193-0",
+      "venue": "Nature",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "The application of artificial intelligence in taxonomy and paleontology has seen recent growth, yet it remains limited, largely due to small datasets that constrain conventional machine learning approaches. This challenge is particularly acute for the taxonomic classification of volumetric computed tomography (CT) data, where the number of available scanned specimens is often low. Here, we present a 2.5D deep learning framework that leverages the inherent structure of CT data to increase effective training set size, allowing more reliable classification from limited material. Using CT scans of Middle Jurassic microvertebrate teeth, we generate augmented training data by combining adjacent slices into three-channel 2.5D images, enabling the use of established 2D convolutional neural networks with transfer learning. The model is evaluated at two taxonomic resolutions (four-class and ten class) and at both slice and specimen levels. Results demonstrate strong classification performance, with accuracy reaching 0.917 and macro F1-score 0.814 for the four-class model at the specimen level. Aggregation of slice level predictions significantly improves performance across all classes, particularly for underrepresented taxa, indicating that diagnostic morphological signal is unevenly distributed within specimens but can be effectively recovered through integration. These findings demonstrate that 2.5D approaches provide a computationally efficient and scalable alternative to fully three dimensional models, while substantially increasing effective training dataset size without generating any new or synthetic data. More broadly, this study highlights the potential for AI to augment taxonomic workflows, while emphasizing that future advances will depend on the development of standardized, well-curated, and interoperable datasets.",
+      "authors": [
+        "Simon Wills",
+        "Sanson T. S. Poon"
+      ],
+      "doi": "10.5710/peapa/31.08.2026.578",
+      "id": "doi:10.5710/peapa/31.08.2026.578",
+      "publication_date": "2026-11-01",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《人工智能在古生物学中的应用：利用2.5D CT深度学习模型克服数据限制》：该研究针对CT扫描标本数量有限导致三维分类困难的问题，提出将相邻切片组合为三通道2.5D图像以扩充有效训练集，并用二维卷积神经网络结合迁移学习对中侏罗世微脊椎动物牙齿做四类和十类分类，标本层面四类模型准确率达0.917，切片预测聚合还能改善弱势类群表现，值得关注AI辅助分类流程的读…",
+      "title": "AI IN PALEONTOLOGY: OVERCOMING DATA CONSTRAINTS USING 2.5D CT DEEP LEARNING MODELS",
+      "topics": [
+        "牙齿图像自动鉴定"
+      ],
+      "url": "https://peapaleontologica.org.ar/index.php/peapa/article/view/578",
+      "venue": "Publicación Electrónica de la Asociación Paleontológica Argentina",
+      "work_type": "article"
+    },
+    {
+      "abstract": "Publication date: Available online 1 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Yutong Yao, Xiaobo Li, Chunli Zheng, Robert R. Reisz",
+      "authors": [
+        "Chunli Zheng",
+        "Robert R. Reisz",
+        "Xiaobo Li",
+        "Yutong Yao"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114396",
+      "id": "doi:10.1016/j.palaeo.2026.114396",
+      "publication_date": "2026-12-02",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《中国辽西早白垩世古湖泊沉积物的沉积分异及其对热河生物群古环境的启示》：该研究考察辽西早白垩世古湖泊沉积的沉积分异特征，并探讨其对热河生物群古环境的意义，可供关注热河生物群与古湖泊环境的研究者参考。",
+      "title": "Sedimentary differentiation of the Early Cretaceous paleolacustrine deposits in western Liaoning, China, and its implications for the paleoenvironment of the Jehol Biota",
+      "topics": [
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114396",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "This paper examines the evolution of language in the human lineage, assessing whether Neanderthals possessed linguistic abilities comparable to those of Homo sapiens and exploring the potential role of language and cumulative culture in the demographic and evolutionary divergence of the two lineages. It presents an interdisciplinary review of research on cultural evolution, social cognition, and theory of mind, integrating these perspectives with genetic, neuroanatomical, endocranial, osteological, auditory, and paleoecological evidence. Particular attention is given to the role of FOXP2 and corticostriatal circuits, brain organization associated with semantic control, the morphology of the hyoid bone and cochlea, the thoracic neural canal, and estimates of population size and vulnerability to climatic change. Overall, the evidence reviewed is consistent with Neanderthals having possessed speech and substantial linguistic capacities, although it does not establish whether their language was comparable in complexity to that of H. sapiens. The paper further proposes that differences in population size and social connectivity, together with opportunities for social learning and the cumulative transmission of innovations, may have influenced the cultural development and demographic expansion of both lineages, potentially contributing to their divergent evolutionary trajectories. Nevertheless, the scarcity and limited representativeness of the fossil record, the uncertainty surrounding functional inferences, and the genetic complexity of language preclude definitive conclusions. Accordingly, this paper should be understood as a provisional and exploratory framework intended not to settle the debate, but to integrate different lines of evidence, identify new research questions, and encourage further interdisciplinary investigation into the evolution of language and its role in hominin cultural development.",
+      "authors": [
+        "Sangue Shi"
+      ],
+      "doi": "10.5281/zenodo.24104631",
+      "id": "doi:10.5281/zenodo.24104631",
+      "publication_date": "2026-11-10",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《语言作为尼安德特人与智人的演化优势》：论文综合文化演化、社会认知与心理理论，结合基因、神经解剖、内颅、骨骼、听觉及古生态证据，评估尼安德特人是否具备与智人相当的语言能力，并探讨语言与累积文化在两者分化中的作用；适合关注人类语言演化与古人类学的读者了解这一跨学科探索框架。",
+      "title": "Language as an Evolutionary Advantage in Neanderthals and Sapiens",
+      "topics": [
+        "hominin",
+        "Neanderthal"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24104631",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "Publication date: Available online 2 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Wenjie Zhang, Rui Yang, Yangbo Lu, Hanyong Bao, Yuexin Li, Haotian Liu, Yi Shu, Sijun Chen",
+      "authors": [
+        "Hanyong Bao",
+        "Haotian Liu",
+        "Rui Yang",
+        "Sijun Chen",
+        "Wenjie Zhang",
+        "Yangbo Lu",
+        "Yi Shu",
+        "Yuexin Li"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114388",
+      "id": "doi:10.1016/j.palaeo.2026.114388",
+      "publication_date": "2026-12-02",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《轨道驱动的气候与环境变化控制湖相页岩体系岩相演化和有机质富集：来自中国四川盆地东部下侏罗统东岳庙段的启示》：该研究以四川盆地东部下侏罗统东岳庙段为例，探讨轨道尺度气候与环境变化如何控制湖相页岩体系的岩相演化与有机质富集，可供关注旋回地层学与页岩有机质富集机制的读者参考。",
+      "title": "Orbitally paced climate and environmental changes controlled lithofacies evolution and organic matter enrichment in lacustrine shale system: Insights from the Lower Jurassic Dongyuemiao Member, eastern Sichuan Basin, China",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114388",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 1 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Zhongping Lai, Zhiyong Yang, Yingjin Song",
+      "authors": [
+        "Yingjin Song",
+        "Zhiyong Yang",
+        "Zhongping Lai"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114399",
+      "id": "doi:10.1016/j.palaeo.2026.114399",
+      "publication_date": "2026-12-02",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《黄河下游平原埋藏硬黏土层研究综述：形成、年代、分布及其对轨道尺度气候与海平面变化的响应》：该文系统梳理了黄河下游平原埋藏硬黏土层的形成机制、年代框架与空间分布，并探讨其对轨道尺度气候和海平面变化的响应，可供关注第四纪地质与古环境演变的研究者参考。",
+      "title": "A review on buried hard clay horizons in lowland plains of the Yellow River: Formation, age, distribution, and responses to orbital-scale climate and sea-level change",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114399",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "The Anatomical Record, EarlyView.",
+      "authors": [],
+      "doi": "10.1002/ar.70405",
+      "id": "doi:10.1002/ar.70405",
+      "publication_date": "2026-12-01",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《蝙蝠鼻甲的功能性微解剖》更正：该文发表于《解剖学记录》，现发布更正信息，可供关注蝙蝠鼻甲功能形态研究的读者留意。",
+      "title": "Correction to “Functional microanatomy of nasal turbinals in bats”",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70405",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Rhynchosaurs were abundant components of many Triassic terrestrial ecosystems, with hyperodapedontine taxa being particularly well represented in the Late Triassic fossil record of southern Brazil. On the other hand, some rhynchosaur species remain poorly represented in these beds, such as\n                    <jats:italic>Teyumbaita sulcognathus</jats:italic>\n                    . This taxon is known from the Candelária Sequence of the Santa Maria Supersequence, but its stratigraphic distribution and taxonomic boundaries remain poorly understood. Here, we describe a new isolated right maxilla from the lower levels of the Placa site, municipality of Vale do Sol, Rio Grande do Sul, Brazil. The specimen is assigned to cf.\n                    <jats:italic>T. sulcognathus</jats:italic>\n                    based on the presence of two well‐developed longitudinal grooves that delimit three tooth‐bearing areas, lingual teeth, and a crest‐shaped morphology of the medial tooth‐bearing area. Comparative observations reveal substantial morphological variation among specimens currently referred to\n                    <jats:italic>T. sulcognathus</jats:italic>\n                    , particularly in the number and orientation of lingual teeth, number of tooth rows, and morphology of the tooth‐bearing areas. A phylogenetic analysis recovered the new specimen within a clade comprising only specimens of\n                    <jats:italic>T. sulcognathus</jats:italic>\n                    , as the sister taxon to the holotype. The occurrence of the new specimen in the lower levels of the Placa site, below strata yielding\n                    <jats:italic>Hyperodapedon</jats:italic>\n                    ‐like rhynchosaurs, represents an unusual stratigraphic occurrence for\n                    <jats:italic>T. sulcognathus</jats:italic>\n                    in the Candelária Sequence. This record reinforces a broader stratigraphical range for\n                    <jats:italic>T. sulcognathus</jats:italic>\n                    , although the possibility that multiple\n                    <jats:italic>Teyumbaita</jats:italic>\n                    ‐like taxa are currently included within the species cannot be excluded. Further sampling and comparative work are necessary to resolve these alternatives.\n                  </jats:p>",
+      "authors": [
+        "Fabiula P. de Bem",
+        "Jeung Hee Schiefelbein",
+        "Mariana Doering",
+        "Mariana Doering, Maurício S. Garcia, Jeung Hee Schiefelbein, Fabiula P. de Bem, Rodrigo T. Müller",
+        "Maurício S. Garcia",
+        "Rodrigo T. Müller"
+      ],
+      "doi": "10.1002/ar.70409",
+      "id": "doi:10.1002/ar.70409",
+      "publication_date": "2026-12-01",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《巴西南部晚三叠世喙头龙类Teyumbaita sulcognathus的新记录及其对种内变异的启示》：该研究描述了巴西普拉卡遗址下部层位一件新的右侧上颌骨标本，归入cf. T. sulcognathus，并通过比较揭示该种 specimens 在舌齿数目与方向、齿列数及齿 bearing 区形态上的显著变异，系统发育分析将新标本置于仅含该种种品的支系中作…",
+      "title": "New record of the rhynchosaur\n                    <i>Teyumbaita sulcognathus</i>\n                    from the late Triassic of southern Brazil, with implications for intraspecific variation",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70409",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    }
+  ],
+  "schema_version": 1
+}
