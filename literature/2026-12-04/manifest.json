@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "abstract": "The discovery of Lower Paleolithic stone tools on deep-sea islands such as Flores (approx. 1 million years old) and Crete (approx. 130,000–170,000 years old) presents a fundamental paradox in modern paleoanthropology. Throughout the Pleistocene, these islands were separated from the mainland by deep tectonic trenches (e.g., the Wallace Line and the Hellenic Trench), rendering land-bridge crossings geologically impossible. Established hypotheses—namely deliberate watercraft construction and accidental individual rafting on single logs—fail due to cognitive, physical, and population-biological constraints. This paper introduces the Forced Clan-Drift Theory (FCD), a universal, interdisciplinary model that explains island colonization without attributing advanced seafaring technologies to early hominins. FCD posits that large, resilient, and non-capsizable natural platforms made of intertwined riverine vegetation (such as papyrus or giant bamboo rhizome mats) served as passive oceanic vectors. Driven onto these floating structures by catastrophic events (e.g., massive monsoon floods or wildfires), entire hominin social groups (clans of 10 to 20 individuals) engaged in a collective, prosocial \"tend-and-befriend\" flight behavior. This collective displacement ensured the demographic viability of a founding population upon arrival. Furthermore, the paper solves the hydration paradox: early hominins extended their physiological survival window during the 5-to-7-day drift by systematically crushing and chewing the moisture-rich, sterile inner pith of the delta plants (\"squeezing\"), exploiting their existing ecological knowledge of river deltas. Upon arrival, the physical unidirectional nature of planetary currents and the lack of composite-tool technology trapped the groups in absolute isolation, inevitably triggering the well-documented evolutionary phenomenon of insular dwarfism (Homo floresiensis, Homo luzonensis). FCD provides a cohesive framework bridging hydrology, botany, behavioral biology, and prehistoric archaeology to resolve a decades-old evolutionary mystery. Chapter-by-Chapter Overview (Table of Contents & Summary) Foreword An evocative, philosophical introduction exploring the deep-time scale of human evolution. It reflects on the profound nature of early human migration and emphasizes how modern scientific inquiry allows us to reconstruct a definitive picture of these epic, ancient journeys across deep oceanic barriers. 1. Introduction and the Paradox of Island Colonization Introduces the core archaeological problem: the presence of ancient lithic industries on Wallacean islands and Crete. It outlines why deep-sea trenches could not be bypassed via low sea levels or seismic uplifts, creating a persistent biogeographical paradox. 2. Falsification of Established Theories 2.1 Exclusión of the Watercraft Hypothesis: Explains that Homo erectus and early Neanderthals were cognitive \"monolith\" toolmakers (Acheulean handaxes) and lacked the composite-tool capability (e.g., hafting) required to construct hydrodynamically stable boats. 2.2 Exclusion of the Classical Accidental Rafting Hypothesis: Demonstrates that individuals drifting on single rolling logs would drown rapidly or die of dehydration. Furthermore, individual drifts fail due to population-biological bottlenecks, as primates require a vital, gender-balanced founding group to prevent genetic dead-ends. 3. The Pillars of the Forced Clan-Drift (FCD) Theory 3.1 The Construction Material (The Natural Platform): Describes the formation of massive, dense, floating rhizome mats (schwingrasen) out of papyrus or bamboo in untamed primordial river deltas. Validated by Thor Heyerdahl’s Ra expeditions, these flexible matrices absorb wave energy, cannot capsize, and act as stable horizontal shock absorbers on the open sea. 3.2 The Unescapable Cause for Flight (Unique Clan Behavior): Explores how environmental catastrophes (wildfires, volcanic lahars) trapped hominin groups in river deltas. Driven by a unique prosocial altruism, the entire social unit (10–20 individuals, including women and children) fled together onto the floating mat, preserving the demographic structure of the group. 3.3 The Express Conveyor Belt (Geography and Hydrology): Maps out the planetary paleoceanographic currents. It outlines the Indonesian Throughflow/Kuroshio routes to Flores/Luzon, and the monsoon-driven Nilotic sapropel surfaces that pushed platforms to Crete within a critical 5-to-7-day window. 3.4 Ecological Intelligence in the Delta and the Physiological Miracle: Details how hominins avoided lethal saltwater consumption. Using their everyday delta-ecology knowledge, they cracked open the fresh stalks of the platform's vegetation to chew the inner succulent pith (\"squeezing\"), providing a sterile source of fresh water and nutrients during metabolic torpor. 4. Ethnographic Analogies and Physiological Evidence for Carrying Capacity Provides empirical validation for the theory through historical and modern parallels: the floating bamboo networks of the Tanka (South China), the habitable Totora-reed islands of the Uros (Lake Titicaca), and the physiological endurance of human survival on the open sea illustrated by the historical HMS Bounty analogy (William Bligh, 1789). 5. The Final Proof: The Evolutionary Cul-de-Sac Argues that arrival on the islands was a strict ecological one-way street. Unable to build return vessels, the stranded founding groups adapted to local raw materials (quartzite/basalt) and became genetically isolated, resulting in the fossil-proven island dwarfism observed in Homo floresiensis and Homo luzonensis. 6. Summary Matrix: Arguments and Substantiation A highly structured overview table juxtaposing specific archaeological facts against the failures of traditional mainstream models, demonstrating how the FCD theory comprehensively addresses and resolves each anomaly. 7. References",
+      "authors": [
+        "J. von Sternfeld"
+      ],
+      "doi": "10.5281/zenodo.22903785",
+      "id": "doi:10.5281/zenodo.22903785",
+      "publication_date": "2026-09-22",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《被迫氏族漂流理论：早期古人类在更新世岛屿殖民的普适跨学科模型》：该论文提出被迫氏族漂流理论，解释早期古人类如何在未掌握造船技术的情况下抵达深海峡隔的岛屿，综合水文学、植物学、行为生物学与史前考古学，值得关注。",
+      "title": "The Forced Clan-Drift Theory (FCD): A Universal Interdisciplinary Model for Pleistocene Island Colonization by Early Hominins",
+      "topics": [
+        "Acheulean",
+        "hominin",
+        "Homo erectus",
+        "Lower Paleolithic",
+        "Neanderthal"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.22903785",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The Orce sites in the Guadix–Baza Basin system represent some of the earliest evidence of hominin occupation in Western Europe. The Guadix–Baza basin and the wider Iberian Peninsula have been proposed as a potential glacial refugium for early hominins, allowing them to reoccupy more northern regions of Western Europe when the climate became more favourable again with the onset of an interglacial period. However, it remains unclear how early hominins may have reacted to the changes in resource availability between glacial and interglacial periods in Southern areas. In our study, we reconstructed through the example of the Guadix–Baza Basin the resource availability under glacial and interglacial conditions within an agent‐based model simulating early hominin foraging behaviour. Our model demonstrates how, under interglacial conditions, this basin offered sufficient edible plants to thrive, allowing the foragers to pursue a mostly plant‐based diet within small home ranges. During glacial periods, the availability of edible plants is significantly reduced, forcing foragers to adapt their subsistence strategy by focusing on scavenging within a large area to acquire sufficient resources. Our results suggest that hominins most likely could have survived glacial periods within the Guadix–Baza Basin, but the decrease of edible plants would have resulted in a significant reduction of the population. This case study is the initial local‐scale reconstruction developed within the Lateurope project and suggests that limited resource availability during glacial conditions may have provided a significant challenge for hominins attempting to settle in Europe.</jats:p>",
+      "authors": [
+        "Carolina Cucart‐Mora",
+        "Christine Hertler",
+        "Jan‐Olaf Reschke",
+        "Kamilla Lomborg",
+        "Marie‐Hélène Moncel",
+        "Matt Grove"
+      ],
+      "doi": "10.1002/jqs.70139",
+      "id": "doi:10.1002/jqs.70139",
+      "publication_date": "2026-12-03",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《西班牙奥尔斯遗址早期古人类空间动态与冰期—间冰期资源可用性变化建模》：研究以瓜迪克斯—巴萨盆地奥尔斯遗址为例，用基于主体的模型模拟早期古人类觅食行为，重建冰期与间冰期资源可用性，发现间冰期可食用植物充足、觅食者能在较小活动范围内以植物为主食，冰期则需扩大范围靠食腐获取资源，古人类或能在盆地内熬过冰期但种群显著减少，值得关注早期人类适应欧洲环境的讨论。",
+      "title": "Modelling early hominin spatial dynamics in relation to glacial/interglacial variation in resource availability. The example of the Orce sites (Guadix–Baza Basin, Spain)",
+      "topics": [
+        "hominin",
+        "subsistence"
+      ],
+      "url": "https://doi.org/10.1002/jqs.70139",
+      "venue": "Journal of Quaternary Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Central Italy hosts an unusually dense set of continental palaeoenvironmental archives: volcanic lakes, fault-controlled basins and travertines, high-altitude glacial, periglacial and peatland deposits, speleothems, and archaeological caves and rock shelters. Historical-ecological and palaeodemographic datasets add evidence for environmental change and human land use at broader spatial scales. The joint analysis of these sources allows the reconstruction of how topography, hydrology, tectonics, ecology and human activity shaped the response to climatic forcing since the Middle Pleistocene. The six archive families are compared over the last ca. 780 ka, using selected older records to place basin and archive development in context. The agreement among independently dated records is considered as a regional signal, whereas their divergence is evaluated in relation to archive filtering and to spatial differences in forcing. The comparison centres on four interpretive transitions: (i) Middle Pleistocene tectonic-archive coupling; (ii) broad cross-archive agreement during the Last Glacial Maximum (LGM)-Lateglacial interval; (iii) differentiated hydrological responses during the Early-Middle Holocene; and (iv) increasingly coupled climatic and human influences on archives during the Late Holocene. These transitions represent different kinds of change and not four synchronous events. Agreement among glacial, vegetation, hydrological and speleothem records provides the strongest evidence for regional climatic change. The Holocene record is more heterogeneous, reflecting spatial differences in climatic forcing as well as basin hydrology, seasonality and land use. Such disagreements are as informative as the agreements: the climatic signal of an archive cannot be read without taking into account how the archive formed and what it was able to preserve.",
+      "authors": [
+        "Luca Forti"
+      ],
+      "doi": "10.26382/amq.2026.07",
+      "id": "doi:10.26382/amq.2026.07",
+      "publication_date": "2026-11-29",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《中更新世以来意大利中部的古气候与古环境变化：多档案综述》：该文比较火山湖、断陷盆地、钙华、冰川与泥炭沉积、洞穴堆积及考古遗址等六类陆相档案，围绕四个解释性转变，探讨约78万年来地形、水文、构造、生态与人类活动如何塑造气候响应，并强调档案形成与保存对解读气候信号的影响，值得关注。",
+      "title": "Palaeoclimatic and palaeoenvironmental change in central Italy since the Middle Pleistocene: a continental multi-archive review",
+      "topics": [
+        "Middle Pleistocene",
+        "palaeoenvironment"
+      ],
+      "url": "https://amq.aiqua.it/index.php/amq/article/view/1340",
+      "venue": "Alpine and Mediterranean Quaternary",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Recent palaeoenvironmental research into the Late Bronze Age (LBA)–Early Iron Age (EIA) transition in the Aegean has sought to examine the economic variability and site‐specific agricultural regimes present during this period of societal change. Significant knowledge gaps still exist though, particularly regarding the agro‐economies of those societies that continued to flourish and grow, after the period of the palatial collapse observed in the central and southern Aegean. The site of Lefkandi occupies a particularly important role in current understandings of this transitional phase and the following Iron Age, with spectacular finds attesting to the existence of a complex, stratified society. This study broadens previous plant stable isotope research at the site by analysing material from multiple regions from the Late Bronze Age, after the period of the palatial collapse and into the Early Iron Age. In doing so, it seeks to expand current understanding of agro‐economic systems in these periods and to explore whether social status influenced agronomic practices during this period. It also assesses the potential impact of regional climatic change and particularly the 3.2 ka event on the agro‐economy of the site.</jats:p>",
+      "authors": [
+        "Alexandra Livarda",
+        "Charlotte Diffey",
+        "Don Evely",
+        "Georgia Kotzamani",
+        "Irene Lemos",
+        "Matthew Lloyd"
+      ],
+      "doi": "10.1002/jqs.70150",
+      "id": "doi:10.1002/jqs.70150",
+      "publication_date": "2026-12-03",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《植物稳定同位素揭示莱夫坎迪遗址（优卑亚岛）青铜时代晚期至铁器时代早期的耕作与气候变化影响》：研究通过分析该遗址多个区域的植物遗存，探讨宫殿体系崩溃后延续繁荣社会的农业经济、社会地位是否影响耕作实践，以及区域气候变化特别是3.2 ka事件对当地农业经济的潜在冲击，可供关注爱琴海史前农业与环境变迁的读者参考。",
+      "title": "Plant stable isotopic insights into cultivation and the effects of climate change at the Late Bronze Age–Early Iron Age site of Lefkandi, Euboea",
+      "topics": [
+        "palaeoenvironment",
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1002/jqs.70150",
+      "venue": "Journal of Quaternary Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "This paper develops a testable timing hypothesis for early hominin canine reduction. It asks whether recurrent consequential contest could have persisted while the marginal value of projecting canines declined because simple external objects altered contest geometry before the appearance of durable lithic technology. The argument is organized around three independently testable conditions. First, contests must have been recurrent and fitness-relevant. Second, object use must have conferred an independent performance advantage after controlling for factors such as body size, numerical asymmetry, residence, motivation, rank, and coalition support. Third, that object-mediated advantage must have reduced the probability, accessibility, or payoff of bite-range engagement enough to lower the marginal value of canine projection. The paper distinguishes reach/interposition, impact, projectile, and display-only object regimes; separates reduced canine payoff from directional selection for smaller canines; considers the continuing display value of projecting canines; and addresses the two-sex pattern of canine reduction. It also proposes a comparative retrospective video-coding protocol for testing whether object use predicts approach distance, withdrawal, displacement, injury risk, or entry into bite range after relevant social and physical covariates are modeled. The paper does not claim that early hominins used weapons, nor does it present object-mediated contest as an established cause of canine reduction. Conditions 2 and 3 remain empirically unmet. Its contribution is to specify the observations and failure conditions required to test whether object-altered contest geometry could have become selectively relevant before the preserved lithic record.",
+      "authors": [
+        "Richard DiPasquale"
+      ],
+      "doi": "10.5281/zenodo.22852032",
+      "id": "doi:10.5281/zenodo.22852032",
+      "publication_date": "2026-09-20",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《物体中介的竞争与早期古人类犬齿退化》：论文提出一个可检验的时间假说，探讨在耐久石器技术出现前，简单外部物体改变竞争格局、降低犬齿投射边际价值时，反复且具适合度意义的竞争能否持续；值得阅读之处在于围绕三项可独立检验的条件组织论证，区分多种物体使用模式，并提出比较性回溯视频编码方案以检验物体使用能否预测接近距离、退缩、位移、受伤风险或进入咬合范围，同时明确不…",
+      "title": "Object-Mediated Contest and Early Hominin Canine Reduction",
+      "topics": [
+        "hominin",
+        "lithic technology"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.22852032",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "The Refuge-Network Hypothesis: Asynchronous Habitat Loss and Group-Level Access Pressure in Early Hominin Landscapes This conceptual paper develops the Refuge-Network Hypothesis, a spatial model for examining how early hominin populations may have been affected by the loss, relocation, or contraction of poorly substitutable habitat nodes such as water sources, sleeping refuges, wooded patches, and connectivity corridors. The model distinguishes network-wide habitat capacity from local refuge load. It shows how asynchronous failure of one refuge-linked node can redirect group demand toward already occupied alternatives, creating local access bottlenecks even when total regional capacity remains adequate. A simple worked example formalizes this distinction and introduces an allocation term allowing displaced demand to be distributed unevenly among alternative nodes according to substitutability, distance, risk, prior use, and other ecological constraints. Comparative evidence from vervets, baboons, capuchins, and chimpanzees is used to calibrate component processes including range shifts, group fusion, seasonal resource concentration, access asymmetry, avoidance, and displacement. These comparisons are not treated as direct analogues of early hominin social organization. The paper also distinguishes the defensibility of an entire feeding range from the defensibility of small, fitness-critical nodes within it. This distinction has implications for provisioning-based interpretations of early hominin social evolution and for arguments linking canine reduction to declining resource guarding. Late Miocene and early Pliocene localities including Toros-Menalla and Aramis are used only to evaluate the environmental premises of the model. The manuscript does not infer territoriality, intergroup aggression, or a particular social system directly from the fossil record. Instead, it provides explicit ecological boundary conditions and paleoenvironmental tests for determining when refuge-network access pressure would or would not be expected.",
+      "authors": [
+        "Richard DiPasquale"
+      ],
+      "doi": "10.5281/zenodo.22851576",
+      "id": "doi:10.5281/zenodo.22851576",
+      "publication_date": "2026-09-20",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《避难所网络假说：早期古人类景观中异步栖息地丧失与群体层面获取压力》：该概念论文提出避难所网络假说这一空间模型，区分区域整体栖息地容量与局部避难所负荷，说明水源、睡眠避难所、林地斑块和连通廊道等难以替代节点异步失效时，需求会转向已被占用的替代节点，即使区域总容量充足也可能形成局部获取瓶颈；作者以猕猴、狒狒、卷尾猴和黑猩猩的比较证据校准相关过程，并讨论其对早…",
+      "title": "The Refuge-Network Hypothesis Asynchronous Habitat Loss and Group-Level Access Pressure in Early Hominin Landscapes",
+      "topics": [
+        "hominin",
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.22851576",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "This paper develops a constraint-first framework for testing early hominin terrestrial behavior without assuming that locomotor anatomy identifies the behavior that produced it. It treats terrestriality as a substrate context within which multiple task regimes—travel, carrying, feeding, social behavior, excavation, and other forms of resistance-demanding terrestrial acquisition (RDTA)—could have imposed different ecological and mechanical demands. A major focus is the possibility of recovering direct sedimentary evidence of terrestrial resource acquisition. The paper proposes treating paleosols as three-dimensional subsurface disturbance landscapes containing overlapping traces of roots, termites and other invertebrates, vertebrate burrows, mammalian rooting, pedogenic processes, and potentially deliberate excavation. Rather than searching directly for a “hominin digging” signature, the proposed workflow proceeds from preservation qualification to 3D disturbance detection, process diagnosis, agent discrimination, and only finally possible hominin attribution. Particular attention is given to exceptionally preserved paleosurfaces that were abruptly sealed by volcanic ash or other rapid burial events—the heuristic “hominin Pompeii” problem. The paper predicts that deeper localized excavation/refill structures may have a dual advantage: they may be less vulnerable to later surface reworking and may be easier to distinguish from shallow rooting and other near-surface disturbance. Micro-CT, micromorphology, experimental reference collections, comparative zoology, biomechanics, and computational anomaly ranking are proposed as complementary tools for testing these predictions. The framework is applied primarily to the Late Miocene record of Sahelanthropus, Orrorin, and early Ardipithecus, while remaining explicitly falsifiable: failure to detect or discriminate excavation does not invalidate the broader constraint-first approach or other terrestrial task regimes. PDF format added for accessibility and consistent rendering; scientific content unchanged.",
+      "authors": [
+        "Richard DiPasquale"
+      ],
+      "doi": "10.5281/zenodo.22177641",
+      "id": "doi:10.5281/zenodo.22177641",
+      "publication_date": "2026-08-30",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《行走之前的陆地劳作？检验早期古人类陆地任务体系的约束优先框架》：该论文提出不预设运动解剖结构能直接对应行为，而以约束优先框架考察早期古人类在陆地环境中可能承担的出行、携带、觅食、社会行为、挖掘等多种任务，并重点探讨如何从古土壤的三维扰动景观中识别直接沉积证据，提出从保存资格到三维扰动检测、过程诊断、施动者判别再到古人类归因的工作流程，值得关注早期古人类行…",
+      "title": "Terrestrial Work Before Walking? A Constraint-First Framework for Testing Early Hominin Terrestrial Task Regimes",
+      "topics": [
+        "hominin",
+        "micromorphology"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.22177641",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "Publication date: Available online 2 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Jiaru Wang, Yun Zhang, Zhaochen Kong",
+      "authors": [
+        "Jiaru Wang",
+        "Yun Zhang",
+        "Zhaochen Kong"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114400",
+      "id": "doi:10.1016/j.palaeo.2026.114400",
+      "publication_date": "2026-12-03",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《过去600年中国浙江百山祖地区植被演化、火活动与人类活动的关系》：该研究考察浙江百山祖地区过去600年植被演化、火活动与人类活动之间的关系，值得关注历史时期生态变化与人地互动的读者阅读。",
+      "title": "Relationship between vegetation evolution, fire activity, and human activity in the Baishanzu region of Zhejiang, China over the past 600 years",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114400",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 2 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Fritz-Lukas Stoepke, Ralf Littke, Alexander Wheeler, Hitoshi Hasegawa, Niiden Ichinnorov, Ulrich Heimhofer",
+      "authors": [
+        "Alexander Wheeler",
+        "Fritz-Lukas Stoepke",
+        "Hitoshi Hasegawa",
+        "Niiden Ichinnorov",
+        "Ralf Littke",
+        "Ulrich Heimhofer"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114392",
+      "id": "doi:10.1016/j.palaeo.2026.114392",
+      "publication_date": "2026-12-02",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《蒙古胡赫特格组早白垩世褐煤的沉积环境》：该研究聚焦蒙古胡赫特格组早白垩世褐煤的沉积背景，值得关注其对该地层成煤环境的分析。",
+      "title": "Depositional setting of Early Cretaceous lignites from the Mongolian Khukhteeg Formation",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114392",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:237bf36d93beb824b6cf531786082f5dacad4c3d0b5536b47173c80612617ad8",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《重建遗址形成过程与克罗地亚Ždrilo洞穴尼安德特人及旧石器时代晚期人类占据的微地层学方法》：该研究运用微地层学方法分析Ždrilo洞穴的遗址形成过程，并探讨尼安德特人与旧石器时代晚期人类在该洞穴的占据情况，适合关注尼安德特人、遗址形成过程及微地层学应用的读者阅读。",
+      "title": "The microstratigraphic approach for Reconstructing Site Formation Processes and the Neanderthal and EUP Occupation at Ždrilo Cave, Croatia",
+      "topics": [
+        "Neanderthal",
+        "site formation"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.croris.hr/crosbi/publikacija/prilog-skup/982295&hl=zh-CN&sa=X&d=12568501343001301819&ei=9esQa_e_M9ukieoPxoPP8As&scisig=AIL1Nv4eOoCm_Khf9MgmXRrNv5zy&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AIL1Nv5v5_hCrcExK_8R77-fRVjo&html=&pos=2&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Garrod's muscular formula is a classical anatomical code for selected variable muscles and tendons of the avian pelvic limb. This review identifies each symbol of the expanded formula ABCDEFGMM1NXYAmV, reconstructs how the code grew, and tabulates published strings that remain usable. A relatively complete set of formula structures, as in most galliforms, is treated as the working plesiomorphic condition for Neornithes; losses are derived and repeatedly homoplastic. Opposite states—presence, reduction, fusion, and absence—are illustrated with documented examples, including intrafamilial contrasts. The formula does not place Turnicidae: comparison with published rallid and charadriiform strings yields no myological synapomorphy deciding between the old gruiform association and the molecular nesting among shorebirds. Two historical uses are rejected as sufficient methods: Garrod's classificatory employment of the letters, and later readings of every reduction as an adaptation. Treating the letters as independent functional modules is identified as the author's earlier overstatement (Zinoviev, 2007), not as a widespread practice. Coding should use two axes—development (present/reduced/absent/unknown) and individuation (distinct/fused with a named neighbor)—because fusion implies presence. Hypotheses generated from the formula may be tested, in any order, by further myology, by biomechanics where feasible, and by mapping onto an independent tree. Used as a compressed anatomical code after dissection, the formula remains a practical shorthand; used as a tree or as a set of modules, it misleads.</jats:p>",
+      "authors": [
+        "Andrei V. Zinoviev"
+      ],
+      "doi": "10.1002/ar.70413",
+      "id": "doi:10.1002/ar.70413",
+      "publication_date": "2026-12-03",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《鸟类后肢的加罗德肌肉公式：解剖编码、功能推断与系统发育审慎》：该文逐一解读扩展公式ABCDEFGMM1NXYAmV各符号，梳理编码演变并汇总仍可用的已发表字符串，以鸡形目较完整结构为新鸟类的祖征工作状态，用实例说明存在、退化、融合与缺失等状态，指出该公式无法决定三趾鹑科的位置，并主张编码采用发育与个体化两条轴，认为解剖后作为压缩解剖速记仍实用，当作树或模…",
+      "title": "Garrod's muscular formula of the avian hindlimb: Anatomical coding, functional inference, and phylogenetic caution",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70413",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:0fc235fa01bea75f484a97f511447b842a6b9ef27387614b01eb50be6119e0af",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《横断山区微观区域内灵活多样的生计策略：来自西南盐源盆地桂家堡的植物考古证据》：该研究基于桂家堡遗址的植物考古证据，探讨横断山区微观区域内生计策略的灵活性与多样性，可供关注西南地区史前生计方式的读者参考。",
+      "title": "Flexible and diverse subsistence strategies within micro-regions of the Hengduan Mountains: archaeobotanical evidence from Guijiabao, Yanyuan Basin, Southwest ...",
+      "topics": [
+        "subsistence"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352226726000930&hl=zh-CN&sa=X&d=4546932598341477930&ei=9esQa_e_M9ukieoPxoPP8As&scisig=AIL1Nv7KMFzTJyeLqlHBMAkq7PqU&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AIL1Nv5v5_hCrcExK_8R77-fRVjo&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:30cef299988c9195b44a6f3cc0cb8dab7f651c99af20eec9892e8217551f4b0c",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《乌克兰梅日吉尔齐一号格拉维特遗址：情境再评估与石器技术》：该研究对梅日吉尔齐一号格拉维特遗址进行情境再评估并分析石器技术，适合关注旧石器时代石器技术及遗址情境的读者阅读。",
+      "title": "The Gravettian site of Mezhigirtsy I (Ukraine): Contextual reassessment and lithic technology",
+      "topics": [
+        "lithic technology"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352409X2600622X&hl=zh-CN&sa=X&d=3508132669922477069&ei=9esQa_e_M9ukieoPxoPP8As&scisig=AIL1Nv6nFIzjYJj5Vr_OiJoSBXcQ&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AIL1Nv5v5_hCrcExK_8R77-fRVjo&html=&pos=4&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2249c19710265df5da72e2b3e46782d0dfbcfb49e0d41f6656189f3f9c5d264e",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《后山贝丘遗址的释光年代学：对华南亚热带地区新石器时代晚期人类与环境互动的启示》：该研究运用释光测年方法确定后山贝丘遗址的年代，并据此探讨华南亚热带地区新石器时代晚期人类与环境的互动关系，可供关注华南史前考古与年代学研究的读者参考。",
+      "title": "Luminescence chronology of the Houshou shell midden site: Implications for late Neolithic human-environment interactions in subtropical South China",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352409X26006309&hl=zh-CN&sa=X&d=2860113718756122456&ei=9esQa_e_M9ukieoPxoPP8As&scisig=AIL1Nv4-7h9lMGubV6eAyISP4vP3&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AIL1Nv5v5_hCrcExK_8R77-fRVjo&html=&pos=0&folt=rel",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
