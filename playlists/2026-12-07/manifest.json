@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "artists": [
+        "Everything but the Girl"
+      ],
+      "release_date": "2026-12-04",
+      "release_type": "single",
+      "title": "Scala"
+    },
+    {
+      "artists": [
+        "femtanyl"
+      ],
+      "release_date": "2026-12-04",
+      "release_type": "single",
+      "title": "THE WALL"
+    },
+    {
+      "artists": [
+        "SIENNA SPIRO"
+      ],
+      "release_date": "2026-12-04",
+      "release_type": "single",
+      "title": "The End of the World"
+    },
+    {
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "release_date": "2026-12-04",
+      "release_type": "single",
+      "title": "Calico Christmas"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-07",
+  "schema_version": 1
+}
