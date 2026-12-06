@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-06",
+  "items": [
+    {
+      "abstract": "The roles of climate and habitat fluctuation on the ecology, evolution, and distribution of great apes from the Pleistocene of Southeast Asia have been debated. We here attempt to use dental microwear to assess variation in diets of fossil pongines from the Middle to Late Pleistocene of Vietnam to gauge responses to changes in environmental conditions over time. We consider samples from five sites in northern Vietnam, Hang Hùm II (n = 11), Làng Tráng (n = 34), Nhẫm Dương (n = 10), Thẩm Khuyên (n = 17), and Thẩm Ồm (n = 18). All of the samples show microwear texture patterns consistent with diets dominated by soft foods, but they do vary significantly and cluster in three groups with increasing texture complexity (considered a proxy for hard food consumption): 1) Thẩm Khuyên, 2) Làng Tráng, and 3) Thẩm Ồm, Hang Hùm II, and Nhẫm Dương. These differences are considered in light of species composition, environmental conditions, and temporal trends to the extent inferrable. Fluctuations in climate combined with imprecision in dating individual fossils make interpretations difficult, but we found no clear associations between microwear pattern and glacial-interglacial cycling or variation in inferred habit. Species representation, on the other hand, may play a role in the microwear differences. Moreover, there may also be a consistent temporal trend for increasing average microwear complexity (and by extension consumption of hard foods), but this hinges on uncertain dates for the fossil apes from Làng Tráng.",
+      "authors": [
+        "David W. Cameron",
+        "Elise Wilkin",
+        "Nguyen Anh Tuan",
+        "Nguyen Thi Mai Huong",
+        "Nguyễn Thị Mai Hương",
+        "Peter S. Ungar",
+        "Thi Nguyen"
+      ],
+      "doi": "10.1016/j.quaint.2026.110578",
+      "id": "doi:10.1016/j.quaint.2026.110578",
+      "publication_date": "2026-12-03",
+      "sources": [
+        "crossref",
+        "openalex",
+        "rss",
+        "rss:Quaternary International"
+      ],
+      "summary": "《中更新世至晚更新世越南北部猩猩类的牙齿微磨痕与食性》：该研究利用牙齿微磨痕分析越南五个遗址化石猩猩类的食性差异，发现所有样本均以软食为主，但磨痕纹理复杂度可分为三组，且未发现磨痕模式与冰期-间冰期循环或栖息地变化的明确关联，物种组成可能影响磨痕差异，并可能存在硬食消费增加的时间趋势，值得对东南亚古猿食性演化感兴趣的读者阅读。",
+      "title": "Dental microwear and diets of Middle and Late Pleistocene pongines from northern Vietnam",
+      "topics": [
+        "dental microwear"
+      ],
+      "url": "https://doi.org/10.1016/j.quaint.2026.110578",
+      "venue": "Quaternary International",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>El Cierro Cave (Ribadesella, Asturias, northern Spain) preserves one of the most complete Upper Palaeolithic stratigraphic sequences in the Cantabrian region. This paper presents the zooarchaeological and taphonomic analysis of the Gravettian levels Cierro J2 and Cierro J1, dated to ca. 30–29 ka and 26.8–26 ka cal BP, respectively. The analysed assemblages consist exclusively of vertebrate remains and are dominated by mammals, whereas fish and birds are less represented. Both levels are characterised by high degrees of bone fragmentation and low taxonomic identifiability, which limit the recognition of diagnostic anthropogenic surface modifications. Despite these constraints, taphonomic evidence indicates human involvement in the accumulation and processing of part of the faunal assemblage. Red deer constitutes the only taxon that can be securely attributed to human consumption in both Gravettian levels. Other ungulates, birds and fish are represented by limited samples and show scarce evidence of anthropogenic modification. Thermoalteration is the most frequent anthropogenic modification documented and mainly affects highly fragmented and largely indeterminable bone remains. The predominance of dark, grey and white colourations suggests exposure to high temperatures or prolonged combustion, pointing to the use of bone as fuel and refuse disposal, whereas evidence compatible with meat roasting is rare. Overall, the faunal assemblages from Cierro J2 and Cierro J1 are characterised by low numbers of identified individuals, limited taxonomic diversity and scarce evidence of carcass processing, consistent with short‑term and low‑intensity Gravettian occupations focused primarily on large mammal exploitation. Comparison with other Cantabrian Gravettian sites places El Cierro within a broader regional pattern shaped by strong taphonomic constraints.</jats:p>",
+      "authors": [
+        "Esteban Álvarez-Fernández",
+        "Jesús F. Jordá Pardo",
+        "Laura Llorente-Rodríguez",
+        "Mikelo Elorza",
+        "Rodrigo Portero"
+      ],
+      "doi": "10.1007/s12520-026-02621-3",
+      "id": "doi:10.1007/s12520-026-02621-3",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《重建西班牙阿斯图里亚斯里瓦德塞利亚埃尔谢罗洞穴格拉维特时期的生计策略》：论文对埃尔谢罗洞穴格拉维特时期Cierro J2与Cierro J1两个层位（分别约距今3万至2.9万年和2.68万至2.6万年）的动物遗存进行动物考古学与埋藏学分析，发现遗存以哺乳动物为主、骨骼破碎程度高、可鉴定程度低，马鹿是唯一可确认被人类消费的物种，热改造是最常见的人类改造痕迹…",
+      "title": "Reconstructing subsistence strategies in the Gravettian of El Cierro Cave (Ribadesella, Asturias, Spain)",
+      "topics": [
+        "faunal assemblage",
+        "subsistence"
+      ],
+      "url": "https://doi.org/10.1007/s12520-026-02621-3",
+      "venue": "Archaeological and Anthropological Sciences",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Alfred Sanchis",
+        "Javier Fernández-López de Pablo",
+        "Raquel Moya"
+      ],
+      "doi": "10.1007/s12520-026-02572-9",
+      "id": "doi:10.1007/s12520-026-02572-9",
+      "publication_date": "2026-12-05",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《后冰期海平面上升背景下中石器时代生计策略的动物考古学洞见：以伊比利亚地中海埃尔科利亚多遗址的中心地觅食研究为例》：该研究运用中心地觅食理论分析埃尔科利亚多遗址的动物遗存，探讨后冰期海平面上升条件下中石器时代的生计策略，可供关注史前沿海适应与动物考古方法的读者参考。",
+      "title": "Zooarchaeological insights into Mesolithic subsistence strategies under postglacial sea-level rise: a central place foraging approach at El Collado (Iberian Mediterranean)",
+      "topics": [
+        "subsistence"
+      ],
+      "url": "https://doi.org/10.1007/s12520-026-02572-9",
+      "venue": "Archaeological and Anthropological Sciences",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Tyrannosaurids are typically thought of as the apex predators of their formation. They are often recovered with smaller species, typically of a different clade, present as the other substantially sized predator. The Nemegt Formation has already preserved substantial theropod diversity across different localities that have little to no geographic overlap. A new species\n                    <jats:italic>Tarbosaurus khaan</jats:italic>\n                    sp. nov. is proposed with many morphological differences separating the species from\n                    <jats:italic>Tarbosaurus bataar</jats:italic>\n                    (Maleev, 1955). Morphometric analysis of the diagnostic maxilla reveals separation in morphologies. Distinguishing maxillary characters of the new taxon include: the most dorsoposterior point of the subcutaneous surface is far anterior to the lacrimal contact in the new taxon, and the depth of the maxilla is shallower posteriorly at the lacrimal contact compared to at the sixth tooth position in large/mature specimens. The variation analyses suggest two clusters of\n                    <jats:italic>Tarbosaurus</jats:italic>\n                    , one including the holotype, paratype (PIN 551‐1 and PIN 551‐2) and specimens referable to the prior species, and the other representing the species described here. Even though the stratigraphy of the Nemegt Formation is contentious,\n                    <jats:italic>Tarbosaurus khaan</jats:italic>\n                    is typically recovered from the western Nemegt localities, with\n                    <jats:italic>Tarbosaurus bataar</jats:italic>\n                    being found almost exclusively in eastern localities. This suggests that there is a possibility of cryptic stratigraphic separation. The material was phylogenetically analyzed using a heavily modified character matrix, where characters were critically assessed to fit with concepts of homology. The results of the analysis produced tree topologies which recover\n                    <jats:italic>Tarbosaurus</jats:italic>\n                    as sister to Alioramini, and\n                    <jats:italic>Tyrannosaurus</jats:italic>\n                    outside of\n                    <jats:italic>Tarbosaurus</jats:italic>\n                     + \n                    <jats:italic>Daspletosaurus</jats:italic>\n                    . This suggests that character matrices which follow a “critical character assessment” approach are less likely to recover relationships based on size‐controlled characters, compared to the prior matrices that follow a “total evidence” approach.\n                  </jats:p>",
+      "authors": [
+        "Badamkhatan Zorigt",
+        "Gorm Skouboe Raun",
+        "Gorm Skouboe Raun, Mark James Powers, Badamkhatan Zorigt, Philip John Currie",
+        "Mark James Powers",
+        "Philip John Currie"
+      ],
+      "doi": "10.1002/ar.70412",
+      "id": "doi:10.1002/ar.70412",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《一种新的暴龙（兽脚亚目：暴龙科）及亚洲暴龙科演化支》：论文描述蒙古耐梅盖特组发现的暴龙新种Tarbosaurus khaan，其颌骨形态与已知的Tarbosaurus bataar存在明显差异，并可能呈现西部与东部地点的隐性地层分隔；系统发育分析将暴龙归为Alioramini的姐妹群，并讨论“批判性特征评估”矩阵对结果的影响，适合关注兽脚类分类与系统发育…",
+      "title": "A new species of\n                    <i>Tarbosaurus</i>\n                    (Theropoda: Tyrannosauridae) and an Asian clade of tyrannosaurids",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "https://doi.org/10.1002/ar.70412",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Lucy M.E. McCobb",
+        "Joseph P. Botting",
+        "Lucy A. Muir",
+        "Peter R. Sheldon"
+      ],
+      "doi": "10.1016/j.pgeola.2026.101248",
+      "id": "doi:10.1016/j.pgeola.2026.101248",
+      "publication_date": "2026-12-05",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《威尔士中奥陶世幼年三叶虫的异常保存：对卡斯尔班克特异埋藏库埋藏学的启示》：该研究聚焦威尔士卡斯尔班克特异埋藏库中幼年三叶虫的异常保存现象，探讨其埋藏学意义，值得关注古生物保存机制与特异埋藏库研究的读者阅读。",
+      "title": "Exceptional preservation of juvenile Middle Ordovician trilobites: implications for taphonomy of the Castle Bank Konservat-Lagerstätte, Wales",
+      "topics": [
+        "taphonomy"
+      ],
+      "url": "https://doi.org/10.1016/j.pgeola.2026.101248",
+      "venue": "Proceedings of the Geologists' Association",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "Forensic taphonomy studies the processes that affect human remains from death until recovery to explain skeleton preservation and changes to remains, as well as their medicolegal applications. This review describes and discusses the significance of major processes of change, including decomposition, skeletonization, weathering, microbial bioerosion, scavenger damage, root damage, soil influences, burn damage, and mechanical disturbance. These processes can be influenced by a variety of factors, including temperature, moisture, burial depth, surface exposure, animal activity, and the inherent properties of human skeletal remains. In many cases, taphonomic modification is indistinguishable from antemortem or perimortem disease or injury, and remains are found in situations and locations that must be reconstructed. Other changes include histological and radiological changes, which can be assessed using chemical analysis and controlled decomposition experiments. Although taphonomic information can help determine the postmortem interval and reconstruct the postmortem circumstances of remains, taphonomic processes are highly influenced by the environment; therefore, no useful predictive models apply generally. Interpreting taphonomic information and other forensic evidence requires complex environmental investigation and a multidisciplinary approach, and the greatest degree of uncertainty must always be acknowledged. In particular, the formation of a useful reference collection of skeletal remains from geographic locations worldwide, documented in a strictly standardized manner and analyzable using validated methods, is an urgent research requirement. Knowledge of skeletal taphonomic processes, valuable insights into interpreting all types of humans remains found on land, and strategies for their recovery are gained.",
+      "authors": [
+        "Mehuli Ghosh",
+        "Deepraj Chattopadhyay",
+        "Satwik Chatterjee",
+        "Biswarup Dey"
+      ],
+      "doi": "10.5281/zenodo.24614907",
+      "id": "doi:10.5281/zenodo.24614907",
+      "publication_date": "2026-10-31",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《人体骨骼遗骸的埋藏学与死后变化》：该文综述分解、骨骼化、风化、微生物生物侵蚀、食腐动物破坏、根系损伤、土壤影响、烧灼损伤和机械扰动等主要变化过程及其法医学意义，指出这些过程受温度、湿度、埋葬深度、地表暴露、动物活动及骨骼自身特性影响，且埋藏学改造常与生前或围死亡期疾病或损伤难以区分，强调解读需多学科环境调查并承认不确定性，并呼吁建立全球标准化骨骼参考收藏。",
+      "title": "Taphonomy and Postmortem Changes in Human Skeletal Remains",
+      "topics": [
+        "taphonomy"
+      ],
+      "url": "https://weblogoa.com/articles/wjfsc.2026.k2503",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Multiproxy analyses of the approximately 33‐m‐thick Klishchyntsi section in the Middle Dnieper valley, Ukraine, document a discontinuous succession affected by glacial and periglacial processes. The oldest palaeosol complex, S4, is correlated with Marine Isotope Stage (MIS) 11; S4‐I is tentatively assigned to the Holsteinian Interglacial (MIS 11c), and L4 and S3 to MIS 10 and MIS 9. The glacigenic complex comprises glaciolacustrine deposits overlain by probable mass‐flow diamicton and is regionally assigned to Dnieper 1/MIS 8 (Saale I, Saalian Complex). Beneath it, L3 contains a short interval of reversed remanence directions in L3LL1 and yields optically stimulated luminescence (OSL) ages mainly within MIS 6. Frost structures in the lower glaciolacustrine deposits indicate post‐depositional modification; probable solifluction affected sediments above the complex. These features cannot distinguish permafrost from deep seasonal freezing. Reworked sediments are coarser, less well sorted and more often multimodal than the upper loess. Above L2 loess, the S1 palaeosol is followed by the bipartite L1SS1 complex. Thin L1LL1 loess is OSL‐dated to MIS 2. Spectrophotometric contrasts distinguish palaeosols even where geochemical differentiation is weak. Sediment reworking below and above the glacigenic complex may account for inherited properties in younger valley deposits.</jats:p>",
+      "authors": [
+        "Jacek Skurzyński",
+        "Jerzy Nawrocki",
+        "Karol Standzikowski",
+        "Maria Łanczont",
+        "Maryna Komar",
+        "Oleksyi Krokhmal'",
+        "Przemysław Mroczek",
+        "Przemysław Mroczek, Maryna Komar, Jerzy Nawrocki, Jacek Skurzyński, Karol Standzikowski, Maria Łanczont, Oleksyi Krokhmal', Sergiy Prylypko",
+        "Sergiy Prylypko"
+      ],
+      "doi": "10.1002/jqs.70151",
+      "id": "doi:10.1002/jqs.70151",
+      "publication_date": "2026-12-05",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Journal of Quaternary Science"
+      ],
+      "summary": "《乌克兰中第聂伯河地区克利什钦齐中晚更新世不连续谷地记录：第聂伯冰期、冰缘改造与黄土沉积》：该研究通过多指标分析约33米厚的克利什钦齐剖面，记录了受冰川与冰缘过程影响的不连续地层序列，涉及古土壤对比、冰期归属、冻融构造及光释光测年等，可为理解中第聂伯河谷第四纪环境演变提供参考。",
+      "title": "A discontinuous Middle–Late Pleistocene valley record from Klishchyntsi, Middle Dnieper, Ukraine: Dnieperian glaciation, periglacial modification and loess deposition",
+      "topics": [],
+      "url": "https://doi.org/10.1002/jqs.70151",
+      "venue": "Journal of Quaternary Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 4 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Xiaoyu Han, Bolin Zhang, Xianguo Lang, Jian Cao, Suping Yao, Fengcun Xing, Chaogang Fang",
+      "authors": [
+        "Bolin Zhang",
+        "Chaogang Fang",
+        "Fengcun Xing",
+        "Jian Cao",
+        "Suping Yao",
+        "Xianguo Lang",
+        "Xiaoyu Han"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114402",
+      "id": "doi:10.1016/j.palaeo.2026.114402",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《中二叠世至早三叠世海洋氮循环演化及其控制因素：来自下扬子地区（华南）与全球记录的启示》：该研究结合下扬子地区记录与全球数据，探讨中二叠世至早三叠世海洋氮循环的演化及其控制因素，可供关注二叠纪—三叠纪转折期海洋环境与生物地球化学循环的读者参考。",
+      "title": "Marine nitrogen cycle evolution and its controls during the Middle Permian–Early Triassic: Insights from the Lower Yangtze region (South China) and global records",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114402",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 4 December 2026 Source: Quaternary Science Reviews Author(s): Changfeng Sun, Mengdan Jing, Xuan Wu, Yingxin Wang, Yu Liu, Qiufang Cai, Huiming Song, Meng Ren, Qiang Li",
+      "authors": [
+        "Changfeng Sun",
+        "Huiming Song",
+        "Meng Ren",
+        "Mengdan Jing",
+        "Qiang Li",
+        "Qiufang Cai",
+        "Xuan Wu",
+        "Yingxin Wang",
+        "Yu Liu"
+      ],
+      "doi": "10.1016/j.quascirev.2026.110410",
+      "id": "doi:10.1016/j.quascirev.2026.110410",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Quaternary Science Reviews"
+      ],
+      "summary": "《亚洲季风边缘区树轮氧同位素及其对夏季风演化的意义勘误》：该文是对上述论文的更正说明，涉及亚洲季风边缘区树轮氧同位素与夏季风演化研究，可供关注树轮同位素与季风古气候重建的读者核对参考。",
+      "title": "Corrigendum to “Tree-ring oxygen isotopes across the Asian monsoon margin and their implications for summer monsoon evolution” [Quat. Sci. Rev.392 (2026) 110275]",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.quascirev.2026.110410",
+      "venue": "Quaternary Science Reviews",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 3 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Li Xiao, Yongzhi Huang, Xiaoyu Zhang, Yinglu Chen, Yan Liu, Jing Chen, Maotian Li, Qianli Sun",
+      "authors": [
+        "Jing Chen",
+        "Li Xiao",
+        "Maotian Li",
+        "Qianli Sun",
+        "Xiaoyu Zhang",
+        "Yan Liu",
+        "Yinglu Chen",
+        "Yongzhi Huang"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114401",
+      "id": "doi:10.1016/j.palaeo.2026.114401",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《长江三角洲中全新世海平面驱动的植被演替与滨海湿地稳定》：该研究探讨中全新世海平面变化如何驱动长江三角洲植被演替并促进滨海湿地稳定，值得关注海岸带演变与古环境研究的读者阅读。",
+      "title": "Sea-level-driven vegetation succession and coastal wetland stabilization during the mid-Holocene in the Yangtze River Delta",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114401",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 3 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Zhuyue Wang, Yangxinyuan Zhao, Han Meng, Chaolu Yi, Ninglian Wang, Qian Zhang",
+      "authors": [
+        "Chaolu Yi",
+        "Han Meng",
+        "Ninglian Wang",
+        "Qian Zhang",
+        "Yangxinyuan Zhao",
+        "Zhuyue Wang"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114397",
+      "id": "doi:10.1016/j.palaeo.2026.114397",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《班公错南岸（青藏高原西北部）的冰斗：形态及其对第四纪环境的指示》：论文考察班公错南岸冰斗的形态特征，并据此探讨其对第四纪环境的意义，可供关注青藏高原第四纪环境与冰川地貌的研究者参考。",
+      "title": "Cirques on the southern shore of Pangong Tso (north-western Tibetan Plateau): Morphology and implications for Quaternary environments",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114397",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:e06bc6465d0f24a38a3680ebfb2c44b23cfe2cb815f902600468f97c2144e9ba",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《形态学与古蛋白质组学分析揭示中国南方中晚更新世丹尼索瓦人与未定的人属成员》：该研究结合形态学与古蛋白质组学方法，探讨中国南方中晚更新世丹尼索瓦人及尚未明确分类的人属成员的归属问题，值得关注古人类演化与丹尼索瓦人研究进展的读者阅读。",
+      "title": "Morphological and Paleoproteomic analyses reveal the Middle–Late Pleistocene Denisovans and unresolved Homo in southern China",
+      "topics": [
+        "Denisovan"
+      ],
+      "url": "https://www.chinagene.cn/EN/PDF/10.16288/j.yczz.26-295",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:a5be60cf4398deba10391730627886dd8c2be1db48086032ef90041a2d36ef12",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《西班牙西南部中旧石器时代塞拉莫雷纳西北部的原料获取：塞维利亚康斯坦丁娜拉西马洞穴的石英利用》：该研究考察拉西马洞穴中旧石器时代石英原料的获取与利用情况，有助于了解该地区中旧石器时代的原料策略，值得关注。",
+      "title": "Raw material procurement in northwest Sierra Morena during the Middle Palaeolithic: quartz exploitation at La Sima Cave (Constantina, Seville, SW Spain)",
+      "topics": [
+        "Middle Palaeolithic"
+      ],
+      "url": "https://link.springer.com/article/10.1007/s10980-026-02496-8",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2f6471e6855f3903695b85826dd1be00ccc2f6ddc1f1c3706eb1f60a51db8a5c",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《下中旧石器时代西伯利亚萨哈共和国迪林尤里亚赫遗址与前克洛维斯时期美洲人群迁徙》：该研究探讨了迪林尤里亚赫遗址与美洲早期人群迁徙的关系，值得关注旧石器时代考古与美洲人类定居问题的读者阅读。",
+      "title": "The Lower-Middle Paleolithic Diring Yuriakh Site (Sakha Republic, Siberia) and the Pre-Clovis Peopling of the New World",
+      "topics": [
+        "Middle Paleolithic"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/11/Hartley-2026b.pdf&hl=zh-CN&sa=X&d=15850734973801901310&ei=zkATa4fXN8-NieoPrY25qQ0&scisig=AC6f9efvC9ezDmGuDQtFwRKuM8HS&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=2&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:aab99163cabad27af05feb3c3705c4a9612ec629d41d473461fc15eb53901696",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《赞比西生物群系：第四纪古人类演化的生物地理泵》：该论文探讨赞比西生物群系在第四纪古人类演化中可能发挥的生物地理泵作用，适合关注古人类演化与生物地理学交叉研究的读者阅读。",
+      "title": "The Zambezian Biome: A Biogeographic Pump for Quaternary Hominin Evolution",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://onlinelibrary.wiley.com/doi/abs/10.1002/evan.70053&hl=zh-CN&sa=X&d=17829902576895571688&ei=zkATa4fXN8-NieoPrY25qQ0&scisig=AC6f9ecB89uWnZTXDtMxpyU8xvoQ&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=5&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:6d38992f65917293bdff0e90a8bbd9fe575badd2b6d44abfbb1ef8ae920ef2ed",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《尼安德特人血统对癌症风险的贡献》：该文探讨尼安德特人血统如何影响癌症风险，值得关注这一古人类基因贡献与疾病关联的研究者阅读。",
+      "title": "The contribution of Neanderthal ancestry to cancer risk",
+      "topics": [
+        "Neanderthal"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://pmc.ncbi.nlm.nih.gov/articles/PMC13779063/&hl=zh-CN&sa=X&d=9702537049078631096&ei=zkATa4fXN8-NieoPrY25qQ0&scisig=AC6f9eeyYGfS6d0kRAyDJdANYdEV&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:bb845409f055f229c1a45e0c006d3958cc808d81a775e3f8746dd12cf0f728dc",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《中国东北地区MIS 3阶段猛犸象—披毛犀动物群的关键发现：大布苏动物群年代学框架及其古生态意义》：该研究为东北晚更新世猛犸象—披毛犀动物群建立年代学框架并探讨古生态意义，可供关注该地区古环境与动物群演化的读者参考。",
+      "title": "A key MIS 3 Mammuthus–Coelodonta Fauna in Northeast China: Chronological framework and paleoecological implications of the Dabusu Fauna",
+      "topics": [],
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jqs.70145",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:ee34ab7d8bc505846ee054be9ceb0864ad5f7b6623f34c6f5b24e9c5f2143dac",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《尼安德特人饮食难题：西班牙加巴萨遗址锌同位素提供的新见解》：该研究利用锌同位素分析探讨西班牙加巴萨遗址尼安德特人的饮食问题，为理解其膳食结构提供新线索，值得关注。",
+      "title": "A Neandertal dietary conundrum: new insights provided by Zn isotopes at Gabasa, Spain",
+      "topics": [],
+      "url": "https://www.scienceopen.com/document?-1.-header-action~bar-download~dropdown-pdf~link-link&vid=2c9a9d48-d18e-46e3-9640-7c6f84da0663",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:ac48cfab345fbf7437bb4c68df97b6b86b494a980530fac4e723af71e5fc1acf",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《维京时代瑞典中东部地区儿童流动性：基于多牙齿同位素分析的区域差异研究》：该研究利用多牙齿同位素分析考察维京时代瑞典中东部儿童流动性及其区域差异，值得关注。",
+      "title": "Childhood Mobility in Viking Age East-Central Sweden: A Multi-Tooth Isotope Study of Regional Variation",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.diva-portal.org/smash/record.jsf%3Fpid%3Ddiva2:2121677&hl=zh-CN&sa=X&d=9910896210208064334&ei=zkATa4fXN8-NieoPrY25qQ0&scisig=AC6f9ecRWL_hOhCDGW-pceyvZJgF&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=4&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:422421ca5fbf19e3fdbb2dd96453515d7a6d505af89a15b2ea7234d8f7d88946",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《黎凡特—安纳托利亚交界地带的人类间歇性存在：土耳其加济安泰普北部旧石器时代调查证据》：该研究基于土耳其加济安泰普北部的旧石器时代调查证据，探讨黎凡特—安纳托利亚交界地带的人类间歇性存在，可供关注该区域旧石器时代人类活动与调查材料的读者参考。",
+      "title": "Episodic human presence at the Levantine–Anatolian interface: Palaeolithic survey evidence from northern Gaziantep, Türkiye",
+      "topics": [],
+      "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/view/28089",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:35b305e7663355e46353679b25f4fc4a3fded73b0841723428954b75cd486e4d",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《Čertova pec洞穴的首批同位素数据及其古生态学解释》：该研究首次公布该洞穴的同位素数据并据此进行古生态学解读，适合关注洞穴沉积与古生态重建的研究者参考。",
+      "title": "FIRST ISOTOPIC DATA FROM THE ČERTOVA PEC CAVE AND THEIR PALAEOECOLOGICAL INTERPRETATIONS",
+      "topics": [],
+      "url": "https://www.gli.cas.cz/cs/system/files/users/public/pisklak_170/abstract_book.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:bcde1b2aa91752030e9b28baf081ec55ed41c31cb320c038e4ffb2124a0057f6",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《印度次大陆生物考古同位素数据库》：该文献介绍了一个面向印度次大陆的生物考古同位素数据库，值得关注。",
+      "title": "IsoIndia: A Bioarchaeological Isotopic Database for the Indian Subcontinent",
+      "topics": [],
+      "url": "https://link.springer.com/content/pdf/10.1007/978-3-032-38152-1.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:8eeb8537c7c4e339824840c4d0f4f680c39675fefcf3166d860bc370c2b64ac9",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《斯里兰卡冠毛猕猴毛发中的稳定碳氮同位素：社会生态、哺乳、基线效应与亚种分化》：该研究通过分析冠毛猕猴毛发中的稳定碳氮同位素，探讨其社会生态、哺乳行为、基线效应及亚种分化，为灵长类生态与演化研究提供同位素视角的参考。",
+      "title": "Stable Carbon and Nitrogen Isotopes in Sri Lankan Toque Macaque (Macaca sinica) Hair: Socio‐Ecology, Lactation, Baseline Effects, and Subspecies Differentiation",
+      "topics": [],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816541/",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:564af3b3493773c553f03e9354e55921a3d218267adc1dffd7e25338f0a9cb7f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《沃伦猛犸象遗址（48LA3800）：怀俄明州东南部一处非文化性质的更新世末期猛犸象》：该研究考察了该遗址中一头更新世末期猛犸象是否属于非文化性质，值得关注其对猛犸象遗址性质判定的具体分析。",
+      "title": "The Warren Mammoth site (48LA3800): A non‐cultural terminal Pleistocene mammoth from southeastern Wyoming",
+      "topics": [],
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/jqs.70146",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
