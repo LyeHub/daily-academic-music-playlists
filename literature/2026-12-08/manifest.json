@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "abstract": "The site of Apidima is a karstic complex of five caves (A-E) located on the western coast of Mani, Peloponnese, Greece. Excavations from the late 1970s–80s by the Museum of Anthropology, School of Medicine, National and Kapodistrian University of Athens, revealed archaeological and paleoanthropological remains from the Middle and Late Pleistocene, among which two hominin crania (Apidima 1 and Apidima 2) recovered in a block of breccia in the ceiling of Cave A. Their recent comprehensive analysis identified Apidima 1 as an early Homo sapiens, directly dated to >210 ka through U-series analysis, establishing it as the earliest evidence of the species in Eurasia; and Apidima 2 as a Neanderthal, dating to >170 ka. In addition to these finds, numerous faunal remains were collected from the cave’s floor, breccia deposits, and test trenches. Previous studies of the assemblage, which is housed at the Anthropological Museum of the National and Kapodistrian University of Athens, report on the presence of diverse taxa at Cave A, primarily wild goat (Capra ibex) and fallow deer (Dama dama), but also red fox (Vulpes vulpes) and hippopotamus (Hippopotamus sp.), and various small mammals and birds; however, the taphonomy and depositional context of this collection has not been investigated in detail so far. In this study, we present a detailed zooarchaeological study of this legacy faunal collection from Apidima Cave A, with the goal of deciphering its taphonomic history. We use standard zooarchaeological and taphonomic methods to determine the presence and extent of anthropogenic, natural, and carnivore-induced damage on the specimens and identify the primary agents of accumulation and modification. The assemblage, which exhibits high rates of fragmentation and a low degree of specimen identifiability, shows a combination of fresh and dry fractures. Additionally, weathering processes, primarily chemical alterations, manganese staining and abrasion, have affected bone preservation and indicate a complex depositional history, including the influence of biotic agents, as well as water action. Our taphonomic assessment indicates that hominins likely played the primary role in bone modification, as evidenced by fracture patterns, cut marks, burning, and marrow extraction traces. Nonetheless, the occasional presence of carnivore damage suggests periodic use of the cave by both human and non-human predators, sometimes contemporaneously. The evidence points to a time-averaged assemblage shaped by multiple agents. Comparisons with other Middle and Upper Palaeolithic sites in the Mani Peninsula highlight similarities in species composition and taphonomic signatures, reinforcing the notion of recurrent hominin occupation in the area. Despite limitations in contextual data due to past excavation and curation practices, this study contributes additional information on site formation processes as well as on the Pleistocene archaeological record of the region. Future research integrating interdisciplinary techniques and on-site investigations will be essential in refining the site's paleoanthropological and archaeological interpretation.",
+      "authors": [
+        "Effrosyni Roditi",
+        "George E. Konidaris",
+        "Vangelis Tourloukis",
+        "Nicholas Thompson",
+        "Vassilis G. Gorgoulis",
+        "Konstantinos Evangelou",
+        "Katerina Harvati"
+      ],
+      "doi": "10.48738/2026.iss2.3867",
+      "id": "doi:10.48738/2026.iss2.3867",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《希腊马尼半岛阿皮迪马A洞动物遗存的埋藏学研究》：该研究对阿皮迪马A洞旧藏动物化石组合进行详细的动物考古与埋藏学分析，考察人类、自然及食肉动物对骨骼的改造痕迹，判断堆积与改造的主要动因，并揭示该遗址复杂的沉积历史及人类与食肉动物交替利用洞穴的情况，为理解马尼半岛旧石器时代遗址形成过程提供新信息。",
+      "title": "Taphonomy of the Faunal Remains from Apidima Cave A (Mani Peninsula, Greece)",
+      "topics": [
+        "bone modification",
+        "carnivore damage",
+        "cut marks",
+        "hominin",
+        "Neanderthal",
+        "site formation",
+        "taphonomy",
+        "U-series"
+      ],
+      "url": "https://doi.org/10.48738/2026.iss2.3867",
+      "venue": "Paleoanthropology Journal",
+      "work_type": "article"
+    },
+    {
+      "abstract": "Valle Giumentina (Abruzzo, Italy) comprises 12 archaeological levels dating from MIS 15 to MIS 12, four of which contain bifacial industries. Level SLM-37, excavated between 2015 and 2017 in two areas, reflects a steppic environment and is attributed to MIS 12c. It yielded a bifacial industry made on local cherts (1 471 artefacts, including one biface). Post-depositional modifications only slightly affected the assemblage, and numerous refits were identified. Faunal remains are scarce (Cervus elaphus Linnaeus, 1758 and possibly Dama dama (Linnaeus, 1758)). Flaking activities occurred at the site, which appears to have been occupied briefly but repeatedly. A shift in biface structure is observed between level SLM-37 and the subsequent MIS 12b level LABM-40, from “biface as a blank for tools” to “biface as a tool.” This structural change coincides with the emergence of core-and-flake production, absent in SLM-37. Valle Giumentina is one of the very few sites associated with the glacial event of MIS 12. The feasibility of detailed and reliable chronostratigraphic and palaeoenvironmental reconstructions for the Middle Pleistocene is demonstrated here. This allows us to identify a previously unknown, local, and rapid evolution of bifacial industries, and to propose multiple reinventions and developments of the biface within the European Lower Palaeolithic. Notably, owing to the exceptional state of preservation of the site, the LABM-40 biface exhibits some of the earliest identified use-wear traces on a biface until now.",
+      "authors": [
+        "Antonin Tomasso",
+        "Juliette Guibert-Cardin",
+        "Valentina Villa",
+        "Élisa Nicoud"
+      ],
+      "doi": "10.5852/cr-palevol2026v25a16",
+      "id": "doi:10.5852/cr-palevol2026v25a16",
+      "publication_date": "2026-09-16",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《意大利中部Valle Giumentina遗址MIS 12阶段SLM-37层所揭示的欧洲双面器演化》：论文研究了该遗址MIS 12c层出土的以本地燧石制作的双面器工业，并通过与后续MIS 12b层对比，揭示从“双面器作为工具毛坯”到“双面器作为工具”的结构转变及石核石片生产的出现，为欧洲旧石器时代早期双面器的多次再发明与发展提供了新证据，值得关注。",
+      "title": "Bifacial evolution in Europe shown by MIS 12 level SLM-37 of Valle Giumentina (Central Italy)",
+      "topics": [
+        "Lower Palaeolithic",
+        "Middle Pleistocene",
+        "palaeoenvironment"
+      ],
+      "url": "https://doi.org/10.5852/cr-palevol2026v25a16",
+      "venue": "Comptes Rendus Palevol",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The subsistence practices of the South Asian Indus (Harappan) civilization have been widely studied; however, direct biomolecular evidence for dietary choices and vessel use remains limited. The present study investigates dietary practices, animal subsistence range, and vessel use in the Indus civilization during ca. 4750–3350 yrs BP. Absorbed lipids from pottery sherds at the Indus archaeological sites Tigrana and Rakhigarhi (northwestern India) were analyzed using GC-FID, GC-MS, and GC-C-IRMS to determine their molecular and isotopic composition. Compound-specific carbon isotope results show that ruminant adipose fats were the most frequently identified residues in the analyzed vessels. These findings correspond with faunal assemblages from the region, which are dominated by cattle/buffalo and goat/sheep. The occurrence of clear dairy signatures, although limited in number, provides important biomolecular evidence for the utilization of secondary animal products at Tigrana. The δ¹³C values of fatty acids reflect both C\n                    <jats:sub>3</jats:sub>\n                    and C\n                    <jats:sub>4</jats:sub>\n                    plant inputs, likely mediated through animal diet and/or plant use. The wide distribution of Δ¹³C values across the assemblage further suggests variability in vessel use, indicating that different pots were likely employed for processing diverse animal resources, including non-ruminant fats, ruminant adipose fats, and dairy products.\n                  </jats:p>",
+      "authors": [
+        "Anil K. Pokharia",
+        "Juzhi Hou",
+        "Mansi Swaroop",
+        "Narender Parmar",
+        "Ruchita Yadav",
+        "Sanjay K. Manjul",
+        "Shalini Sharma",
+        "Xiaoyan Yang",
+        "Yu Gao",
+        "Yunan Zhang",
+        "Yunzhe Huang"
+      ],
+      "doi": "10.1017/qua.2026.10113",
+      "id": "doi:10.1017/qua.2026.10113",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《印度河流域文明动物利用的分子证据：基于陶器有机脂质残留分析》：该研究对印度西北部Tigrana和Rakhigarhi遗址约4750至3350年前的陶片进行脂质残留分析，发现反刍动物脂肪残留最为常见，并检出少量明确的乳制品信号，为当地动物利用与陶器用途提供了直接的生物分子证据，值得关注南亚古代生计与陶器功能的研究者阅读。",
+      "title": "Molecular evidence for animal exploitation in the Indus Civilization from organic lipid residue analysis of pottery vessels",
+      "topics": [
+        "faunal assemblage",
+        "subsistence"
+      ],
+      "url": "https://doi.org/10.1017/qua.2026.10113",
+      "venue": "Quaternary Research",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    This study presents chronometric, sedimentological, and archaeological evidence for Late Pleistocene to Early Holocene environmental changes and human occupation in the Barqa area of Wadi Faynan in southern Jordan. The study demonstrates that between 27 and 13 ka, the now arid region sporadically hosted a wetland environment. OSL and\n                    <jats:sup>14</jats:sup>\n                    C dating of the Barqa Water Hole sequence shows that wetland formation began after ca. 27 ka and persisted until desiccation at ca. 14 ka, followed by rapid aeolian sand accumulation. Archaeological survey data and test excavation revealed that Epipalaeolithic foragers occupied elevated dune systems within or adjacent to these wetlands from ca. 20,000 to 13,000 yr BP. The long-term use of Barqa by foraging communities highlights the ecological resilience of these landscapes and their significance in sustaining Late Pleistocene populations. These results show that Late Pleistocene hydrological conditions in southern Jordan included periods of significantly increased local moisture availability compared to today, with the Barqa wetland representing a case study in the continuity and change of human–environment interaction. This record reflects complex interplay among regional climate, local geology, and geomorphology, showing the importance of localized ecological variability during one of the most transformative periods in human history.\n                  </jats:p>",
+      "authors": [
+        "Adrian Parker",
+        "Andrew Murray",
+        "Claire Rambeau",
+        "Emily Outten",
+        "Hazel Taintor",
+        "Sahar al Khasawneh",
+        "Sam Smith",
+        "Simon Underdown",
+        "Sönke Szidat"
+      ],
+      "doi": "10.1017/qua.2026.10115",
+      "id": "doi:10.1017/qua.2026.10115",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《约旦南部瓦迪费南巴尔卡地区晚更新世至早全新世古环境与人类活动的新数据》：研究通过光释光和碳十四测年等手段，揭示约2.7万至1.3千年前该干旱区曾间歇性存在湿地，并发现约2万至1.3千年前旧石器时代晚期采集者占据湿地附近沙丘，为理解晚更新世人类与环境互动及生态韧性提供案例。",
+      "title": "New data on the Late Pleistocene to Early Holocene paleoenvironment and occupation of the Barqa, Wadi Faynan southern Jordan",
+      "topics": [
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.1017/qua.2026.10115",
+      "venue": "Quaternary Research",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Many Late Pleistocene vertebrate specimens recovered from the U.S. Southwest are well enough preserved to yield collagen, allowing for radiocarbon dating, stable isotope analysis, aDNA extraction, and more, providing a wealth of information for paleontologists. Here, we provide five new radiocarbon dates on Late Pleistocene herbivores from two sites in New Mexico, along with stable isotope values and the results of bone preservation indicator tests. We present the values achieved through mass spectrometry and then use amino acid analysis and FTIR to evaluate the accuracy of these values and the quality of the extracted collagen. The four specimens from White Mesa Mine, a horse (\n                    <jats:italic>Equus conversidens</jats:italic>\n                    ), camel (\n                    <jats:italic>Camelops hesternus</jats:italic>\n                    ), bison (\n                    <jats:italic>Bison antiquus</jats:italic>\n                    ), and mule deer (\n                    <jats:italic>Odocoileus hemionus</jats:italic>\n                    ), date to the Older Dryas period and show stable isotope values indicating a significantly cooler and wetter environment than the values from the Dry Cave horse (\n                    <jats:italic>Equus occidentalis</jats:italic>\n                    ) specimen, dating to the Bølling–Allerød. Using the preservation indicators run on these specimens, we show that while amino acid analysis is an effective indicator of preservation quality, the quality of the collagen extracted was not affected by a general loss of amino acid content. We present a way of quantifying the degradation of bone collagen through amino acid values: a Collagen Diagenesis Index.\n                  </jats:p>",
+      "authors": [
+        "Gary S. Morgan",
+        "Larkin R. C. Chapman",
+        "Thomas W. Stafford"
+      ],
+      "doi": "10.1017/qua.2026.10120",
+      "id": "doi:10.1017/qua.2026.10120",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《新墨西哥州白台地矿与干洞晚更新世食草动物的AMS放射性碳测年、古生态学与骨骼保存状况》：研究对白台地矿的马、骆驼、野牛、骡鹿及干洞的马共五件标本开展放射性碳测年、稳定同位素分析与骨骼保存指标测试，并以氨基酸分析和傅里叶变换红外光谱评估测值准确性与胶原质量，提出以氨基酸值量化骨胶原降解的胶原成岩指数；值得关注其关于测年、古环境重建与胶原保存评估的方法学讨论。",
+      "title": "AMS radiocarbon dating, paleoecology, and bone preservation of Late Pleistocene herbivores from White Mesa Mine and Dry Cave, New Mexico",
+      "topics": [
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1017/qua.2026.10120",
+      "venue": "Quaternary Research",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>\n                    We present a continuous relative sea‐level curve from the deglaciation at 14 300 cal. a BP to the present at Stette, near Ålesund in western Norway. The curve is based on the stratigraphy in eight lakes, so‐called isolation basins. Four of the basins were isolated from the sea in the Lateglacial, and the main results from these basins were published in 1987. However, here we present more of the underlying data and combine these with new datapoints from four basins isolated in the Holocene. The new sea‐level curve is largely in agreement with the established shoreline diagram for the area, but the 8000 and 9000\n                    <jats:sup>14</jats:sup>\n                    C a BP shorelines plot 3 m above and 3.5 m below the new sea‐level curve, respectively. From the Younger Dryas/Holocene transition at 11 500 cal. a BP, sea level drops from 37 to 10 m, at a maximum rate of 2.5 cm a\n                    <jats:sup>−1</jats:sup>\n                    , followed by a sea‐level rise of 4–5 m—the Tapes transgression, which started at 9400 and ended at 7600 cal. a BP. Run‐up of the Storegga tsunami is determined to 19–21 m above mean sea level. A deposit dated to around 2000 cal. a BP shares many of the characteristics of the Storegga tsunami deposits. We suggest that this deposit may represent a local tsunami triggered by a rock avalanche in the inner part of Storfjorden, which propagated out of the fjord. The new sea‐level curve indicates that the Holocene part of the established shoreline diagram should be revised.\n                  </jats:p>",
+      "authors": [
+        "Erling Thokle Hovden",
+        "Sondre Hauken Svevad",
+        "Stein Bondevik"
+      ],
+      "doi": "10.1111/bor.70099",
+      "id": "doi:10.1111/bor.70099",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《挪威西部奥勒松以东Stette地区近14300年海平面曲线》：该研究基于八个湖泊的stratigraphy建立从14300 cal. a BP冰川消融至今的连续相对海平面曲线，结合四个晚冰期隔离盆地与四个全新世隔离盆地的新数据点，发现8000和9000 14C a BP岸线分别高于和低于新曲线3米与3.5米，并识别出Tapes海侵及Storegga海啸沉…",
+      "title": "A sea‐level curve for the last 14 300 years at Stette, east of Ålesund, western Norway",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "https://doi.org/10.1111/bor.70099",
+      "venue": "Boreas",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:636a21718bff485175be4fe5d72b0bc8c8275ce349418b3f00919368a136b69a",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《换个视角看奥杜瓦伊：基库莱特瓦作为春季避难所、安全睡眠地点与古人类景观利用的现代类比：一篇评论》：该文以基库莱特瓦为现代类比，探讨春季避难所、安全睡眠地点与古人类景观利用，为理解奥杜瓦伊古人类行为提供新视角，值得关注。",
+      "title": "Seeing Olduvai Differently: Kikuletwa as a Modern Analog for Spring Refugia, Safe Sleeping Sites, and Hominin Landscape Use: a Commentary",
+      "topics": [
+        "hominin",
+        "Olduvai"
+      ],
+      "url": "https://www.researchgate.net/profile/Ian-G-Smith/publication/415824338_Seeing_Olduvai_Differently_Kikuletwa_as_a_Modern_Analog_for_Spring_Refugia_Safe_Sleeping_Sites_and_Hominin_Landscape_Use/links/6aeb65c06d07a224060cd7ca/Seeing-Olduvai-Differently-Kikuletwa-as-a-Modern-Analog-for-Spring-Refugia-Safe-Sleeping-Sites-and-Hominin-Landscape-Use.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Raw data of fetal measurements is often difficult to track down in the literature, and researchers are often limited to comparing their own original data to summary tables in synthetic volumes, or investing considerable time and resources into collecting this data themselves. Here, we present the R data package ‘FetalBoneData’, which we hope will improve access to such datasets.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>Data was sourced from the literature (primarily Fazekas and Kósa, which is long out of print) and work by the lead author. This was collated into a series of .csv files, before being put together into an R data package.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>We apply the data in this package to compare the measurements of the humerus in a 19th‐century fetal collection (Liverpool fetal collection, this paper) against that reported by Fazekas and Kósa as a case study of the utility of the package.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>The benefit of publishing such data in an open‐source format, easily accessible through a popular statistical package, can significantly improve the availability of this type of data. It is hoped that data will be continuously added to the package, further improving its utilization.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Jael Vakil Kumar",
+        "Thomas George O'Mahoney",
+        "Thomas George O'Mahoney, Jael Vakil Kumar"
+      ],
+      "doi": "10.1002/ajpa.70394",
+      "id": "doi:10.1002/ajpa.70394",
+      "publication_date": "2026-12-06",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《胎儿骨骼数据：一个汇编不同孕周胎儿骨骼原始测量值的R数据包》：该论文介绍了一个名为FetalBoneData的R数据包，将主要来自长期绝版的Fazekas和Kósa文献及第一作者工作的胎儿骨骼测量数据整理为一系列csv文件并整合成R数据包，还以19世纪利物浦胎儿收藏的肱骨测量与Fazekas和Kósa报告数据的比较作为应用案例；其以开源格式通过常用统计软…",
+      "title": "<scp>FetalBoneData</scp>\n                    : An R Data Package Collating Raw Measurements of Fetal Bones Across Different Gestational Stages",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70394",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>This study aims to address the methodological gap in recording hyperextension facets (HF) on the first human metatarsal (MTT1), a skeletal feature linked to repetitive toe hyperextension, such as kneeling. The goal is to propose a standardized, reproducible method for identifying and categorizing these changes, which have been understudied despite their potential for reconstructing past activity patterns.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>A large Neolithic commingled assemblage from the Meuse River basin (Belgium), as well as material from the Dunes Abbey in Coxyde/Koksijde (Belgium, 12–15th centuries), was analyzed to document morphological diversity in MTT1 modifications. Observations focused on the superior surface of the metatarsal neck, including articular extensions, non‐articular imprints, and degenerative changes. A three‐group categorization (“Clear HF,” “Possible HF,” “No HF”) was developed. Reproducibility was tested on 58 individuals (116 MTT1s) from the Middenbeemster collection (19th century, Netherlands) using intra‐ and inter‐observer agreement statistics (Cohen's kappa, Fleiss' kappa).</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      The categorization revealed high intra‐observer agreement for “Clear HF” (98%,\n                      <jats:italic>κ</jats:italic>\n                       = 0.93) and substantial inter‐observer agreement (88%–93%,\n                      <jats:italic>κ</jats:italic>\n                       = 0.67–0.79). However, distinguishing “Possible HF” from “No HF” proved less reproducible (57%–73% agreement,\n                      <jats:italic>κ</jats:italic>\n                       = 0.36–0.56).\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>The method effectively captures “Clear HF” as markers of repeated hallux hyperextension, but challenges remain in recording subtle changes due to overlapping features with degenerative remodeling. Limitations include the lack of experimental validation, age‐related biases, and preservation thresholds. This work establishes a foundation for analyzing HF frequencies in archaeological populations.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Bérénice Chevalier",
+        "Caroline Laforest",
+        "Caroline Polet",
+        "Elle Liagre",
+        "Leah Purcell",
+        "Sacha Kacki",
+        "Sarah Schrader",
+        "Sergio Oñate Gimeno",
+        "Siam Knecht",
+        "Sébastien Villotte",
+        "Sébastien Villotte, Yann Ardagna, Bérénice Chevalier, Sacha Kacki, Siam Knecht, Caroline Laforest, Elle Liagre, Sergio Oñate Gimeno, Caroline Polet, Leah Purcell, Victorine Roland, Sarah Schrader",
+        "Victorine Roland",
+        "Yann Ardagna"
+      ],
+      "doi": "10.1002/ajpa.70407",
+      "id": "doi:10.1002/ajpa.70407",
+      "publication_date": "2026-12-06",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《记录第一人类跖骨过伸关节面的方法》：该研究针对第一跖骨上与反复足趾过伸（如跪姿）相关的过伸关节面，提出标准化、可复现的三级分类记录方法，并在新石器时代比利时默兹河流域组合、科克赛德沙丘修道院12至15世纪材料及荷兰米登贝姆斯特19世纪58例个体116块跖骨上检验观察者内与观察者间一致性，结果显示“明确过伸关节面”一致性较高，而“可能”与“无”的区分较难；…",
+      "title": "A Method to Record Hyperextension Facets on the First Human Metatarsal",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70407",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>The sourcing of siliceous artifacts has been investigated using a wide range of instrumental techniques and data processing methods over recent decades. The results of these analyses can vary considerably depending on several factors, including sampling strategy, formation type, regional geology, and laboratory methodology. Consequently, analytical techniques that perform well in one geological setting may not necessarily provide equivalent results in another. This study evaluates the effectiveness of two analytical techniques, Neutron Activation Analysis (NAA) and Laser‐Ablation Inductively‐Coupled‐Plasma‐Mass Spectrometry (LA‐ICP‐MS), for characterizing chert sources in northern Belize. Exploratory analysis shows substantial geochemical overlap among source groups, reflecting the inherent homogeneity of chert within the region. However, supervised machine learning approaches demonstrated stronger discriminatory potential. These results highlight the tradeoff between analytical precision and preservation of archaeological material. The study provides a regionally specific comparison between NAA and LA‐ICP‐MS and demonstrates that both techniques can support provenance research of northern Belizean chert when paired with appropriate machine learning classification techniques.</jats:p>",
+      "authors": [
+        "Alana R. Pengilley",
+        "Alexa Kuo",
+        "Brandi L. MacDonald",
+        "James A. Davenport",
+        "Whitney Goodwin"
+      ],
+      "doi": "10.1002/gea.70088",
+      "id": "doi:10.1002/gea.70088",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《伯利兹燧石地质来源分析的仪器技术与统计应用比较》：该研究评估中子活化分析与激光剥蚀电感耦合等离子体质谱在伯利兹北部燧石来源表征中的效果，发现源组间存在显著地球化学重叠，但监督机器学习方法展现出更强区分潜力，并揭示分析精度与考古材料保存之间的权衡，可为区域燧石产地研究提供方法参考。",
+      "title": "A Comparison of Instrumental Techniques and Statistical Applications to Analyze Geological Sources of Belizean Chert",
+      "topics": [],
+      "url": "https://doi.org/10.1002/gea.70088",
+      "venue": "Geoarchaeology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "10.1016/s1040-6182(26)00441-6",
+      "id": "doi:10.1016/s1040-6182(26)00441-6",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《编辑委员会》：这是《第四纪国际》的编辑委员会页面，未提供论文题目、作者或摘要等实质研究内容，无法据此形成具体的学术推荐。",
+      "title": "Editorial Board",
+      "topics": [],
+      "url": "https://doi.org/10.1016/s1040-6182(26)00441-6",
+      "venue": "Quaternary International",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "A.H. Laskar",
+        "Gauri Kalaskar",
+        "M.G. Yadava",
+        "Md Kaif",
+        "Naveen Gandhi",
+        "R. Krishnan",
+        "T.P. Sabin"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114417",
+      "id": "doi:10.1016/j.palaeo.2026.114417",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《印度东北部高分辨率石笋同位素记录揭示的中晚全新世印度夏季风变率：水文气候驱动机制变化的证据》：该研究基于印度东北部高分辨率石笋同位素记录重建中晚全新世印度夏季风变率，并探讨水文气候驱动机制的变化，可供关注古气候与季风演变的研究者参考。",
+      "title": "Middle to Late Holocene Indian Summer Monsoon variability inferred from a high-resolution speleothem isotope record from northeastern India: Evidence for changing hydroclimatic forcing mechanisms",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114417",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Diane Gifford-Gonzalez",
+        "Shayla Monroe"
+      ],
+      "doi": "10.1016/j.quascirev.2026.110409",
+      "id": "doi:10.1016/j.quascirev.2026.110409",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《非洲独特的家畜发展轨迹：牧业早于农业数千年》勘误：该文探讨非洲家畜发展轨迹中牧业领先农业数千年的问题，勘误值得关注原文的读者查阅。",
+      "title": "Corrigendum to ‘Africa's unique domestic animal trajectory: Pastoralism preceding farming by millennia’ [Quat. Sci. Rev. 396 2027 110356]",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.quascirev.2026.110409",
+      "venue": "Quaternary Science Reviews",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2db8b17ae8eab7bf19c66495f667022e9cef09ad82fac33a8412478877838272",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《中更新世与晚更新世越南北部猩猩类的牙齿微磨痕与食性》：该研究通过牙齿微磨痕分析探讨越南北部中、晚更新世猩猩类的食性，值得关注其如何为灵长类古生态重建提供微观证据。",
+      "title": "Dental microwear and diets of Middle and Late Pleistocene pongines from northern Vietnam",
+      "topics": [
+        "dental microwear"
+      ],
+      "url": "https://www.sciencedirect.com/science/article/pii/S1040618226004647",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:b0306b1c9579c7867952df51993f3a8f0f721815306c1deff108f867443ccbc4",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《斯克拉迪纳洞穴T单元动物遗存分析：中旧石器时代向晚旧石器时代过渡层（比利时那慕尔省）》：该研究分析这一过渡层出土的动物遗存，为理解该地区中晚旧石器时代之交的动物资源利用与古环境提供线索，适合关注旧石器时代考古与动物考古的研究者参考。",
+      "title": "An analysis of faunal remains from Scladina Cave Unit T, a layer marking the transition from the Middle to the Upper Palaeolithic (Prov. Namur, BE)",
+      "topics": [],
+      "url": "https://biblio.ugent.be/publication/01M8VDN48RE7CBJ6BREDAAD22H",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:49fdd24c0cfbe482990c79eaefe066facd8264e088e6faf1e4965d827a59a824",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《信鸽及其媒介间历史（约1765—1850）》：该论文考察约1765至1850年间信鸽的媒介间历史，值得对媒介史与跨媒介研究感兴趣的读者关注。",
+      "title": "Carrier Pigeons and Their Intermedial Histories, c. 1765–1850",
+      "topics": [],
+      "url": "https://scholarlypublishingcollective.org/psup/ncs/article-abstract/doi/10.5325/ninecentstud.38.0001/414306",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2764e6b9f4658634a2d76ae1d61e7d0826ece0272fbe3ad18bded07117d465c1",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《索格尔-沃尔德群年代测定：通过类型学与考古计量学研究巴文及德国北部早期青铜时代墓葬的年代序列》：该研究结合类型学与考古计量学方法，探讨巴文和德国北部早期青铜时代墓葬的年代问题，适合关注欧洲青铜时代断代与考古科学方法的读者。",
+      "title": "Dating the Sögel-Wohlde group: chronology of Early Bronze Age burials from Baven and northern Germany by typological and archaeometric investigation",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.degruyterbrill.com/document/doi/10.1515/pz-2026-3007/html&hl=zh-CN&sa=X&d=12884428405982170409&ei=neYWa4XLCJWuieoPkLeZiQo&scisig=AC6f9eecw3b9skedj81aWR3mjNPm&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=1&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:c02428ff8cd7dc8b3c4cd5742cbc729e308f575751645b7537d661b1e18fd49d",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《埃兰洞穴：南非夸祖鲁-纳塔尔省北部uKhahlamba-德拉肯斯山发掘报告》：该报告呈现了对该地区一处洞穴遗址的发掘情况，适合关注南非山地考古与洞穴遗址研究的读者参考。",
+      "title": "Eland Cave: report on an excavation in the northern uKhahlamba-Drakensberg, KwaZulu-Natal, South Africa",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://sahumanities.org/index.php/sah/article/view/551&hl=zh-CN&sa=X&d=10776886492033470008&ei=neYWa4XLCJWuieoPkLeZiQo&scisig=AC6f9ed4KdioRdvtW0ySlO8Zytwm&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=6&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:bbb4d27e0b226f1f33c7adc0241b310908e46ed5f86b2a0516944ed59604cf17",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《埃尔姆纳斯拉的未穿孔贝壳》：该研究聚焦埃尔姆纳斯拉遗址中未穿孔贝壳，值得关注其对相关考古材料的专门分析。",
+      "title": "Le conchiglie di El Mnasra che non hanno un foro",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://scienzaonline.org/scienza-generale/item/5619-le-conchiglie-di-el-mnasra-che-non-hanno-un-foro.html&hl=zh-CN&sa=X&d=4904703029584861778&ei=neYWa6T_H_GgieoPi5eY-AE&scisig=AC6f9efsJ8mxwaR_dSZDpziDVg6S&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=2&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:aee1a8619a993e3e554f7b59af1286dfc9fa30622416d5a6aadfacfa45fac43f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《跨越鸿沟的学习：通过岩相分析理解莱茵-默兹三角洲中晚期陶器制作中的知识共享》：论文以岩相分析考察该地区陶器制作中的知识共享，值得关注其如何借陶器材料揭示跨群体学习与交流。",
+      "title": "Learning Across the Divide: Understanding Knowledge Sharing Through Petrographic Analysis on Ceramics From the Rhine-Meuse Delta During the Middle to Late ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://scixplorer.org/abs/2026Archa..68.1251B/abstract&hl=zh-CN&sa=X&d=13974507838822196565&ei=neYWa4XLCJWuieoPkLeZiQo&scisig=AC6f9efJhlz7-Y2YNwDoKd1glZ4q&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=2&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:773eddad844395cb73e88a3b33e7355327aec4b6b011f3724ef348851d754166",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《QSFI İTUPSZBOJO! BCİTİ》：该文围绕QSFI İTUPSZBOJO! BCİTİ展开研究，摘要信息暂缺，值得关注其后续完整内容。",
+      "title": "QSFI İTUPSZBOJO! BCİTİ",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.academia.edu/download/134641912/Harun_Task%25C4%25B1ran_a_Armagan.pdf&hl=zh-CN&sa=X&d=7516569966115121539&ei=neYWa6T_H_GgieoPi5eY-AE&scisig=AC6f9eeE3EPaDW1O8vr4sWRyswDW&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=1&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:9151a7d7ca021f23b7fa684dfe9d9b1cf4d505117beee26e4a00746ab9278b27",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《苏格兰洞穴放射性碳测年揭示生态系统对冰盖进退的响应》：该研究利用苏格兰洞穴的放射性碳测年数据，探讨冰盖推进与退缩过程中生态系统的响应，为理解冰期环境变化与生态演变的关系提供了新证据，值得关注。",
+      "title": "Radiocarbon dates from Scottish cave reveal ecosystem responses to ice sheet advance and retreat",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://abdn.elsevierpure.com/en/publications/radiocarbon-dates-from-scottish-cave-reveal-ecosystem-responses-t/&hl=zh-CN&sa=X&d=8447990838352520140&ei=neYWa4XLCJWuieoPkLeZiQo&scisig=AC6f9ecjPBxX7Xb72_jkUE9Y37Wh&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=5&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:bbef59d4d733daef10b65a18665634a16153575aa9b5c173607799cd79fcdcc9",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《美洲古印第安人数据库（PIDBA）与美洲早期人类定居：当前认识与未来方向》：该文围绕PIDBA数据库及美洲早期人类定居研究展开，梳理当前认识并探讨未来方向，适合关注美洲早期人类定居与考古数据库研究的读者参考。",
+      "title": "The Paleoindian Database of the Americas (PIDBA) and Early Human Settlement in the Amer i cas: Current Understanding and Future Directions",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.researchgate.net/profile/David-Anderson-44/publication/418727756_The_Paleoindian_Database_of_the_Americas_PIDBA_and_Early_Human_Settlement_in_the_Americas_Current_Understanding_and_Future_Directions/links/6b10940dacdd8539f1e091e8/The-Paleoindian-Database-of-the-Americas-PIDBA-and-Early-Human-Settlement-in-the-Americas-Current-Understanding-and-Future-Directions.pdf&hl=zh-CN&sa=X&d=9801619635068133068&ei=neYWa4XLCJWuieoPkLeZiQo&scisig=AC6f9efIl1IW4-Onyd0oSioSGOOK&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:057ed4a3efc74afbd503f9828432f726b5fe6e1fd544d1dfb543efe449daae8e",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《圣特奥多罗更新世遗址（阿奎多爾奇）：研究简史及西西里岛晚期格拉维特文化的新证据》：该文梳理了该遗址的研究历程，并提供了关于西西里岛晚期格拉维特文化的新证据，适合关注旧石器时代晚期地中海区域考古的研究者参考。",
+      "title": "The Pleistocene site of San Teodoro in Acquedolci: a brief history of research and new evidences regarding the Epigravettian in Sicily",
+      "topics": [],
+      "url": "https://riviste.fupress.net/index.php/aae/article/view/4552",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:76ab16556acc1cf049912a3e591b07cde5a72bbff29adc0a75845f3968e29eb6",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《考古类型学的类型划分》：该文围绕考古类型学本身的分类方式展开讨论，值得关注考古学方法论与分类实践的读者阅读。",
+      "title": "Typologising archaeological typologies",
+      "topics": [],
+      "url": "https://hal.science/hal-05864883/document",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:eaf57fbfa5c3dc9747363cf8c31baa3e1b87ab2537754a7311e5b85e6ec33f30",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《坎皮纳斯州立大学哲学与人文科学研究所研究生项目介绍》：该文献介绍该校哲学与人文科学研究所的研究生项目，适合了解其学术培养方向与项目设置。",
+      "title": "UNIVERSIDADE ESTADUAL DE CAMPINAS (UNICAMP) INSTITUTO DE FILOSOFIA E CIÊNCIAS HUMANAS (IFCH) PROGRAMA DE PÓS-GRADUAÇÃO EM ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://repositorio.unicamp.br/Busca/Download%3FcodigoArquivo%3D609948%26tipoMidia%3D0&hl=zh-CN&sa=X&d=6920251759866370144&ei=neYWa6T_H_GgieoPi5eY-AE&scisig=AC6f9efWldnTrO53L4UZ97s8c7ri&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=0&folt=cit",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
