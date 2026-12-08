@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "artists": [
+        "WadeLen"
+      ],
+      "release_date": "2026-12-08",
+      "release_type": "single",
+      "title": "undefined"
+    },
+    {
+      "artists": [
+        "Mohammad Syfkhan"
+      ],
+      "release_date": "2026-11-23",
+      "release_type": "album",
+      "title": "I Love You Ireland"
+    },
+    {
+      "artists": [
+        "Scotch Rolex"
+      ],
+      "release_date": "2026-12-03",
+      "release_type": "album",
+      "title": "崩れた記録 Kuzureta Kiroku"
+    },
+    {
+      "artists": [
+        "Cameron Winter"
+      ],
+      "release_date": "2026-12-02",
+      "release_type": "album",
+      "title": "Heavy Metal Redux (Harrington Dub)"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-09",
+  "schema_version": 1
+}

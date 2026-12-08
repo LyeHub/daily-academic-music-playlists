@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "abstract": "",
+      "authors": [
+        "Guangyi Bai",
+        "Keliang Zhao",
+        "Liqun Liu",
+        "Chengkai Sun",
+        "José Sebastián Carrión",
+        "Xiaoqiang Li"
+      ],
+      "doi": "10.1016/j.revpalbo.2026.105779",
+      "id": "doi:10.1016/j.revpalbo.2026.105779",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《中更新世沂源古人类所处的生态环境》：该研究考察沂源古人类所处的中更新世生态环境，值得关注其如何认识古人类与环境的关联。",
+      "title": "Ecological setting of the Middle Pleistocene Yiyuan hominins",
+      "topics": [
+        "hominin",
+        "Middle Pleistocene"
+      ],
+      "url": "https://doi.org/10.1016/j.revpalbo.2026.105779",
+      "venue": "Review of Palaeobotany and Palynology",
+      "work_type": "article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Stéphane Cordier"
+      ],
+      "doi": "10.1016/j.qeh.2026.100131",
+      "id": "doi:10.1016/j.qeh.2026.100131",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《摩泽尔河流域及更广区域（西欧）的河流档案：从古环境到现今地质遗产》：该研究以摩泽尔河流域及更广区域为对象，梳理河流档案所记录的从古环境演变到现今地质遗产的信息，适合关注河流地貌与地质遗产保护的读者参考。",
+      "title": "Fluvial Archives from the Moselle catchment (W Europe) and beyond: from palaeoenvironments to present geoheritage",
+      "topics": [
+        "palaeoenvironment"
+      ],
+      "url": "https://doi.org/10.1016/j.qeh.2026.100131",
+      "venue": "Quaternary Environments and Humans",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Reconsidering the age of the K/Pg boundary Hilgen, Frederik J.; Sahy, Diana; Davies, Joshua H.F.L.; Condon, Daniel J.; Zeeden, Christian; Toorenburgh, Zoë; Wotzlaw, Jörn-Frederik; Sierro, Francisco J.; Rivera, Tiffany; Kuiper, Klaudia F. Newsletters on Stratigraphy, (2026), p. - Abstract Before the most recent updates of the Geologic Time Scale (GTS2012; GTS2020), the age of the Cretaceous/Paleogene (K/Pg) boundary was relatively poorly constrained. However, existing discrepancies between boundary ages determined by different geochronometric methods were apparently solved in GTS2020, with consistent ages of 66.00–66.05 million years ago (Ma) from astronomical, 40Ar/39Ar, and U/Pb dating. Yet, a new astronomical age has recently been published which suggests a somewhat younger age of 65.92–65.96 Ma for the boundary (Zeebe & Lourens 2022). Furthermore, the selected 40Ar/39Ar age for the boundary had been calculated relative to an age for the Fish Canyon sanidine (FCs) dating reference that has since been questioned (Kuiper et al. 2026). These results highlight the need for reconsidering the age of the K/Pg boundary including new data. Here we use 1) a cyclostratigraphic analysis of photographs from the deep marine marls and limestones exposed in the steep cliffs of Hendaye (France) and Zumaia (Spain) to further constrain the astronomical age of the K/Pg boundary, and 2) CA-ID-TIMS single crystal zircon U/Pb dating of ash layers intercalated above the boundary in continental sections from Montana and Canada. We arrived at a new astronomical age estimate of 65.925 ± 0.050 Ma for the K/Pg boundary using the ZB20a,b solutions, which provide the best fit with the detailed sedimentary cycle patterns in the Hendaye and Zumaia sections. This age is ~100-kyr younger than the astronomical age incorporated in GTS2020. Furthermore, we present a new provisional boundary age generated from U/Pb zircon dating of ash beds above the boundary and projecting sedimentation rates below, of 65.882 ± 0.013/0.074 Ma (2σ, only internal/full uncertainty). This age is inconsistent with the more than 100-kyr older and widely used U/Pb age of 66.016 ± 0.050/0.099 Ma from the Denver Basin (United States; the Denver Basin age was also used in GTS2020. Our new U/Pb and astronomical boundary ages bring the numerical calibrations of the Fish Canyon Tuff and sanidine (FCT-FCs), and the K/Pg boundary into better agreement, but the astronomical age is still incompatible with the 40Ar/39Ar derived boundary age of 65.778 ± 0.068 Ma based on our preferred age for the FCs standard. Crucially, an approximately 100 kyr younger age would have significant implications for positioning the boundary within the Deccan Traps flood basalt succession, as it would coincide with the Ambenali rather than with the older Poladpur flux. In addition, the younger boundary age may be considered for incorporation in GTS2030. However, our results require further testing and refinement. Future work should include a critical examination of our cyclostratigraphic interpretation of the Hendaye and Zumaia sections, using a quantitative approach, as well as further U/Pb zircon and 40Ar/39Ar dating of key ash layers both above and below the K/Pg boundary in different laboratories, using a sufficiently large number of zircons per ash layer. This approach is also necessary to exclude the presence of an unobserved regional hiatus above the boundary and below the dated ash layers which could explain our younger U/Pb ages. As such, the aim of our paper is also to stimulate further discussion and research into the issue of the age and timing of this critical boundary.",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:a95a0feb70a37552338e4c1288c586d4cd0f353a263cac343f23be23ff189359",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "rss:Newsletters on Stratigraphy"
+      ],
+      "summary": "《重新审视K/Pg界线的年龄》：该研究通过法国昂代和西班牙苏迈亚剖面的旋回地层分析及美国蒙大拿与加拿大陆相剖面上覆火山灰层的锆石U/Pb定年，提出K/Pg界线的新天文年龄约65.925±0.050 Ma，比GTS2020所采用年龄年轻约10万年，并讨论其对德干玄武岩序列定位及GTS2030修订的意义；作者亦指出结果需进一步检验，值得关注白垩纪-古近纪界线年…",
+      "title": "Reconsidering the age of the K/Pg\n                    boundary",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "http://www.schweizerbart.de//papers/nos/detail/prepub/109878/Reconsidering_the_age_of_the_K_Pg_boundary",
+      "venue": "Newsletters on Stratigraphy",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>Approximately half of global lithium resources are contained in brines beneath salt flats of the “Lithium Triangle” in the Andean plateau of Argentina, Bolivia, and Chile. Despite their significance, the timing of basin closure and halite deposition—preconditions for economic lithium brine accumulation—has not been systematically constrained. We date basin closure in two of the world’s largest lithium brine systems, the Caucharí-Olaroz and Pozuelos-Pastos Grandes systems of Argentina, using 50 new U-Pb zircon ages from tephras and detrital sources integrated with new geological mapping and drill core stratigraphy. Closure of these Argentine basins occurred several million years later than that of the more westerly Salar de Atacama of Chile, broadly consistent with eastward-propagating Andean contractional deformation. Basin closure in the high, arid plateau drove evapoconcentration of inflowing waters to halite saturation, ultimately concentrating residual brines to economic lithium grades.</jats:p>",
+      "authors": [
+        "Agustina Villagrán",
+        "David Boutt",
+        "Jordan Jenckes",
+        "Kathleen M. Wooton",
+        "Kevin Hatton",
+        "Kristina L. Butler",
+        "Lee Ann Munk",
+        "Luis Gibbons",
+        "Niloofar Mesbah",
+        "Owen McCaffrey",
+        "Raúl Seggiaro",
+        "Thomas R. Benson",
+        "Troy Rasbury",
+        "Tyler Deshong"
+      ],
+      "doi": "10.1130/g55263.1",
+      "id": "doi:10.1130/g55263.1",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《全球最大锂卤水系统的构造年代学》：研究利用50个新U-Pb锆石年龄并结合地质填图与钻芯地层学，限定阿根廷Caucharí-Olaroz和Pozuelos-Pastos Grandes两大锂卤水系统的盆地闭合时间，发现其比智利Salar de Atacama晚数百万年，与安第斯挤压变形向东扩展一致，并指出盆地闭合驱动蒸发浓缩至石盐饱和、最终富集锂。",
+      "title": "A tectonic chronology of the world’s largest lithium brine systems",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "https://doi.org/10.1130/g55263.1",
+      "venue": "Geology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Dalma Kerekes",
+        "Ferenc Cserpák",
+        "Zsolt Mester"
+      ],
+      "doi": "10.1556/0208.2026.10085",
+      "id": "doi:10.1556/0208.2026.10085",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《安德尔纳克塔利亚-马林卡遗址的中旧石器时代作坊（匈牙利东北部）补遗》：该文是对匈牙利东北部安德尔纳克塔利亚-马林卡遗址中旧石器时代作坊的补充研究，可供关注中旧石器时代石器生产与遗址利用的读者参考。",
+      "title": "Addendum to: A Middle Palaeolithic workshop at Andornaktálya-Marinka site (Northeast Hungary)",
+      "topics": [
+        "Middle Palaeolithic"
+      ],
+      "url": "https://doi.org/10.1556/0208.2026.10085",
+      "venue": "Archaeologiai Értesítő",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "Publication date: Available online 7 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Nissa Stupakoff, C. Henrik Woolley, Christian A. Sidor",
+      "authors": [
+        "C. Henrik Woolley",
+        "Christian A. Sidor",
+        "Nissa Stupakoff"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114414",
+      "id": "doi:10.1016/j.palaeo.2026.114414",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《高纬度早三叠世陆生四足动物组合的埋藏学控制因素（南极洲弗里莫组）》：该研究考察南极弗里莫组早三叠世陆生四足动物组合的埋藏学控制因素，值得关注高纬度陆生脊椎动物化石保存与埋藏过程的读者阅读。",
+      "title": "Taphonomic controls on a high-latitude, Early Triassic terrestrial tetrapod assemblage (Fremouw Formation, Antarctica)",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114414",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Density is a key variable in calculating a muscle's maximum theoretical force. The most common constants used in these calculations are based on analog techniques applied to miscellaneous muscle samples collected from lab animals. We seek to establish primate‐specific muscle density constants using precise methodology across anatomical regions and diverse taxonomic breadth.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>Muscle densities were measured in the masticatory apparatus, the forearm, and other representative muscles across the body in humans and non‐human primates. Comparisons were made between anatomical regions, taxonomic suborders, and to other ubiquitously referenced non‐primate constants.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      Primate muscle densities are significantly higher than previous constants—most notably in forearm muscles. Taxonomic differences were minimal overall, though significant in individually selected muscles. Across the order, results suggest fresh density values of 1.058 and 1.064 g/cm\n                      <jats:sup>3</jats:sup>\n                      for masticatory and forearm muscles respectively; 1.061 g/cm\n                      <jats:sup>3</jats:sup>\n                      should be used generally across anatomical regions. Primate taxon‐ and muscle‐specific values are also now available. For fixed tissues in humans, density values of 1.063 g/cm\n                      <jats:sup>3</jats:sup>\n                      for the forearm and 1.051 g/cm\n                      <jats:sup>3</jats:sup>\n                      in general can be used.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>This study is the first to analyze primate muscle density across anatomical regions and taxa. Previous architectural analyses using former values should be reconsidered, as the establishment of more accurate values specific to muscle region and taxa could bring anatomically derived estimates of force values closer to empirical in vivo measurements. Muscle‐specific and average muscle density values from a phylogenetically diverse set of primate taxa are now available for use in primate anatomy research.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Adam D. Foster",
+        "Adam Hartstone‐Rose",
+        "Anah Ghafoor",
+        "Jordan I. Felipe",
+        "Louise R. Winter",
+        "Louise R. Winter, Mary‐Julian Brewer, Jordan I. Felipe, Anah Ghafoor, Maxx Toler, Adam D. Foster, Adam Hartstone‐Rose",
+        "Mary‐Julian Brewer",
+        "Maxx Toler"
+      ],
+      "doi": "10.1002/ajpa.70399",
+      "id": "doi:10.1002/ajpa.70399",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《人类与非人灵长类肌肉密度的解剖学、保存状态与系统发育变异》：该研究首次跨解剖部位和分类群测量人类及非人灵长类的肌肉密度，发现灵长类肌肉密度显著高于以往通用常数，尤其在前臂肌肉，并给出咀嚼肌、前臂肌及全身通用的新鲜与固定组织密度参考值，可供灵长类解剖研究采用并重新审视旧有肌肉构筑分析。",
+      "title": "Anatomical, Preservational, and Phylogenetic Variation in the Density of Human and Non‐Human Primate Muscles",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70399",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Introduction</jats:title>\n                    <jats:p>Dental topography is widely used to quantify occlusal morphology on worn teeth, but it remains unclear how controlled variation in initial tooth form influences topographic change during wear. This study experimentally tests how dietary grit size and variation in cusp height and occlusal area affect short‐term wear‐induced changes in human dental topography.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>A digitally scanned pair of occluding first molars was modified to create four morphological variants with controlled changes in cusp slope and occlusal size. The teeth were 3D printed using a plastic resin and subjected to 200 chewing cycles at 300 N of peak force under two abrasive conditions using an ART VII chewing machine. Post‐wear occlusal surfaces were digitized and dental topography was assessed using MolaR.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Grit size did not significantly affect percent change in dental topography. However, the larger grit produced greater observed change in several models, particularly the cusp‐height variants. Cusp‐height differences had a stronger effect on topographic change than occlusal area, and the medium cusp model showed significantly greater percent change in relief index than the high cusp model.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions</jats:title>\n                    <jats:p>These results support dental topographic approaches relating worn and unworn occlusal morphology, and the lack of differences in most surface area models supports the use of these metrics in interspecific comparisons. Relief index was most responsive to cusp and area change, whereas grit size did not significantly explain topographic change. Experimental wear models provide a useful framework for clarifying how morphology and abrasive environment shape dental topographic trajectories.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Diego A. Contreras",
+        "Guilherme Madureira",
+        "Kristin L. Krueger",
+        "Myra F. Laird",
+        "S. Tucker Sprayberry",
+        "Shahd Habeb",
+        "Shahd Habeb, Stephanie L. Canington, Diego A. Contreras, S. Tucker Sprayberry, Guilherme Madureira, Kristin L. Krueger, Myra F. Laird",
+        "Stephanie L. Canington"
+      ],
+      "doi": "10.1002/ajpa.70412",
+      "id": "doi:10.1002/ajpa.70412",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《磨出细节：磨损如何重塑牙齿形态》：该研究通过3D打印人类磨牙并模拟咀嚼，实验检验食糜颗粒大小及牙尖高度、咬合面积差异如何影响短期磨损引起的牙齿地形变化，发现牙尖高度的影响强于咬合面积，颗粒大小未显著解释地形变化；结论支持用牙齿地形指标比较磨损与未磨损咬合形态，值得关注牙齿形态与磨损研究的读者阅读。",
+      "title": "Grinding Out the Details: How Wear Reshapes Tooth Morphology",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70412",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Infancy and childhood represent vulnerable periods in the life course, marked by dependence on others for physical and emotional care. Consequently, bioarchaeological studies of individuals who died prior to adulthood are essential to advancing holistic understandings of violence in past communities. Combining tooth size and morphology of mixed dentitions with paleopathological and skeletal trauma data, this study explores how biological identity aligned with childhood risk of distinct forms of violence at precolonial Tlatelolco, a Mexica market center. We present the results of an intrasite biodistance study aimed at reconstructing relationships among children recovered from ceremonial sectors of the site associated with human sacrifice, as well as one residential area.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>After data pretreatment to account for error, wear, and missing data, 106 individuals represented by up to 69 dental variables were subjected to interindividual distance calculation using FLEXDIST. This versatile distance metric is capable of accommodating multiple variable scales, accounting for intervariable correlations, handling missing values, and managing high‐dimensional datasets.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Results indicate a high degree of dental resemblance among children buried at Tlatelolco, with few outliers. This lack of biological differentiation was consistent across excavation contexts, as well as between individuals with and without indicators of illness/stress and perimortem trauma.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>Our findings suggest limited phenetic structure among those who died prior to adulthood and that biological identity (as reflected by dental affinity) likely played a limited role in mediating childhood experiences of direct, structural, and cultural violence at Tlatelolco–in particular, illness and human sacrifice.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Hannes Rathmann",
+        "Jane E. Buikstra",
+        "Josefina Mansilla Lory",
+        "Kathleen S. Paul",
+        "Kathleen S. Paul, Hannes Rathmann, Kelly E. Blevins, Josefina Mansilla Lory, Jane E. Buikstra",
+        "Kelly E. Blevins"
+      ],
+      "doi": "10.1002/ajpa.70404",
+      "id": "doi:10.1002/ajpa.70404",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《“使之神圣”：前殖民时期特拉特洛尔科儿童的亲缘关系、暴力与献祭研究》：该论文结合混合牙列的牙齿尺寸与形态、古病理学及骨骼创伤数据，探讨生物身份是否与儿童遭受不同形式暴力的风险相关，对遗址祭祀区与一处居住区出土儿童进行个体间生物距离分析，发现各出土地点及有无疾病压力与围死亡创伤个体之间均缺乏生物学分化，值得关注前殖民中美洲儿童暴力与献祭问题的读者阅读。",
+      "title": "“To Make Sacred”: Examining Relatedness, Violence, and Sacrifice Among Children at Precolonial Tlatelolco",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70404",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Cristina Sequeira",
+        "Emilly Bastos da Silva",
+        "Emília Salgueiro",
+        "Fabrizio Frontalini",
+        "Fernando Rocha",
+        "Maria Virginia Alves Martins",
+        "Murilo Barros Saibro",
+        "Orangel Antonio Aguilera Socorro",
+        "Rubens Cesar Lopes Figueira",
+        "Wellen Fernanda Louzada Castelo"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114405",
+      "id": "doi:10.1016/j.palaeo.2026.114405",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《巴拿马地峡抬升背景下加勒比海（5.9–1.8 Ma）的古海洋学与浮游有孔虫古生态变化》：该研究聚焦巴拿马地峡抬升时期加勒比海的古海洋学与浮游有孔虫古生态变化，值得关注这一地质事件对海洋环境与微体生物影响的研究者阅读。",
+      "title": "Paleoceanographic and planktonic foraminifera paleoecological changes in the Caribbean Sea in the context of the Isthmus of Panama's uplift (5.9–1.8 Ma)",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114405",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Christian Zeeden",
+        "Daniel J. Condon",
+        "Diana Sahy",
+        "Francisco J. Sierro",
+        "Frederik J. Hilgen",
+        "Joshua H.F.L. Davies",
+        "Jörn-Frederik Wotzlaw",
+        "Klaudia F. Kuiper",
+        "Tiffany Rivera",
+        "Zoë Toorenburgh"
+      ],
+      "doi": "10.1127/nos/0932",
+      "id": "doi:10.1127/nos/0932",
+      "publication_date": "2026-12-08",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《重新审视K/Pg界线的年龄》：该研究重新考察白垩纪-古近纪界线的年龄，值得关注其对该界线年代框架的再评估。",
+      "title": "Reconsidering the age of the K/Pg                     boundary",
+      "topics": [],
+      "url": "https://doi.org/10.1127/nos/0932",
+      "venue": "Newsletters on Stratigraphy",
+      "work_type": "journal_article"
+    }
+  ],
+  "schema_version": 1
+}
