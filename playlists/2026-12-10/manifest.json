@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "artists": [
+        "Hit Like a Girl"
+      ],
+      "release_date": "2026-12-10",
+      "release_type": "single",
+      "title": "Keepsake Theory"
+    },
+    {
+      "artists": [
+        "Carín León"
+      ],
+      "release_date": "2026-12-09",
+      "release_type": "ep",
+      "title": "Aquellos Vatos"
+    },
+    {
+      "artists": [
+        "Acidgvrl",
+        "Azariah"
+      ],
+      "release_date": "2026-12-10",
+      "release_type": "single",
+      "title": "I Crashed My Sister's Car To Snow Strippers"
+    },
+    {
+      "artists": [
+        "al.so"
+      ],
+      "release_date": "2026-11-20",
+      "release_type": "album",
+      "title": "Portunes"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-10",
+  "schema_version": 1
+}
