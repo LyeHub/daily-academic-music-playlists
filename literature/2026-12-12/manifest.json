@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "abstract": "",
+      "authors": [
+        "Abel Moclán",
+        "Alfredo Pérez-González",
+        "Joaquín Panera",
+        "Manuel Santonja",
+        "Patricia Bello-Alonso",
+        "Susana Rubio-Jara"
+      ],
+      "doi": "10.1007/s12520-026-02619-x",
+      "id": "doi:10.1007/s12520-026-02619-x",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《西班牙索里亚安布罗纳早中期旧石器时代动物群组合的动物考古学评估：对被遗忘的中更新世动物群组合的埋藏学与空间分析》：该研究对安布罗纳遗址长期被忽视的中更新世动物群组合进行埋藏学与空间分析，为理解早中期旧石器时代的动物资源利用与遗址形成过程提供了新的实证视角，适合关注旧石器时代考古与动物考古的研究者阅读。",
+      "title": "Zooarchaeological evaluation of the early Middle Palaeolithic faunal assemblage of Ambrona (Soria, Spain): A taphonomic and spatial analysis of a forgotten Middle Pleistocene assemblage",
+      "topics": [
+        "faunal assemblage",
+        "Middle Palaeolithic",
+        "Middle Pleistocene"
+      ],
+      "url": "https://doi.org/10.1007/s12520-026-02619-x",
+      "venue": "Archaeological and Anthropological Sciences",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Southern Africa’s fossil record documents the extinction of several ungulate grazers and grassland specialists near the Pleistocene-Holocene transition. Among these extinct species is a poorly documented extinct caprin antelope (“Brink’s caprin”), known primarily from mountainous regions in South Africa. Assumed to be a grazer based on dental morphology, independent evidence is needed to resolve its ecology and examine how its extinction relates to broader environmental and anthropogenic pressures. To investigate the ecology of Brink’s caprin, we applied dental microwear texture analysis (DMTA) to Late Pleistocene specimens from Boomplaas Cave, located in the Swartberg mountain range in South Africa. DMTA uses the microscopic pits and scratches on teeth to infer dietary strategies. Compared to modern African Bovidae, our results show Brink’s caprin has high complexity (\n                    <jats:italic>Asfc</jats:italic>\n                    ) values, suggesting a browsing and mixed-feeding diet. We also observe high variability in DMTA values between individuals. The degree of dietary variability resembles seasonal mixed-feeders, like springbok (\n                    <jats:italic>Antidorcas marsupialis</jats:italic>\n                    ) and impala (\n                    <jats:italic>Aepyceros melampus</jats:italic>\n                    ). The reconstructed diet complements emerging evidence questioning the extent to which C\n                    <jats:sub>3</jats:sub>\n                    grasses were widespread during the Late Pleistocene in the region and forces us to re-evaluate the caprin’s extinction, if the loss of grass is not likely a factor.\n                  </jats:p>",
+      "authors": [
+        "Callie Tuck",
+        "Deano Stynder",
+        "J. Tyler Faith",
+        "Juniper Koehler",
+        "Justin Pargeter",
+        "Kaedan O’Brien",
+        "Kathryn Sokolowski",
+        "Larisa DeSantis"
+      ],
+      "doi": "10.1017/qua.2026.10121",
+      "id": "doi:10.1017/qua.2026.10121",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《南非更新世已灭绝山羊类牙齿微磨痕纹理分析对食性推断与古环境解释的挑战》：该研究对南非斯瓦特山Boomplaas洞穴晚更新世“布林克山羊类”标本做牙齿微磨痕纹理分析，发现其复杂度值高、个体间变异大，提示取食浏览与混合食物并具季节性变化，从而质疑其传统食草推断及区域晚更新世C3草类广布的看法，值得关注。",
+      "title": "Dental microwear texture analysis of extinct Pleistocene caprin from South Africa challenges dietary inferences and paleoenvironmental interpretations",
+      "topics": [
+        "dental microwear",
+        "dental morphology",
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.1017/qua.2026.10121",
+      "venue": "Quaternary Research",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>Small-brained hominins already show surprisingly sophisticated tool use and behaviour</jats:p>",
+      "authors": [
+        "Ann Gibbons"
+      ],
+      "doi": "10.1126/science.aeo8982",
+      "id": "doi:10.1126/science.aeo8982",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Science"
+      ],
+      "summary": "《人类祖先260万年前屠宰大象》：文章报道了小脑容量古人类已展现出令人惊讶的复杂工具使用与行为，值得关注早期人类认知与行为演化研究的读者阅读。",
+      "title": "Human ancestors butchered an elephant 2.6 million years ago",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://doi.org/10.1126/science.aeo8982",
+      "venue": "Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11386-7 Around 2.6 million years ago, hominins in present-day Ethiopia transported stones to the site of a large elephant carcass, knapped tools at the carcass itself and used these tools to butcher it, while fending off other carnivores.",
+      "authors": [
+        "David R. Braun",
+        "Niguss G. Baraki",
+        "Jonathan S. Reeves",
+        "Vera Aldeias",
+        "Shannon P. McPherron",
+        "Jessica C. Thompson",
+        "Christopher J. Campisano",
+        "Tilahun A. Abrha",
+        "J. Ramón Arrowsmith",
+        "Ephrem Assefa",
+        "Sarah A. Bender",
+        "Pauline Coster",
+        "Daniel Chupik",
+        "Erin N. DiMaggio",
+        "Guillaume Dupont-Nivet",
+        "David A. Feary",
+        "Tamrat Kahsay Habtu",
+        "Advait M. Jukar",
+        "Nicole J. Mann",
+        "Degsew Z. Mekonnen",
+        "Joseph Mohan",
+        "Navashni Naidoo",
+        "Fikeru Mekonenn Sissay",
+        "Jeffery R. Stone",
+        "Goitom Weldehaweriat Tekle",
+        "Alemu Gebresilassie Wolde",
+        "Chad L. Yost",
+        "Amy L. Rector",
+        "Kaye E. Reed"
+      ],
+      "doi": "",
+      "id": "paperfp:dcea1a4ca14998137bd92984f0cc9f5c894d31a343a27dbc20dec0bda2aad09c",
+      "publication_date": "2026-12-09",
+      "sources": [
+        "rss:Nature"
+      ],
+      "summary": "《已知最早的大象屠宰事件》：论文考察约260万年前今埃塞俄比亚境内古人类将石块搬运至大型大象尸体旁、就地打制工具并用于屠宰、同时抵御其他食肉动物，值得关注早期人类工具使用与狩猎食腐行为研究。",
+      "title": "The oldest known elephant butchery event",
+      "topics": [
+        "butchery",
+        "hominin"
+      ],
+      "url": "https://www.nature.com/articles/s41586-026-11386-7",
+      "venue": "Nature",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>This study investigates the taphonomic history, site formation processes, and paleontological and archaeofaunal record of Casa de Piedra 1 (CP1) in the Argentine Dry Pampas. The assemblage forms a long-time palimpsest that integrates materials spanning different temporal scales, including reworked Late Cretaceous–Paleocene marine fossil remains and Holocene continental zooarchaeological fauna. The record reflects the combined effects of long-term fluvial reworking, surface exposure, vegetation development, taphonomic modifications, carbonate precipitation, and anthropogenic activities. These processes degraded skeletal preservation and obscured bone surface modifications, yielding a moderate- to low-resolution palimpsest and indicating that observed alteration frequencies represent minimum estimates. The assemblage preserves recurrent evidence of faunal resource exploitation, primarily Rhea sp. eggshells and large vertebrates, aligning with regional archaeozoological patterns and indicating continuity in hunter-gatherer subsistence during the Holocene. Furthermore, CP1 suggests the long-term persistence of arid, open xerophytic habitats throughout the Holocene within a broader framework of regional paleoenvironmental variability. Overall, CP1 illustrates how complex interactions between recurrent human occupations, and multi-scale sedimentary and diagenetic processes shape the archaeological record.</jats:p>",
+      "authors": [
+        "Ailín A. Guillermo",
+        "Alicia Tapia",
+        "Ana M. Parras",
+        "Claudia I. Montalvo",
+        "Fernando J. Fernández",
+        "Mabel Fernández"
+      ],
+      "doi": "10.3390/quat9060084",
+      "id": "doi:10.3390/quat9060084",
+      "publication_date": "2026-12-04",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《混合往昔：解读阿根廷干旱潘帕斯（拉潘帕省石屋1号遗址）的考古—古生物叠压遗存》：该研究分析石屋1号遗址的埋藏史、遗址形成过程及古生物与考古动物遗存，揭示其由白垩纪晚期至古新世海生化石与全新世动物遗存构成的长期叠压堆积，并探讨河流改造、风化、碳酸盐沉淀与人类活动对骨骼保存和表面痕迹的影响，值得关注遗址形成与狩猎采集生计研究的读者阅读。",
+      "title": "Mixing the Past: Unraveling the Archaeological–Paleontological Palimpsest at Argentinean Dry Pampa (Casa de Piedra 1, La Pampa Province)",
+      "topics": [
+        "bone surface modification",
+        "paleoenvironment",
+        "site formation",
+        "subsistence"
+      ],
+      "url": "https://doi.org/10.3390/quat9060084",
+      "venue": "Quaternary",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>\n                    Bread making is among the oldest food technologies worldwide and is a milestone for cultural diversity, dating back to 14,000 years ago in the Near East. It was developed independently in different periods and regions and is connected to both mobile hunter-gatherers and agricultural or state-based societies. This study fills a regional gap in the global history of breads by documenting a technology of bread burying and conservation in the Amazon rainforest, connecting past and present Indigenous foodways. We present a systematic assessment of these foodstuffs, including radiocarbon dating results, starch-grain analysis, lipid residues, compound-specific stable isotopes (δ\n                    <jats:sup>13</jats:sup>\n                    C), micromorphology, microcomputed tomography, and scanning electron microscopy. The results suggest a widespread technology with varying recipes and processing practices dating back to at least 750 years before present (1200 CE) and persisting throughout the colonial period.\n                  </jats:p>",
+      "authors": [
+        "André Strauss",
+        "Carlos Augusto da Silva",
+        "Daniel Cangussu",
+        "Deepak Kumar Jha",
+        "Eduardo Neves",
+        "Gerd Gleixner",
+        "Gilton Mendes dos Santos",
+        "Jennifer Watling",
+        "Kelly Brandão",
+        "Laura Pereira Furquim",
+        "Patrick Roberts",
+        "Ricardo Fernandes",
+        "Sadie Weber",
+        "Valérie F. Schwab",
+        "Ximena Villagran"
+      ],
+      "doi": "10.1126/science.aee9865",
+      "id": "doi:10.1126/science.aee9865",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《多学科方法揭示亚马逊原住民考古面包》：论文通过放射性碳测年、淀粉粒分析、脂质残留、单体稳定同位素、微形态学、微型计算机断层扫描和扫描电子显微镜，系统评估亚马逊雨林原住民的埋藏保存面包技术，揭示其至少可追溯至距今750年并延续至殖民时期，值得关注全球面包史与原住民食物传统的研究者阅读。",
+      "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+      "topics": [
+        "micromorphology",
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1126/science.aee9865",
+      "venue": "Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>This study identifies the form and extent of digestive corrosion evident on three fossil molars recovered from the early Middle Pleistocene open archaeological site of Mata Menge in the So’a Basin of Central Flores, Indonesia. These fossils are attributed to the extinct murine Hooijeromys nusatenggara, which we estimate to have been a large to huge rat, up to 0.8 kg in weight and 30 cm in head–body length. Although the molar evidence corresponds to predation involving heavy digestive corrosion, which predator is responsible is less clear, due, in part, to insufficient taphonomic studies in Wallacea and the wider region of Southeast Asia. However, a review of the literature analysing gastric pellets and faecal scats of present-day potential reptilian and avian predators with fossil evidence of their presence in the So’a Basin during the Pleistocene indicates that the more likely agents are Komodo dragon (Varanus komodoensis), an eagle and/or a large owl.</jats:p>",
+      "authors": [
+        "Agus Ristiono",
+        "Erick Setiyabudi",
+        "Gerrit D. van den Bergh",
+        "Hanneke J. M. Meijer",
+        "Indra Sutisna",
+        "Iwan Kurniawan",
+        "Ruly Setiawan",
+        "Susan Hayes",
+        "Unggul P. Wibowo",
+        "Unggul Prasetyo Wibowo"
+      ],
+      "doi": "10.3390/quat9060085",
+      "id": "doi:10.3390/quat9060085",
+      "publication_date": "2026-12-07",
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "summary": "《华莱士区鼠类被捕食的最早证据（约77万年前）》：该研究分析印度尼西亚弗洛雷斯岛索阿盆地马塔门格遗址出土的三枚中更新世早期鼠类臼齿化石上的消化腐蚀痕迹，推测其属于已灭绝的大型鼠类，并探讨可能的大型爬行动物或鸟类捕食者，值得对古生态与埋藏学感兴趣的读者阅读。",
+      "title": "Earliest Evidence of Predation on Murines in Wallacea, c. 0.77 Million Years Ago",
+      "topics": [
+        "Middle Pleistocene"
+      ],
+      "url": "https://doi.org/10.3390/quat9060085",
+      "venue": "NVA (Nasjonalt vitenarkiv)",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 10 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Dongdong Wang, Tianyu Zhang, Lusheng Yin, Jason Hilton, Zhihui Zhang, Dawei Lv, Ying Li",
+      "authors": [
+        "Dawei Lv",
+        "Dongdong Wang",
+        "Jason Hilton",
+        "Lusheng Yin",
+        "Tianyu Zhang",
+        "Ying Li",
+        "Zhihui Zhang"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114398",
+      "id": "doi:10.1016/j.palaeo.2026.114398",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《华南低古纬度百色盆地始新世—渐新世过渡期可能的陆地生态与水文延迟响应》：该研究探讨华南低古纬度百色盆地在始新世—渐新世过渡期的陆地生态与水文响应是否滞后，值得关注古气候转型与低纬度陆地环境响应的读者阅读。",
+      "title": "Possible delayed terrestrial ecological and hydrological response to the Eocene–Oligocene Transition in the low palaeo-latitude Baise Basin, South China",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114398",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 10 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Pham Thi Nga, Taro Higuchi, Nguyen Quoc Dinh, Rajat Mazumder, Tohru Ohta",
+      "authors": [
+        "Nguyen Quoc Dinh",
+        "Pham Thi Nga",
+        "Rajat Mazumder",
+        "Taro Higuchi",
+        "Tohru Ohta"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114419",
+      "id": "doi:10.1016/j.palaeo.2026.114419",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《白垩纪低纬度和赤道亚洲的风化与气候：来自富国岛和婆罗洲沉积物地球化学与矿物学的启示》：该研究利用富国岛和婆罗洲沉积物的地球化学与矿物学特征，探讨白垩纪低纬度和赤道亚洲的风化与气候状况，可供关注古气候与沉积学的研究者参考。",
+      "title": "Weathering and climate in low-latitude and equatorial Asia during the Cretaceous: Insights from geochemistry and mineralogy of sediments from Phu Quoc and Borneo",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114419",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The upper Permian Sokolki locality (Arkhangelsk Region, Russian Federation) preserves a diverse fossil vertebrate fauna, within which\n                    <jats:italic>Dvinia prima</jats:italic>\n                    is the only recognized cynodont. As one of the earliest known cynodonts,\n                    <jats:italic>Dvinia</jats:italic>\n                    is important for understanding the early evolution of the clade, yet its cranial anatomy has remained incompletely understood. Here, we present a comprehensive revision of the cranial anatomy of\n                    <jats:italic>Dvinia prima</jats:italic>\n                    based on computed tomographic (CT) reconstructions of specimens PIN 2005/2465 and PIN 2005/2469. These data resolve previously ambiguous or misinterpreted craniodental characters and provide new information on its endocranial anatomy.\n                    <jats:italic>Dvinia</jats:italic>\n                    exhibits a distinctive combination of cranial features, including extensive modification of the parietal region with loss of the parietal foramen, probably associated with hypertrophy of the sagittal crest and structural reinforcement of the skull roof associated with expansion of the jaw adductor musculature, and a uniquely reconfigured maxilla–premaxilla–septomaxilla complex related to the morphology of the paracanine embayment. A blind‐ended parietal fossa, interpreted as a possible pineal tube, indicates retention of the pineal organ despite the absence of an external parietal foramen and is consistent with its secondary closure. We analyzed early cynodont phylogeny using parsimony and time‐calibrated Bayesian inference, incorporating both continuous and discrete morphological characters. Both analyses recover\n                    <jats:italic>Dvinia</jats:italic>\n                    near the base of Cynodontia, stemward of\n                    <jats:italic>Procynosuchus</jats:italic>\n                    . Together, these results substantially refine the cranial anatomy of\n                    <jats:italic>Dvinia</jats:italic>\n                    , improve our understanding of its paleobiology, and provide new insights into the morphological evolution and early diversification of Cynodontia.\n                  </jats:p>",
+      "authors": [
+        "Christian F. Kammerer",
+        "Hans‐Dieter Sues",
+        "Luisa C. Pusch",
+        "Luisa C. Pusch, Yulia A. Suchkova, Christian F. Kammerer, Hans‐Dieter Sues, Tiago R. Simões",
+        "Tiago R. Simões",
+        "Yulia A. Suchkova"
+      ],
+      "doi": "10.1002/ar.70408",
+      "id": "doi:10.1002/ar.70408",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《基于CT重建的二叠纪犬齿兽类Dvinia prima再描述及早期犬齿兽类系统发育的贝叶斯重建》：该研究利用CT重建修订了Dvinia prima的颅骨解剖，补充了内颅信息，并采用简约法与时间校准贝叶斯推断分析早期犬齿兽类系统发育，将其置于犬齿兽类基干位置、比Procynosuchus更原始，值得关注早期犬齿兽类形态演化与多样化的读者阅读。",
+      "title": "<scp>CT</scp>\n                    ‐based redescription of the Permian cynodont\n                    <i>Dvinia prima</i>\n                    and Bayesian reconstruction of early cynodont phylogeny",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70408",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Osteogenesis imperfecta is a rare genetic disorder, mainly associated with mutations in the\n                    <jats:italic>COL1A1</jats:italic>\n                    or\n                    <jats:italic>COL1A2</jats:italic>\n                    gene. The defect in collagen synthesis leads to severe bone fragility; nevertheless, patients also present extra‐skeletal manifestations. The osteogenesis imperfecta mouse (oim) is characterized by a mutation in the\n                    <jats:italic>Col1a2</jats:italic>\n                    gene and is associated with a significant disorganization of the bone matrix. This work aimed to further investigate oim tendon properties and to identify the relationship between several bone parameters to better target new treatments. The tendons of oim and wild‐type (WT) mice were assessed by Raman spectroscopy and immunohistochemistry. Moreover, the bones were characterized by mechanical tests, peripheral quantitative computed tomography, and microfocus computed tomography. Oim tendons showed a significant decrease in mechanical properties as compared to WT ones. Moreover, they presented a significantly higher proportion of SOX‐9 positive cells. The thickness of collagen bundles did not differ between groups. The oim bones presented a significant reduction of bone volume and mineral density, cortical thickness, and mechanical properties. Their geometry was altered, as attested by a significantly lower circularity of the transversal section of the diaphysis than that of the controls. Interestingly, the mechanical strength of oim bones was significantly and moderately correlated with cortical BMD, but not with cortical area, whereas the opposite was true in the controls. These data highlighted a severe alteration of tendon and bone properties due to the\n                    <jats:italic>Col1a2</jats:italic>\n                    mutation and revealed key information for future research on bone disorders.\n                  </jats:p>",
+      "authors": [
+        "Antoine Chretien",
+        "Antoine Chretien, Grégoire André, Julia Vettese, Arne Maes, Greet Kerckhofs, Pierre‐Louis Docquier, Catherine Behets",
+        "Arne Maes",
+        "Catherine Behets",
+        "Greet Kerckhofs",
+        "Grégoire André",
+        "Julia Vettese",
+        "Pierre‐Louis Docquier"
+      ],
+      "doi": "10.1002/ar.70421",
+      "id": "doi:10.1002/ar.70421",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《成骨不全小鼠的骨腱改变：系统性结缔组织病的标志》：该研究通过拉曼光谱和免疫组化分析oim小鼠肌腱、结合力学测试与显微CT表征骨骼，发现Col1a2突变导致肌腱力学性能下降、SOX-9阳性细胞比例升高及骨体积、矿化密度与力学强度显著降低，为未来骨病研究提供了关键信息，值得关注。",
+      "title": "Osteotendinous alteration in osteogenesis imperfecta mouse: Hallmark of a systemic connective tissue disease",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70421",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>\n                      This study examines fetal, infant, and childhood diets among communities of varying socioeconomic positions in the heartland of South America's Wari Empire (ca. 600–1000/1100\n                      <jats:sc>CE</jats:sc>\n                      ) to evaluate imperial practices in food production and distribution and how they shaped consumption behaviors among juveniles. Adult diet in the Wari heartland was previously shown to be homogeneous and focused on maize. We use\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>13</jats:sup>\n                      C to investigate possible foodstuffs during breastfeeding, weaning, and socialization, and\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>18</jats:sup>\n                      O as a proxy for childhood location, enabling assessment of dietary differences among individuals who were raised in the Wari heartland versus elsewhere.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>\n                      We analyze\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>13</jats:sup>\n                      C and\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>18</jats:sup>\n                      O in 103 values from human dental enamel (80 teeth) representing 49 individuals buried at the heartland Wari‐affiliated sites of Conchopata and Qasa Pampa, and the Pati Pampa neighborhood in the urban center of Huari.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      Conchopata\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>13</jats:sup>\n                      C = −4.49‰ ± 1.41‰ and\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>18</jats:sup>\n                      O = −8.48‰ ± 1.83‰ (\n                      <jats:italic>n</jats:italic>\n                       = 67); Qasa Pampa\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>13</jats:sup>\n                      C = −5.53‰ ± 2.59‰ and\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>18</jats:sup>\n                      O = −9.23‰ ± 1.00‰ (\n                      <jats:italic>n</jats:italic>\n                       = 30); Huari‐Pati Pampa\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>13</jats:sup>\n                      C = −2.01‰ ± 1.32‰, and\n                      <jats:italic>δ</jats:italic>\n                      <jats:sup>18</jats:sup>\n                      O = −8.84‰ ± 0.75‰ (\n                      <jats:italic>n</jats:italic>\n                       = 6).\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>\n                      C\n                      <jats:sub>4</jats:sub>\n                      plants, likely maize, were dietary staples among caregivers who breastfed these individuals and continued to be an important food source throughout their childhood, save for a few individuals from Qasa Pampa. Maize/C\n                      <jats:sub>4</jats:sub>\n                      plant consumption was highest among the one person sampled from the imperial capital. Local and non‐local childhood diets were broadly similar. In sum, child‐rearing practices as related to food provisioning were broadly similar across the heartland of the Wari empire.\n                    </jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Anna Fancher Whittemore",
+        "Thomas J. Snyder",
+        "Tiffiny A. Tung"
+      ],
+      "doi": "10.1002/ajpa.70410",
+      "id": "doi:10.1002/ajpa.70410",
+      "publication_date": "2026-12-10",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《安第斯瓦里帝国核心区童年饮食与迁徙：牙齿釉质的稳定碳氧同位素研究》：该研究通过分析秘鲁瓦里帝国核心区康乔帕塔、卡萨潘帕和瓦里帕蒂潘帕遗址49名个体牙齿釉质的碳氧同位素，探讨胎儿、婴儿和童年饮食及童年居住地，发现玉米等C4植物是主要食物来源，本地与非本地童年饮食大体相似，值得关注古代帝国食物供给与儿童养育实践的研究者阅读。",
+      "title": "Childhood Diet and Migration in the Wari Imperial Heartland of the Andes: Stable Carbon and Oxygen Isotopes From Dental Enamel",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70410",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:b2680a9bdfe869bc6521c939730cc1ca4b46a7945e6fbd925ba5b2d2464b7d51",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《重新评估坎塔布连地区索鲁特文化时期（约距今2.2万至1.95万历年）的生存策略》：该研究聚焦这一时段该地区的生计方式，对理解旧石器时代晚期人类适应与环境关系具有参考价值。",
+      "title": "Re-Evaluating Subsistence Strategies During the Solutrean in the Cantabrian Region (c. 22–19.5 ky cal BP)",
+      "topics": [
+        "subsistence"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://gredos.usal.es/bitstreams/ae46a6a0-2a96-41d6-a078-9b2cd965968f/download&hl=zh-CN&sa=X&d=12523327012344102804&ei=L2Yba7-4N6G16rQProSUwQU&scisig=AC6f9ecWaCYkOFQONvTSM_Me0acf&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=6&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2345c29f50f3655ccc5fb8460ff0d875356cc7e43a50aa0baaa8ff9087830c70",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《解读巴黎盆地晚期旧石器时代马雕塑及其人类学推论》：该研究对巴黎盆地一件晚期旧石器时代马雕塑进行解读，并据此提出人类学推论，值得关注旧石器时代艺术与人类学研究的读者阅读。",
+      "title": "Deciphering a Late Palaeolithic Horse Sculpture in the Paris Basin and Anthropological Inferences",
+      "topics": [],
+      "url": "https://minesparis-psl.hal.science/hal-05896351/",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:ff02fa6bce28943e470f87940add4806f23aaff525b083eb3857744350438f4e",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《青铜时代潟湖聚落的火设施与公共活动：亚得里亚海沿岸的两个案例》：该研究考察亚得里亚海沿岸两处青铜时代潟湖聚落的火设施与公共活动，值得关注其如何借火设施探讨聚落内的 communal 生活。",
+      "title": "Fire installations and communal activities in Bronze Age lagoon settlements: two cases from the Adriatic shores",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352409X26006577&hl=zh-CN&sa=X&d=120981720554783101&ei=L2Yba7-4N6G16rQProSUwQU&scisig=AC6f9ecuZIT0adAKKijiA2v4pl9n&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}

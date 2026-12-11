@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "artists": [
+        "Panda Bear"
+      ],
+      "release_date": "2026-12-11",
+      "release_type": "album",
+      "title": "pb band live 25 at power station"
+    },
+    {
+      "artists": [
+        "GRIPPER"
+      ],
+      "release_date": "2026-12-10",
+      "release_type": "single",
+      "title": "KING OF RATS"
+    },
+    {
+      "artists": [
+        "Mogwai"
+      ],
+      "release_date": "2026-12-10",
+      "release_type": "single",
+      "title": "If Not Destroyed: True"
+    },
+    {
+      "artists": [
+        "Bruce Gilbert"
+      ],
+      "release_date": "2026-10-28",
+      "release_type": "album",
+      "title": "London Orbital"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-12",
+  "schema_version": 1
+}
