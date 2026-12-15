@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "abstract": "Sainte-Maxime Cave is located in the village of Quinson (Alpes-de-Haute-Provence), along the Lower Verdon Gorges in the southern Pre-alps. It is part of a large archaeological complex of several sites in the area that record 400,000 years of cultural and environmental archives stored and showcased at the Musée de Préhistoire des Gorges du Verdon. Sainte-Maxime Cave was first excavated by Henri de Lumley and collaborators between 1959 and 1962. Although there is limited field documentation, these excavations yielded well-preserved Middle Palaeolithic lithic and faunal assemblages. New excavations, initiated in 2024 by Guillaume Porraz and David Pleurdeau aim to clarify several aspects of the site, including formation processes, chronology and history of human and natural agents. This paper presents the first insights from the renewed excavations at Sainte-Maxime and provides a first overview of the associated archaeological collections. Palaeontological analyses suggest the assemblage accumulated during a temperate episode of the Late Pleistocene. Here, we focus in particular on the large and medium sized mammals, which consist primarily of caprines, cervids, and equids, along with a few carnivores. Although the assemblage is significantly fragmented, its global preservation is remarkable for the region. Overall, bone surfaces are fresh with limited evidence of trampling or of alterations related to atmospheric agents. Surface modifications caused by carnivores vary in frequency depending on the specific sectors and stratigraphic units. Evidence of human activity is scarce but well-defined, including cut marks and fresh bone fracturing. Preliminary results point towards a diversified origin of the faunal accumulation, suggesting an intertwined action of avian and mammalian predators for the small fauna, and both carnivores, human and natural death of cave-dwelling species for the large and middle sized assemblage. The cave seems to have been frequented by Neanderthal populations during brief visits. The analysis of the large and medium sized mammal assemblage sheds new lights into the site function, subsistence practices, and the intertwined roles of humans and carnivores in the formation and occupation of the site.",
+      "authors": [
+        "Antigone Uzunidis",
+        "Aurore Val",
+        "David Pleurdeau",
+        "Juliette Laporte",
+        "Louise Purdue",
+        "Porraz, Guillaume, E"
+      ],
+      "doi": "",
+      "id": "openalex:w7252355475",
+      "publication_date": "2026-10-20",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《法国上普罗旺斯阿尔卑斯省韦尔东峡谷圣马克西姆洞穴中旧石器时代中期遗址的初步认识：聚焦大型与中型动物群组合》：该研究基于2024年重启发掘的初步成果，分析以山羊类、鹿类和马科为主的大型与中型哺乳动物组合，发现骨骼保存良好但人类活动痕迹稀少而明确，包括切割痕与新鲜骨折，提示尼安德特人曾短暂到访，并揭示食肉动物与人类在遗址形成中的交织作用，值得关注其对遗址功能…",
+      "title": "First insights into the Middle Palaeolithic site of Sainte-Maxime Cave (Verdon Gorges, Alpes-de-Haute-Provence, France): a focus on the large and medium sized faunal assemblage",
+      "topics": [
+        "cut marks",
+        "faunal assemblage",
+        "Middle Palaeolithic",
+        "Neanderthal",
+        "subsistence"
+      ],
+      "url": "https://hal.science/hal-05906991",
+      "venue": "HAL",
+      "work_type": "proceedings_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Archaeological excavations at La Grande Rivoire rockshelter (northern French Alps), conducted over nearly four decades (1986–2024), have provided significant evidence of human occupation throughout the Mesolithic period (10th–6th millennium cal.\n                    <jats:sc>bce</jats:sc>\n                    ). These excavations have yielded a large assemblage of faunal remains, enabling a detailed reconstruction of local resource exploitation practices based on diverse and well‐preserved faunal spectra. However, the high degree of fragmentation observed in the osteological remains, together with the morphological similarities between the skeletal elements of roe deer (\n                    <jats:styled-content style=\"fixed-case\">\n                      <jats:italic>Capreolus capreolus</jats:italic>\n                    </jats:styled-content>\n                    ) and chamois (\n                    <jats:italic>\n                      <jats:styled-content style=\"fixed-case\">Rupicapra rupicapra</jats:styled-content>\n                      )\n                    </jats:italic>\n                    raises questions about potential methodological biases inherent in traditional archaeozoological analyses. To address these limitations, Zooarchaeology by Mass Spectrometry (ZooMS) was applied to analyze collagen proteins extracted from 196 bone samples. This approach aimed to refine our understanding of Mesolithic hunting practices in mountain environments and identify trends in resource use. The results confirm the scarcity of the chamois throughout the sequence, probably due to the difficulty of hunting this species in forested environments, leading to a more opportunistic hunt than for the other species. Roe deer, on the other hand, is better represented. ZooMS also improved the taxonomic identification of fetal bones, leading to the identification of previously unrecognized taxa. The results suggest that hunting focused primarily on herds of females and their young throughout the Mesolithic period.\n                  </jats:p>",
+      "authors": [
+        "Alexandre Angelin",
+        "Fabrice Bray",
+        "Louise Derbord",
+        "Sandrine Costamagno"
+      ],
+      "doi": "10.1002/oa.70194",
+      "id": "doi:10.1002/oa.70194",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《利用ZooMS与动物考古学评估法国伊泽尔大里瓦尔岩棚的中石器时代狩猎策略》：该研究对拉格朗德里瓦尔岩棚出土的196份骨骼样本进行胶原蛋白质谱分析，以弥补传统动物考古学在高破碎度及狍与岩羚羊骨骼形态相似情况下的鉴定偏差，结果确认岩羚羊稀少、狍更为常见，并改善了胎儿骨骼的种属鉴定，提示中石器时代狩猎主要针对雌性群体及其幼崽，适合关注动物考古方法与山地狩猎策略…",
+      "title": "Assessing Mesolithic Hunting Strategies Using ZooMS and Zooarchaeology at La Grande Rivoire Rockshelter (Isère, France)",
+      "topics": [
+        "zooarchaeology"
+      ],
+      "url": "https://doi.org/10.1002/oa.70194",
+      "venue": "International Journal of Osteoarchaeology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Bing Wang",
+        "Bohan Shi",
+        "Jingyi Shang",
+        "Jun Chen",
+        "Leon Nahuel Torres",
+        "Wenpei Pei",
+        "Xiao Shi",
+        "Yan Liu",
+        "Yuling Na"
+      ],
+      "doi": "10.1080/08912963.2026.2751663",
+      "id": "doi:10.1080/08912963.2026.2751663",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《评估代用指标完整性：中国东北松辽平原中更新世冷杉化石的多指标分析》：该研究通过多指标分析评估松辽平原中更新世冷杉化石的代用指标完整性，对理解古植被与古环境重建的可靠性具有参考价值。",
+      "title": "Assessing proxy integrity: multi-proxy analysis of Middle Pleistocene fossil\n                    <i>Abies</i>\n                    in Songliao Plain, Northeast China",
+      "topics": [
+        "Middle Pleistocene"
+      ],
+      "url": "https://doi.org/10.1080/08912963.2026.2751663",
+      "venue": "Historical Biology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>Resource misallocation stalls agricultural development: Smallholders worldwide face complex trade-offs in allocating scarce resources across competing demands under heterogeneous constraints. However, agricultural policies and advisory services often remain one-size-fits-all or focus on a single lever (an input, a crop, or a practice), leaving misalignment and allocative trade-offs—and their consequences for household outcomes—largely unaddressed. We help close this gap by operationalizing whole-farm optimization—long confined to model-based simulation—as a personalized extension tool and demonstrating its practical value through a randomized field experiment with smallholders in Mozambique. Treated households received farm-wide allocation plans generated entirely from their own data and designed to maximize total net crop income subject to resource, subsistence, and livelihood constraints. The intervention increased net crop income as well as crop profit after valuing family labor. Behavioral evidence indicates reallocation toward model-recommended crops. We found no evidence of deterioration in nutrition, livestock assets, or nonfarm earnings; the crop income gains translated into higher total household income. These findings highlight the promise of turning whole-farm planning into empirically grounded decision support to improve profitability and raise income among smallholders.</jats:p>",
+      "authors": [
+        "Junji Koide",
+        "Cassamo Sumila",
+        "Guenwoo Lee"
+      ],
+      "doi": "10.1073/pnas.2616111123",
+      "id": "doi:10.1073/pnas.2616111123",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《全农场优化提供的个性化建议帮助小农户提高盈利能力并增加收入》：该研究将全农场优化转化为个性化推广工具，并在莫桑比克小农户中开展随机田间试验，发现基于农户自身数据制定的农场整体配置方案提高了净作物收入，且未损害营养、牲畜资产或非农收入，值得关注其如何为小农户决策支持提供实证依据。",
+      "title": "Personalized advice from whole-farm optimization helps smallholders improve profitability and raise income",
+      "topics": [
+        "subsistence"
+      ],
+      "url": "https://doi.org/10.1073/pnas.2616111123",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>A new shrew species, Sorex sp. nov., is described from mixed coniferous forests at mid-elevations (2,300–2,600 m) in the southern San Juan Mountains, CO, United States. Based on craniodental morphology, including distinct unicuspid sizes (e.g., 3rd unicuspid &amp;gt;4th unicuspid), this species is part of the speciose Sorex cinereus species group in North America and Siberia and group membership is confirmed with mitogenome and nuclear phylogenetic placement, illustrating that this shrew forms a well-supported monophyletic group divergent from other described species. Morphologically, Canonical Variates Analysis was able to correctly distinguish the new species from other western North American members of the clade (S. cinereus, S. haydeni, S. lyelli, S. preblei) most of the time using external morphology (78%) and uniformly using craniodental characteristics (100%). The new species is distinguished by its small body size (head-body length = 69–87 mm; weight = 1.1–3 g), short unicuspid row (1.46–2.08 mm), and small 4th unicuspid (basal area = 0. 09–0. 24 mm2; basal circumference = 1.14–2.18 mm). Only 9 individuals at 2 sites have been detected with a considerable trapping effort in the region over multiple years (&amp;gt;125,000 trap nights), thus low abundance of the species and small geographic range indicate a potential species of conservation concern.</jats:p>",
+      "authors": [
+        "Cameron Pittman",
+        "Christy M McCain",
+        "Jingchun Li",
+        "Ryan A St Laurent"
+      ],
+      "doi": "10.1093/jmammal/gyag112",
+      "id": "doi:10.1093/jmammal/gyag112",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《描述一种来自科罗拉多州西南部的新发现哺乳动物（真盲缺目，鼩鼱科，鼩鼱属）》：该研究基于颅齿形态与线粒体基因组、核基因系统发育分析，描述了一种产自科罗拉多州南部圣胡安山中海拔针叶林的新鼩鼱物种，其体型小、单尖齿列短，可借颅齿特征与北美西部近缘种稳定区分，且多年大量诱捕仅发现9只个体，提示其分布范围狭小、值得关注保护状况。",
+      "title": "Describing a newly discovered mammal (Eulipotyphla, Soricidae,\n                    <i>Sorex</i>\n                    ) from Southwest Colorado",
+      "topics": [
+        "dental morphology"
+      ],
+      "url": "https://doi.org/10.1093/jmammal/gyag112",
+      "venue": "Journal of Mammalogy",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    <jats:list>\n                      <jats:list-item>\n                        <jats:p>The application of metagenomics in ancient DNA (aDNA) research is rapidly expanding, driven in particular by advances in sedimentary aDNA research and sequencing technologies. Although many ancient DNA studies rely on broadly similar bioinformatic strategies, there is still no single standardized, widely adopted workflow. These differences can directly affect how efficiently past biodiversity can be reconstructed and authenticated from the various archives analysed using ancient metagenomic approaches. Although a few pipelines tackle the processing of ancient DNA data from shotgun sequencing, the ones applied to metagenomic datasets are scarce and often resource‐intensive or challenging to install, update or extend with new tools and parameters.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>metaJAM, a scalable and user‐friendly pipeline, is presented here to specifically address the challenges of metagenomic aDNA analyses of eukaryotes. The pipeline has been designed in Nextflow to ensure continuous development and can be used on different high‐performance computing (HPC) clusters. metaJAM integrates all key steps required for ancient DNA metagenomic analyses, from raw sequencing data pre‐processing to microbial filtering, taxonomic assignment via competitive iterative mapping against Bowtie 2 reference indexes and reassignment using lowest common ancestor (LCA) inference. Validation and authentication are performed using the post‐LCA toolkit bamdam together with alignment to an exhaustive reference database using MMseqs2. It allows users to choose among alternative tools and generates a series of plots to support data visualization and taxon authentication.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>metaJAM differs from existing pipelines through its implementation of rigorous filtering of microbial‐like reads by Kraken 2 classification and masking microbial‐like regions, iterative or parallel Bowtie 2 mapping, validation of the detected taxa and integration of up‐to‐date tools for ancient metagenomic analysis, along with diagnostic plots that help users assess the reliability of taxonomic assignments and visualize their data.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>It complies well with limited computational resources, customized databases for taxonomical groups, and provides an accessible workflow to support the investigation of metagenomic ancient datasets originating from both shotgun and hybridization capture. Its applications span a range of contexts, from ecosystem reconstructions in environmental aDNA archives such as sediments, to metagenomic studies on archaeological artefacts and even taxonomic identification of undiagnosed biological materials.</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>",
+      "authors": [
+        "Benjamin Guinet",
+        "Chenyu Jin",
+        "Ernst Johnson",
+        "Jamie Alumbaugh",
+        "Nathan Martin"
+      ],
+      "doi": "10.1111/2041-210x.70468",
+      "id": "doi:10.1111/2041-210x.70468",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《metaJAM：面向沉积古DNA的Nextflow集成宏基因组工作流》：该研究提出可扩展、易用的Nextflow流程，整合预处理、微生物过滤、迭代比对分类与LCA推断及验证，并生成诊断图，适合资源有限条件下分析沉积物等古DNA宏基因组数据。",
+      "title": "<scp>metaJAM</scp>\n                    : A Nextflow integrated metagenomic workflow for sedimentary ancient\n                    <scp>DNA</scp>",
+      "topics": [
+        "ancient DNA"
+      ],
+      "url": "https://doi.org/10.1111/2041-210x.70468",
+      "venue": "Methods in Ecology and Evolution",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Physiological clubfoot is a normal transient configuration of the developing human foot, but the morphogenetic processes by which this configuration becomes attenuated during prenatal development remain incompletely understood. We analyzed 47 human embryonic and early fetal specimens from the Kyoto Collection using high‐resolution three‐dimensional reconstruction and morphometric measurements. Representative axes and planes were defined for the lower leg and major foot regions, and projection‐based angular relationships were quantified in posterior, lateral, and plantar projections. The physiological clubfoot configuration became progressively attenuated from Carnegie stage 20 through the early fetal period. In posterior projection, posterior tibial inclination was associated primarily with proximal projected angular relationships during the late embryonic period, but with more integrated regional realignment involving the hindfoot and transverse tarsal region during the early fetal period. In lateral projection, sagittal tibial inclination showed its strongest association with the talocrural region and the talocrural–subtalar angular relationship during the early fetal period. In plantar projection, forefoot abduction progressively decreased, accompanied by remodeling across the midfoot and forefoot. Differential projected rotation among adjacent representative planes further suggested the emergence of a spiral‐like projection pattern of regional alignment in the developing foot. These findings suggest that attenuation of physiological clubfoot represents a coordinated, stage‐dependent morphogenetic transition involving the hindfoot, midfoot, and forefoot. This study provides a three‐dimensional morphometric framework for understanding regional skeletal realignment during prenatal human foot development.</jats:p>",
+      "authors": [
+        "Akio Yoneyama",
+        "Hirohiko Imai",
+        "Hiroki Otani",
+        "Jun Matsubayashi",
+        "Kentaro Kimura",
+        "Kouki Matsuda",
+        "Kouki Matsuda, Syotaro Tamura, Yuki Yamato, Kentaro Kimura, Toru Kanahashi, Sena Fujii, Jun Matsubayashi, Hirohiko Imai, Hiroki Otani, Akio Yoneyama, Shigehito Yamada, Tetsuya Takakuwa",
+        "Sena Fujii",
+        "Shigehito Yamada",
+        "Syotaro Tamura",
+        "Tetsuya Takakuwa",
+        "Toru Kanahashi",
+        "Yuki Yamato"
+      ],
+      "doi": "10.1002/ar.70411",
+      "id": "doi:10.1002/ar.70411",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《发育中人足生理性马蹄内翻在减弱过程中的区域重排：一项三维形态计量学研究》：该研究利用京都收藏的47例人胚胎及早期胎儿标本进行高分辨率三维重建与形态计量，量化了从卡内基第20期至早期胎儿期生理性马蹄内翻逐渐减弱过程中后足、中足与前足的区域角度关系变化，并提示出现螺旋状排列模式，为理解产前人足骨骼的区域重排提供了三维形态计量框架，值得关注足部发育形态学的研究…",
+      "title": "Regional realignment of the developing human foot during attenuation of the physiological clubfoot: A three‐dimensional morphometric study",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70411",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    }
+  ],
+  "schema_version": 1
+}

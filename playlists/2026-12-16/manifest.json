@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "artists": [
+        "Acidgvrl",
+        "Yûmi"
+      ],
+      "release_date": "2026-12-16",
+      "release_type": "single",
+      "title": "Why do you like me now?"
+    },
+    {
+      "artists": [
+        "王菲"
+      ],
+      "release_date": "2026-12-15",
+      "release_type": "ep",
+      "title": "是名王菲"
+    },
+    {
+      "artists": [
+        "Able Baker"
+      ],
+      "release_date": "2026-10-02",
+      "release_type": "album",
+      "title": "Able Baker"
+    },
+    {
+      "artists": [
+        "Kinyesi"
+      ],
+      "release_date": "2026-12-14",
+      "release_type": "album",
+      "title": "Las Vegas Grim Reaper"
+    },
+    {
+      "artists": [
+        "Oren Ambarchi"
+      ],
+      "release_date": "2026-10-23",
+      "release_type": "album",
+      "title": "Prophetic Perfect Tense"
+    },
+    {
+      "artists": [
+        "Giuseppe Antonuccio"
+      ],
+      "release_date": "2026-12-13",
+      "release_type": "ep",
+      "title": "Onda di marea"
+    },
+    {
+      "artists": [
+        "skyfall beats",
+        "LAGXNA",
+        "Senkya"
+      ],
+      "release_date": "2026-12-11",
+      "release_type": "single",
+      "title": "just because"
+    },
+    {
+      "artists": [
+        "ANNĒ"
+      ],
+      "release_date": "2026-12-11",
+      "release_type": "album",
+      "title": "The Memory That Never Existed"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-16",
+  "schema_version": 1
+}
