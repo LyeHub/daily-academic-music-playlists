@@ -1,0 +1,642 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Palaeolithic bone material is regularly found on beaches along the North Sea coast, originating from local or offshore Pleistocene deposits, including from the Cromer Forest bed Formation (CFbF, ~ 2.0–0.5 million years old). Their taxonomic identification is often hindered by heavy fragmentation and weathering. Therefore, we aim to test the extent to which collagen fingerprinting or Zooarchaeology by Mass Spectrometry (ZooMS) can provide taxonomic identifications by assessing variations in their collagen type I. In this study, we apply ZooMS to bone material (\n                    <jats:italic>n</jats:italic>\n                     = 44) recovered from various beach and offshore contexts across east England, covering MIS-3 (~ 57,000–29,000 BP), MIS-6/7 (~ 243,000-123,000 BP), and the CFbF (MIS-21 to 13, ≥ 500,000 BP). Results indicate excellent collagen preservation in the MIS-3 and 6/7 contexts, with more variable results for the CFbF. No clear link was observed between bone surface preservation and ZooMS identification success. Species identified are dominated by Rhinocerotidae and Elephantidae, alongside\n                    <jats:italic>Bos/Bison</jats:italic>\n                    , Equidae, Cervid/Saiga and one carnivore. Overall, this study illustrates how ZooMS can be applied successfully to Lower Palaeolithic bone material, including from coastal and offshore deposits more than 500,000 years old. This now opens up the potential for larger-scale ZooMS studies of material dredged up from across the North Sea, to gain further insights into species diversity and richness, and assess chronostratigraphic correlations to specific Pleistocene mammalian biostratigraphies.\n                  </jats:p>",
+      "authors": [
+        "Geoff M. Smith",
+        "Karen Ruebens",
+        "Rachel Bynoe"
+      ],
+      "doi": "10.1007/s41982-026-00285-y",
+      "id": "doi:10.1007/s41982-026-00285-y",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《英格兰东部诺福克与埃塞克斯海滩及近海环境早至晚更新世骨骼的胶原蛋白指纹分析（ZooMS）》：该研究对44件来自海滩与近海环境的骨骼样本应用ZooMS进行物种鉴定，发现MIS-3与MIS-6/7样本胶原保存良好，并成功鉴定出犀科、象科等类群，值得关注其如何为下旧石器时代及50万年前以上近海沉积骨骼的分类与生物地层对比提供可行途径。",
+      "title": "Collagen Fingerprinting (ZooMS) of Early to Late Pleistocene Bone from Beach and Offshore Contexts in Norfolk and Essex (East England)",
+      "topics": [
+        "Lower Palaeolithic",
+        "zooarchaeology"
+      ],
+      "url": "https://doi.org/10.1007/s41982-026-00285-y",
+      "venue": "Journal of Paleolithic Archaeology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Bayesian tip‐dating has increasingly been used to estimate the ages of fossil taxa, including specimens and lineages with uncertain chronology, yet the reliability of such estimates under sparsely or unevenly dated fossil sampling remains poorly understood. Here, we evaluate how the loss of tip age information affects phylogenetic age estimation using a hominin morphological dataset as an empirical case study.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>We analyzed a craniodental character matrix of fossil and extant primates using a fixed tree topology and a relaxed morphological clock framework, with fossil terminal ages represented by conservative minimum ages compiled from the literature. Age information was then withheld under varying holdout treatments to assess how accurately these geological ages could be recovered as tip dates became increasingly sparse.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Across analyses, reduced age information caused inferred fossil ages to occupy a narrower temporal range than the geological ages of the sampled taxa. Error was not distributed evenly across taxa but was patterned in part by the temporal structure of the dataset, with taxa in more densely sampled portions of the fossil record generally showing greater stability than more temporally isolated taxa.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>These results show that phylogenetic age estimation is strongly influenced by the amount and distribution of dated‐fossil sampling. More broadly, they suggest that even when inferred time trees appear internally coherent, sparse or uneven terminal age information can compress the temporal breadth of the fossil record and alter evolutionary interpretations derived from tip‐dated analyses.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Ashley S. Hammond",
+        "Nicholas W. Post",
+        "Nicholas W. Post, Ashley S. Hammond, Ward C. Wheeler",
+        "Ward C. Wheeler"
+      ],
+      "doi": "10.1002/ajpa.70417",
+      "id": "doi:10.1002/ajpa.70417",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《评估用于古人类年龄估计的化石年代校准》：该研究以古人类形态数据集为案例，考察在化石年代信息稀疏或不均匀时，贝叶斯末端定年对化石年龄估计的可靠性，发现年代信息减少会使推断年龄的时间范围收窄，且误差分布受数据集时间结构影响，值得关注古人类年代推断与系统发育定年方法的研究者阅读。",
+      "title": "Evaluating Fossil Date Calibrations for Hominin Age Estimation",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://doi.org/10.1002/ajpa.70417",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Andreu Ollé",
+        "Lena Asryan",
+        "Juan Luis Fernández‐Marchena",
+        "Antonella Pedergnana",
+        "Adrián Arroyo",
+        "Paula Mateo-Lomba",
+        "Görkem Cenk Yeşilova",
+        "Tamar Bitchashvili",
+        "Andión Arteaga-Brieba",
+        "Paula García-Medrano",
+        "Xose Pedro Rodriguez-Álvarez",
+        "Robert SALA RAMOS",
+        "Marina Mosquera"
+      ],
+      "doi": "",
+      "id": "openalex:w7252527361",
+      "publication_date": "2026-08-31",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《阿塔普埃尔卡早中更新世石器组合中的工具使用模型》：该研究聚焦西班牙布尔戈斯阿塔普埃尔卡遗址早中更新世石器组合中的工具使用模式，为理解古人类技术行为与石器功能提供了具体分析，值得关注旧石器考古与古人类技术演化的读者阅读。",
+      "title": "Tool-use models in the Early and Middle Pleistocene lithic assemblages from Atapuerca (Burgos, Spain)",
+      "topics": [
+        "Atapuerca",
+        "Middle Pleistocene"
+      ],
+      "url": "https://hal.science/hal-05909704",
+      "venue": "HAL",
+      "work_type": "conference-paper"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The Late Middle Pleistocene (LMP) witnessed major biological and cultural changes in human evolution, especially in Africa and Western Eurasia, such as the emergence of anatomically modern humans, accelerating pace of innovations in lithic and organic technologies, and the appearance of new behaviors like long-distance hunting or pigment use. In contrast, the archaeological record in East Asia, particularly in South China has long been regarded as relatively “static” during this period. With new discoveries and accumulating materials in recent years, it is now possible and necessary to synthesize and reassess lithic technological developments in this region. Our study shows that in the LMP, lithic technologies showed pronounced regional variations in the three sub-regions within South China: the Yangtze River Valley (YRV), the Yunnan-Guizhou Plateau (YGP), and the Southeastern Coastal Region (SCR). Compared with earlier phases, major technical shifts in the LMP include changes in core reduction schemes like more widespread centripetal flaking methods, a more systematic production of large-flakes and Large Cutting Tools (LCT) shaping, as well as a higher proportion of flake tools and more complex tool assemblages. These new traits, while differing from contemporaneous developments in Africa and Western Eurasia, highlight the plurality of cultural trajectories, together shaping the broader mosaic of Paleolithic human development.</jats:p>",
+      "authors": [
+        "Benjamin Schürch",
+        "Haoyue Hu"
+      ],
+      "doi": "10.1007/s12520-026-02596-1",
+      "id": "doi:10.1007/s12520-026-02596-1",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《华南中更新世晚期石器技术：系统综述》：该研究系统梳理华南中更新世晚期石器技术，指出长江流域、云贵高原和东南沿海三个亚区存在明显区域差异，并归纳出向心剥片、大石片与大型切割工具加工、石片工具比例上升等技术转变，有助于重新审视东亚旧石器文化发展的多样性与动态性。",
+      "title": "Lithic technologies during the Late Middle Pleistocene in South China: a systematic review",
+      "topics": [
+        "Middle Pleistocene"
+      ],
+      "url": "https://doi.org/10.1007/s12520-026-02596-1",
+      "venue": "Archaeological and Anthropological Sciences",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Aiyi Hou",
+        "Bo Li",
+        "Huarui Lei",
+        "Huijie Mei",
+        "Jia-Fu Zhang",
+        "Jiajing Wang",
+        "Jiawen Li",
+        "Manyue Li",
+        "Qinghao Ma",
+        "Songxi Du",
+        "Xue Rui",
+        "Yanting Chen",
+        "Yuhe Shen",
+        "Yujie Guo"
+      ],
+      "doi": "10.1360/s11430-025-2133-1",
+      "id": "doi:10.1360/s11430-025-2133-1",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《中国北方泥河湾盆地中更新世晚期古人类适应：南百山旧石器遗址的年代与环境证据》：该研究基于南百山旧石器遗址的年代与环境证据，探讨泥河湾盆地中更新世晚期古人类的适应问题，为理解该区域古人类活动与古环境背景的关系提供了新的年代学与环境线索，值得关注旧石器考古与古人类演化研究的读者阅读。",
+      "title": "Late Middle Pleistocene hominin adaptations in the Nihewan Basin of North China: Chrono-environmental evidence from the Paleolithic site of Nanbaishan",
+      "topics": [
+        "hominin",
+        "Middle Pleistocene",
+        "Nihewan Basin"
+      ],
+      "url": "https://doi.org/10.1360/s11430-025-2133-1",
+      "venue": "Science China Earth Sciences",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "by Kseniya K. Kolobova, Hugues Plisson, Aliona V. Kharevich, Anastasiya S. Kolyasnikova, Pavel V. Chistyakov, Malvina Baumann, Marc Thomas, Sylvain Renou, Jean Philippe Faivre, Erwan Vaissia, Guillaume Guérin, Svetlana V. Shnaider, Andrey I. Krivoshapkin, William Rendu Traditional studies of Quina Mousterian lithic assemblages, reliant on the analysis of discarded tools, are inherently constrained by the biases of final-stage use behavior. This study offers a methodological refinement by focusing on the by-products of tool maintenance: resharpening and recycling flakes. We argue that these flakes serve as a critical proxy for understanding tool life-history and mobility when the parent scrapers are absent from the assemblage. Their identification, based on technological criteria, is corroborated by an independent measurement separating them from core reduction products of the same layer. Our analysis of 896 flakes from the Quina layer 22 at Chez-Pinaud (France) reveals a cyclical maintenance sequence in which resharpening removals hold the working edge at 45°–57° until it can no longer be restored, at which point a recycling removal creates a new but steeper edge (55.5°–66°) that subsequent resharpening brings back to a working angle. By calculating the Theoretical Thickness of the Quina Scraper (TTQS) from large resharpening and recycling flakes, we then identify a marked offset between the thicknesses inferred for the parent scrapers and those of the scrapers discarded at the site. Because retouch on a Quina scraper retreats toward the point of maximum thickness and reaching it marks exhaustion, thickness behaves conservatively over the working life of these tools, unlike the dimensions of a core; the offset therefore cannot be attributed to on-site reduction alone. It is consistent instead with the selective removal of large, still-serviceable scraper-cores from the occupation. This inference concerns tools made on resharpening and recycling flakes and their parent scrapers rather than the assemblage as a whole. These results indicate that the outgoing component of Middle Palaeolithic lithic economies is accessible through debitage, and not only through what was left behind.",
+      "authors": [
+        "Aliona V. Kharevich",
+        "Anastasiya S. Kolyasnikova",
+        "Andrey I. Krivoshapkin",
+        "Erwan Vaissia",
+        "Guillaume Guérin",
+        "Hugues Plisson",
+        "Jean Philippe Faivre",
+        "Kseniya K. Kolobova",
+        "Malvina Baumann",
+        "Marc Thomas",
+        "Pavel V. Chistyakov",
+        "Svetlana V. Shnaider",
+        "Sylvain Renou",
+        "William Rendu"
+      ],
+      "doi": "10.1371/journal.pone.0364302",
+      "id": "doi:10.1371/journal.pone.0364302",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:PLOS ONE"
+      ],
+      "summary": "《以再修锐与回收石片作为基纳莫斯特文化中尼安德特人流动性的代理指标》：该研究聚焦工具维护产生的再修锐与回收石片，分析法国Chez-Pinaud遗址基纳层22的896件石片，揭示刮削器刃角循环维护序列，并通过推算母体刮削器理论厚度发现其与遗址废弃刮削器厚度存在明显偏差，为从石制品副产品推断古人类流动性提供了方法改进，值得关注。",
+      "title": "Resharpening and recycling flakes as a proxy for Neanderthal mobility in the Quina Mousterian",
+      "topics": [
+        "Middle Palaeolithic",
+        "Neanderthal"
+      ],
+      "url": "https://doi.org/10.1371/journal.pone.0364302",
+      "venue": "PLOS One",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>\n                    Stable isotope analysis is one of the principal tools for palaeoenvironmental reconstruction. However, palaeoenvironmental interpretation of δ\n                    <jats:sup>18</jats:sup>\n                    O and δ\n                    <jats:sup>13</jats:sup>\n                    C values preserved in land snail shells still requires further verification and refinement. This study evaluated their potential to reconstruct Late Pleistocene and Holocene climatic and environmental changes. Isotopic niche analysis was also applied to characterise species’ ecological preferences and compare fossil and modern records. The study was carried out at Shelter in Smoleń III (Kraków–Częstochowa Upland), a unique cave site preserving an almost 2-metre-thick sediment sequence. Five land snail species were analysed:\n                    <jats:italic toggle=\"yes\">Laciniaria plicata, Isognomostoma isognomostomos, Gonyodiscus rotundatus, Discus ruderatus</jats:italic>\n                    and\n                    <jats:italic toggle=\"yes\">Vallonia tenuilabris</jats:italic>\n                    . The δ\n                    <jats:sup>18</jats:sup>\n                    O values mainly reflected the relative humidity of the local microenvironment, whereas δ\n                    <jats:sup>13</jats:sup>\n                    C values were mainly controlled by vegetation structure, plant water stress and the snails’ diet. The isotopic results were consistent with palaeoenvironmental reconstructions based on malacological analyses, providing an independent line of evidence that strengthens the interpretation of climatic and environmental changes recorded in the sediment sequence. The isotopic niche analysis revealed species-specific differences in temporal changes in ellipse position and SEAc. These findings demonstrate that stable isotope values preserved in land snail shells provide valuable information on local environmental conditions; however, their interpretation requires integration with other palaeoenvironmental proxies.\n                  </jats:p>",
+      "authors": [
+        "Izabela Cabała",
+        "Maciej T. Krajcarz",
+        "Magdalena Radzikowska",
+        "Marcin Szymanek"
+      ],
+      "doi": "10.1177/09596836261507217",
+      "id": "doi:10.1177/09596836261507217",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《中欧温带陆生蜗牛壳碳氧同位素变异性：来自现代生物群落的启示及化石埋藏群古生态重建潜力》：该研究分析波兰Smoleń III洞穴近2米沉积序列中五种陆生蜗牛壳的δ18O与δ13C，发现氧同位素主要反映局地微环境相对湿度、碳同位素主要受植被结构、植物水分胁迫和蜗牛食性控制，结果与软体动物分析的古环境重建一致，并揭示物种间同位素生态位的差异，值得关注其如何为晚…",
+      "title": "Carbon and oxygen isotopic variability in land snail shells from temperate Central Europe: Insights from modern biocenoses and palaeoecology reconstruction potential for fossil taphocenoses",
+      "topics": [
+        "palaeoenvironment",
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1177/09596836261507217",
+      "venue": "The Holocene",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    This paper presents an up‐to‐date synopsis of the archaeological record of early human habitation on the Indonesian island of Sulawesi. The main areas of interest are the initial dispersal of archaic hominins east of the Wallace Line, the pattern and timing of settlement by\n                    <jats:italic>Homo sapiens</jats:italic>\n                    , and the emergence of a distinctly modern human behavioural repertoire, including rock art, on the island. Sulawesi's large size and central location in Wallacea, as well as its proximity to the edge of the adjacent Asian mainland (Sunda), suggest that it may have been the key conduit through which hominin taxa dispersed from the Afro‐Eurasian landmass into Wallacea and beyond. Excavations in the Walanae Depression of South Sulawesi have now yielded in situ stone artefacts dating to at least 1.04 million years ago (Ma). This finding demonstrates a hominin presence on the island during the Early Pleistocene. Recent investigations have also revealed a hand stencil with a minimum age of 67.8 ka on the island of Muna in southeastern Sulawesi, as well as a narrative cave art scene with a minimum age of 51.2 ka in Maros–Pangkep in the island's southwestern peninsula. Additionally, deep‐trench excavations have uncovered cultural materials with a time‐depth of at least 100 ka at Leang Burung 2 in Maros–Pangkep. A similar record has been exposed with potentially much earlier time‐depth at nearby Leang Bulu Bettue. Both sites have yielded evidence for a major behavioural disconformity during the Late Pleistocene dating to around 40 ka. Although this pronounced shift in cultural activities can be interpreted in different ways, one possibility is that it marks a hominin turnover event; that is, the behavioural disconformity signals the replacement of an archaic hominin population by our species.\n                  </jats:p>",
+      "authors": [
+        "Adam Brumm",
+        "Basran Burhan",
+        "Budianto Hakim"
+      ],
+      "doi": "10.1002/arco.70036",
+      "id": "doi:10.1002/arco.70036",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《相隔的世界：苏拉威西岛更新世人类占据情况综述》：该文梳理了苏拉威西岛早期人类居住的考古记录，涉及古人类越过华莱士线的扩散、智人的定居时间与模式以及岩画等现代行为特征的出现，并介绍了至少104万年前的原地石器、距今至少6.78万年的手印模板和5.12万年的叙事性洞穴艺术等发现，值得关注古人类迁徙与行为演化研究的读者阅读。",
+      "title": "A World Apart: A Review of the Pleistocene Human Occupation of Sulawesi",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://doi.org/10.1002/arco.70036",
+      "venue": "Archaeology in Oceania",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "This paper presents the archaeology of the southern African kingdom of Eswatini as a long and increasingly complex cultural sequence extending from the Early Stone Age to recent Farming Communities. By integrating spatial and chronological mapping, the study demonstrates how river valleys, mineral resources, shelters and upland landscapes structured human activity across different periods. Evidence for the Early Stone Age remains sparse and largely surface-based, with sites highlighting both the importance of erosional processes and the limited state of current research. In contrast, the Middle Stone Age is a better-documented period, with sites such as Lion Cavern and Sibebe contributing significantly to debates on ochre mining, symbolic behaviour, technological continuity and the transition to Later Stone Age technologies. The Later Stone Age record is dominated by rock art sites, particularly in the Highveld, although this pattern likely reflects preservation and research biases rather than actual settlement intensity. Siphiso Shelter is, so far, the best-stratified long-term sequence for this period. Farming Community archaeology remains poorly understood, especially for the Early Farming Communities phase, yet available evidence points to possible connections with eastern coastal traditions and migration routes through the Lubombo corridor from Mozambique. This paper argues that archaeological distributions in Eswatini cannot, as yet, be interpreted as a consequence of behavioural patterns because survey coverage has concentrated around accessible areas and many sites have been affected by mining, agriculture and infrastructure development.",
+      "authors": [
+        "Jörg Linstädter",
+        "Brandi Lee MacDonald",
+        "Bob Forrester",
+        "Sabrina Stempfle",
+        "Christian Hartl-Reiter",
+        "Stephan M Woodborne",
+        "Gregor D. Bader"
+      ],
+      "doi": "10.1080/0067270x.2026.2770992",
+      "id": "doi:10.1080/0067270x.2026.2770992",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《考察南部非洲斯威士兰从石器时代到农耕时期遗址空间与年代分布格局——综述》：该文整合空间与年代制图，梳理斯威士兰从早期石器时代至近代农耕社群的文化序列，讨论河谷、矿产资源、岩棚与高地景观如何塑造不同时期的人类活动，并指出调查覆盖与保存偏差对遗址分布解释的限制，适合关注南部非洲石器时代与农耕考古的读者。",
+      "title": "Investigating spatial and chronological site distribution patterns from the Stone Age to the Farming Period in Eswatini, southern Africa — a review",
+      "topics": [
+        "Middle Stone Age"
+      ],
+      "url": "https://doi.org/10.1080/0067270x.2026.2770992",
+      "venue": "Azania Archaeological Research in Africa",
+      "work_type": "article"
+    },
+    {
+      "abstract": "The well-established magnetochronology of the Paleolithic sites in the Nihewan Basin, northern China has provided significant insights into our understanding of early human settlement and adaptation in high northern latitudes of eastern Asia. Here we contribute to this topic by presenting high-resolution magnetostratigraphy of the Zhaopo sedimentary sequence bearing the Zhaopo Paleolithic site. Results show that the Zhaopo sedimentary sequence recorded the Brunhes chron and the upper Matuyama chron, including the Jaramillo subchron. Stratigraphic correlation in terms of lithostratigraphy, magnetic susceptibility and magnetic polarity stratigraphy between the Zhaopo section and adjacent sections suggests that the Zhaopo site is roughly contemporary with the Xiaochangliang Paleolithic site, which has been previously dated to approximately 1.36 Ma. Our new finding, coupled with previously published magnetochronologic data in the Nihewan Basin, reveals two periods of prominent early human flourishing in the high-latitude Nihewan Basin: one is around the period of formation of the Xiaochangliang site (1.36 Ma) just prior to the onset of the Mid-Pleistocene climate transition; and the other around the period of formation of the Donggutuo site (1.1 Ma) during the early stage of that transition.",
+      "authors": [
+        "Jin RuiQi",
+        "Zhongshan Shen",
+        "Liu Ping",
+        "ChengLong Deng and"
+      ],
+      "doi": "10.26464/epp2027010",
+      "id": "doi:10.26464/epp2027010",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《照坡旧石器遗址的磁性地层年代学：对东亚高纬度早期人类定居的启示》：该研究通过高分辨率磁性地层学分析照坡沉积序列，将其与小长梁遗址对比定年约136万年，并结合已有数据揭示泥河湾盆地早期人类在更新世气候转型前后两个繁盛期，为理解东亚高纬度早期人类定居与适应提供了年代学依据。",
+      "title": "Magnetostratigraphic chronology of the Zhaopo Paleolithic site in the Nihewan Basin: Implications for early human settlement in high northern latitudes of eastern Asia",
+      "topics": [
+        "Nihewan Basin",
+        "stratigraphy"
+      ],
+      "url": "https://doi.org/10.26464/epp2027010",
+      "venue": "Earth and Planetary Physics",
+      "work_type": "article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:e2177a11fbb7ffeac4263336ee38993cbeeddbfb174c387b4862c7e1605e620a",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《意大利南部韦诺萨盆地更新世海陆转变的年代学及其对早期旧石器时代古人类扩散的意义》：该研究聚焦韦诺萨盆地更新世海相到陆相转变的年代序列，并探讨其对早期旧石器时代古人类沿相关路线扩散的启示，适合关注古人类扩散与区域年代框架的读者参考。",
+      "title": "The chronology of the Pleistocene marine-to-continental transition in the Venosa Basin, southern Italy and its implications for Early Paleolithic hominin dispersal along ...",
+      "topics": [
+        "hominin",
+        "hominin dispersal"
+      ],
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0D306FABFC13C176086CEC24ED307060/S0033589426101124a.pdf/chronology_of_the_pleistocene_marinetocontinental_transition_in_the_venosa_basin_southern_italy_and_its_implications_for_early_paleolithic_hominin_dispersal_along_the_adriatic_margin.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:5b5a3d984824a69d1390759d9d1686d59bb7f502e8c5734bdb9e24fe5bb5a223",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《西班牙索里亚安布罗纳早中期旧石器时代动物群遗存的动物考古学评估：对一段被遗忘的中期遗存的埋藏学与空间分析》：该研究对安布罗纳早中期旧石器时代动物群遗存进行埋藏学与空间分析，为理解该遗址动物遗存的形成过程与空间分布提供了具体评估，适合关注旧石器时代动物考古与遗址形成过程的研究者阅读。",
+      "title": "Zooarchaeological evaluation of the early Middle Palaeolithic faunal assemblage of Ambrona (Soria, Spain): A taphonomic and spatial analysis of a forgotten Middle ...",
+      "topics": [
+        "faunal assemblage",
+        "Middle Palaeolithic"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://link.springer.com/article/10.1007/s12520-026-02619-x&hl=zh-CN&sa=X&d=15902815091859519393&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9eefWgZCfPvpJLCMQErWOlRt&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=1&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The size of the human pelvis evolved as a compromise between the adaptation to erect bipedalism and giving birth to large‐brained children. The pelvis's size in consecutive generations is maintained by a balance of mutation and selection similar to many polyfactorial traits with a polygenic component. Since the 1800s, the medically assisted births—forceps deliveries, vacuum‐assisted births and Cesarean sections—have gradually become more widespread, including now up to 50% of births in some countries. Neonatal, infant, child and reproductive adults' mortality declined substantially while the total fertility rate dropped from around 6–7 births per woman to less than two, decreasing fitness variance. These changes relaxed natural selection, thus altering the mutation‐selection balance toward reduced pelvis size. The maximum pelvic widths of 37,930 adults born between 1880 and 1980 in Australia, Poland, and Mexico decreased by approximately 45 mm per century, while their statures increased by around 100 mm; shoulder widths remained essentially the same. The maximum pelvic width is correlated with the dimensions of the birth canal and is heritable. It is unlikely that uniform reductions in pelvis size across culturally and ecologically different populations on three continents are a secular plastic response to environmental changes; rather, they are the result of an evolutionary process driven by a changed mutation‐selection balance. Average head circumferences of neonates delivered by increasingly common Cesarean sections are larger than those born naturally.</jats:p>",
+      "authors": [
+        "Elżbieta Żądzińska",
+        "Iwona Rosset",
+        "Maciej Henneberg",
+        "Maciej Henneberg, Renata Henneberg, Sławomir Kozieł, Iwona Rosset, Elżbieta Żądzińska",
+        "Renata Henneberg",
+        "Sławomir Kozieł"
+      ],
+      "doi": "10.1002/ar.70410",
+      "id": "doi:10.1002/ar.70410",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《三大洲人类骨盆宽度近期下降：一项针对37930名成人和6310名新生儿的横断面研究》：该研究比较澳大利亚、波兰和墨西哥1880至1980年间出生成人的骨盆宽度，发现每世纪约缩小45毫米而身高增加约100毫米，并讨论医疗辅助分娩普及与自然选择放松可能带来的演化影响，值得关注人类骨盆演化与产科实践的关系。",
+      "title": "Recent decrease in the human pelvis width on three continents: A cross‐sectional study of 37,930 adults and 6310 neonates",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70410",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:bde7be19d87a03a121a3e03b21060ca06f6b15516aa3148af519a8cd5cc4692a",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《东南青藏高原：高海拔古人类适应与扩散的枢纽》：该文探讨东南青藏高原作为高海拔古人类适应与扩散关键区域的作用，值得关注高海拔人类演化与迁徙研究的读者阅读。",
+      "title": "Southeastern Tibetan Plateau: A nexus for high-altitude hominin adaptation and dispersal",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://www.sciencedirect.com/science/article/pii/S0031018226008813",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "A.V. Satyakumar",
+        "Barnita Banerjee",
+        "E.V.S.S.K. Babu",
+        "G. Balu",
+        "M. Venkateshwarlu",
+        "Manish Tiwari",
+        "Monalisa Mallick",
+        "Nihar Ranjan Kar",
+        "Pankaj Kumar",
+        "T. Vijaya Kumar",
+        "Vireswar Samanta"
+      ],
+      "doi": "10.1016/j.quascirev.2026.110425",
+      "id": "doi:10.1016/j.quascirev.2026.110425",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《全新世东北季风之谜：来自普利卡特潟湖沉积物的多指标重建》勘误：该文针对普利卡特潟湖沉积物多指标重建全新世东北季风的研究发布勘误，涉及该论文的更正内容，可供关注东北季风重建及该文数据与结论的读者查阅。",
+      "title": "Corrigendum to ‘The Holocene Northeast Monsoon enigma: Multi-proxy reconstruction from Pulicat lagoon sediments’ [Quat. Sci. Rev. 393 (2026) 110292]",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.quascirev.2026.110425",
+      "venue": "Quaternary Science Reviews",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "10.1111/bor.70102",
+      "id": "doi:10.1111/bor.70102",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《期刊信息》：本期《Boreas》仅提供期刊信息，未包含具体论文内容，可供了解该刊的出版信息。",
+      "title": "Issue Information",
+      "topics": [],
+      "url": "https://doi.org/10.1111/bor.70102",
+      "venue": "Boreas",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:be9001ac6c3ec55b157902c4c3c22c19177576db31770565f24b8fb131bc5624",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《意大利南部普利亚塔沃列雷沿海平原地貌考古分析：全新世湿地古环境演变与人类聚落》一文探讨了该地区全新世湿地古环境演变与人类聚落的关系，为理解地貌过程与人类活动互动提供了参考。",
+      "title": "Geoarchaeological analysis of the Tavoliere coastal plain (Apulia, southern Italy): Holocene palaeoenvironmental evolution of wetlands and human settlement ...",
+      "topics": [
+        "palaeoenvironment"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://air.unimi.it/handle/2434/1279928&hl=zh-CN&sa=X&d=16449754430346882831&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9ef_RHgYMYmp44eA9feRNDkx&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=7&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:771bce077d1f3c914861d17e27d8ae9939086bc32931f45864386245ebf2e516",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《人事中的潮汐：克罗地亚卡什泰拉湾亚得里亚海淹没大陆架普利奇纳斯拉蒂内中旧石器时代与晚旧石器时代遗址》一文研究了亚得里亚海淹没大陆架上的中旧石器时代与晚旧石器时代人类活动遗存，为认识海平面变化背景下沿海古人类活动提供了具体案例，值得关注。",
+      "title": "A Tide in the Affairs Of Men: A Middle and Upper Palaeolithic occupation at Plićina Slatine on the submerged continental shelf of the Adriatic, Kaštela Bay, Croatia",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://intarch.ac.uk/journal/issue71/18/&hl=zh-CN&sa=X&d=7269430994289220632&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9ec6x_NWwCgNIsevNJMAT0CA&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=4&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:dfefcea96144f48459a6b2ca4440382190f576eb46a8994df908fae6504d2094",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《伊比利亚半岛东北部坎罗克塔遗址青铜时代晚期至铁器时代早期的动物管理与作物种植：动物考古学整合研究》：该研究通过整合动物考古学证据，探讨坎罗克塔遗址在青铜时代晚期至铁器时代早期的动物管理与作物种植情况，为理解该地区这一时期的农牧经济提供了具体案例。",
+      "title": "Animal Management and Crop Cultivation During the Late Bronze and Early Iron Age at Can Roqueta (NE Iberian Peninsula): Integrating Zooarchaeological ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://onlinelibrary.wiley.com/doi/pdf/10.1002/oa.70196&hl=zh-CN&sa=X&d=18334667243751986075&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9eeCVOi5E3yKHGf4Hu4wNjKf&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=2&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:6d43a5c78eb0073e146bae443903a1a3870e6aa4bb07dc10a523577c60fbbf58",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《北美内陆晚更新世野牛的角心与颅后骨骼尺寸异步缩小》：该研究考察北美内陆晚更新世野牛角心与颅后骨骼尺寸缩小的不同步现象，有助于理解野牛体型演化中不同部位的变化节奏，值得关注。",
+      "title": "Asynchronous horn-core and postcranial size reduction in Late Pleistocene Bison from interior North America",
+      "topics": [],
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2BBA6D379425B0E98E2E6A45BD6EF2DE/S0033589426101264a.pdf/asynchronous_horncore_and_postcranial_size_reduction_in_late_pleistocene_bison_from_interior_north_america.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:663d16516a25c04dfacffaf498766e5b36f0743223b24d1bf327af5cc38c32b2",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《西西里晚期格拉维特文化中的着色材料使用：圣特奥多罗洞穴（阿奎多爾奇，墨西拿）工具与装饰品红色污渍的表征》：该研究对圣特奥多罗洞穴出土工具和装饰品上的红色污渍进行表征，以探讨西西里晚期格拉维特文化中的着色材料使用，适合关注旧石器时代颜料利用与装饰行为的读者。",
+      "title": "Colouring Material Use in the Sicilian Epigravettian: Characterisation of Red Stains on Tools and Ornaments from San Teodoro Cave (Acquedolci, Messina)",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://journals.openedition.org/archeosciences/24157&hl=zh-CN&sa=X&d=17820306637010123992&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9eeCjb5rFH1rFxnwPbExAYIz&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=8&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:3852eb8bb78bd724a50d2c26f448528c6402f247f7ac9767dfe577cccf9fc5df",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《比利牛斯地区莫斯特文化的资源管理与技术变异性》：该研究聚焦比利牛斯地区莫斯特文化的资源管理与技术变异性，适合关注旧石器时代中期人类行为与技术适应议题的读者参考。",
+      "title": "Gestión de recursos y variabilidad tecnológica en el Musteriense pirenaico",
+      "topics": [],
+      "url": "https://books.google.com/books?hl=zh-CN&lr=&id=l6k8EgAAQBAJ&oi=fnd&pg=PA17&ots=qQy3uE8xNL&sig=ZgwkTnhprHPNE6p1hkhw4YeNN2U",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:fa26829ea827e2b10f767e557b3e821e5ced79e9877a3bc57571c3e025949692",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《猎人还是战士？库拉-阿拉克斯文化石质投射尖状器的功能与实验研究》：该研究结合功能分析与实验方法考察库拉-阿拉克斯文化石质投射尖状器的用途，值得关注其对“狩猎还是战争”这一问题的探讨。",
+      "title": "Hunters or Warriors? Functional and Experimental Study of the Lithic Projectile Points in the Kura-Araxes Culture",
+      "topics": [],
+      "url": "https://ajaa.az/index.php/pub/article/download/93/34",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:3d2e9db329a6ae6d6c7a1782f45bc4cb916a6b4d198f3b318e414580195f4065",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《人际暴力与德国东北部德里格晚中石器时代采集者的颅骨操作》：该研究考察德里格遗址晚中石器时代采集者中的人际暴力与颅骨操作现象，为理解该时期人群的暴力行为与颅骨处理实践提供了考古学证据，值得关注。",
+      "title": "Interpersonal violence and cranial manipulation among Late Mesolithic foragers at Drigge, northeastern Germany",
+      "topics": [],
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006668",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:01ea7f6180c840e5d03146159a2cf04c9d834295e771143b079c442d4b0bf2d9",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《生命从恐龙到人类思想燃烧出多种色彩》：该文献以从恐龙到人类思想的跨度为题，探讨生命呈现的多样色彩，值得关注其如何串联这一宏大主题。",
+      "title": "Life burns in many colors from dinosaurs to human thought",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://andreieugendragut.com/2026/12/06/life-burns-in-many-colors-from-dinosaurs-to-human-thought/&hl=zh-CN&sa=X&d=3129731510954591657&ei=-Hoia_KzL8fsieoPrePYwQ4&scisig=AC6f9ecTgQAnbcKDtz9k5iFoq3sz&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=5&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:14f4f0ebe1993d982ac99331a6786016c1a9dd739feabbd8768ce7198e7b9e67",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《希克明遗址的牲畜管理：对南黎凡特内盖夫北部晚铜石时代动物群记录的重新评估》：该研究重新审视希克明遗址晚铜石时代的动物群记录，探讨当地牲畜管理方式，适合关注南黎凡特史前畜牧经济与动物考古学的读者参考。",
+      "title": "Livestock management at Shiqmim: A re-evaluation of Late Chalcolithic faunal records in the northern Negev, Southern Levant",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352409X2600667X&hl=zh-CN&sa=X&d=16565294012762524676&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9eeqCRvzNPRF5Q_ScMKnyEKk&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:85828f3682f6061161bfe78353c16386f04748d5fca191232d171db3fc9cae14",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《第四纪环境与人类》：该刊聚焦第四纪环境与人类关系研究，因摘要信息缺失，暂无法提供更具体的推荐理由。",
+      "title": "Quaternary Environments and Humans",
+      "topics": [],
+      "url": "https://www.researchgate.net/profile/Christian-Sommer-6/publication/414254970_Testing_the_limits_of_archaeological_datasets_Neanderthal_behavior_during_the_MIS_6-MIS_5e_glacial_cycle_indicates_cultural_flexibility/links/6aac10175770bb0daed8a1cd/Testing-the-limits-of-archaeological-datasets-Neanderthal-behavior-during-the-MIS-6-MIS-5e-glacial-cycle-indicates-cultural-flexibility.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:f2eeb98e1d873f367c5bfd9f2b0a06e9b5fba71e7126fa735a5aacdc278f20a4",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《塔夫尚勒遗址：安纳托利亚西部内陆的大型青铜时代城镇——下城发掘与密集调查的初步成果》：该研究基于发掘与密集调查，呈现了塔夫尚勒遗址下城的初步成果，为理解安纳托利亚西部内陆青铜时代城镇的规模与布局提供了新的考古材料，值得关注。",
+      "title": "Tavşanlı Höyük, a Large Bronze Age Town in Inland Western Anatolia: Preliminary Results of the Excavations and Intensive Surveys about the Lower Town During the ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://avesis.bilecik.edu.tr/yayin/204670db-42a1-415f-bca2-e1642c300c37/tavsanli-hoyuk-a-large-bronze-age-town-in-inland-western-anatolia-preliminary-results-of-the-excavations-and-intensive-surveys-about-the-lower-town-during-the-third-and-second-millennia-bc&hl=zh-CN&sa=X&d=16673824553460880445&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9eeq_UmBWb0rVHwSPn0c1KZ9&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=5&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:0a374da311c20d2e793a28b9c9e6dd6916c67735a2ede9acbffd3eb744ead716",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《青铜时代的塔夫尚勒遗址：矿产资源、区域权力与政治竞争》：该研究聚焦青铜时代塔夫尚勒遗址的矿产资源与区域权力、政治竞争之间的关系，适合关注青铜时代安纳托利亚区域政治与资源控制的读者阅读。",
+      "title": "Tavşanlı Höyük in the Bronze Age: Mineral Resources, Regional Power and Political Competition",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://avesis.bilecik.edu.tr/yayin/1ad4960a-4a95-4903-a7b1-d63a81758226/tavsanli-hoyuk-in-the-bronze-age-mineral-resources-regional-power-and-political-competition&hl=zh-CN&sa=X&d=665166685134165991&ei=-Hoia-HfF_6rieoPiIK5oAE&scisig=AC6f9ecyyVBPMwKPfFc2mfHUCW-3&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=6&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:05a9805c07caeda9a6e16bb17e4e9f6a428b7da6f6c580a52524a71e3c3ad5a8",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《神经发育障碍中语言理解的三个层次：对人类认知演化的启示》：该文探讨神经发育障碍中语言理解在三个层次上的表现，并据此讨论其对人类认知演化的启示，适合关注语言理解与认知演化交叉议题的读者阅读。",
+      "title": "Three Levels of Language Comprehension in Neurodevelopmental Disorders: Implications for the Evolution of Human Cognition",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.biorxiv.org/content/biorxiv/early/2026/12/04/2026.11.29.770015.full.pdf&hl=zh-CN&sa=X&d=9822854054310333672&ei=-Hoia_KzL8fsieoPrePYwQ4&scisig=AC6f9ee_0P8RD9pBsvvbTDlUI_hx&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=3&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:24cb31e5cc63d398c896e20ebddf0adbbdfa25e1f7468f8a9192849ebe69ce08",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《伊比利亚半岛西南部最古老的金生产证据之一：佩尔迪戈埃斯考古综合体的发现》：该研究聚焦佩尔迪戈埃斯考古综合体出土的黄金生产遗存，为探讨伊比利亚半岛西南部早期黄金生产提供了关键证据，适合关注史前冶金与考古研究的读者参考。",
+      "title": "y Alves, LC (2026).“Some of the oldest evidence of gold production in the southwestern Iberian Peninsula: the findings at Perdigões Archaeological Complex”",
+      "topics": [],
+      "url": "https://www.researchgate.net/profile/Antonio-Valera/publication/419111147_Some_of_the_oldest_evidence_of_gold_production_in_the_southwestern_Iberian_Peninsula_the_findings_at_Perdigoes_Archaeological_Complex/links/6b1ad2be799c0e45eef4601e/Some-of-the-oldest-evidence-of-gold-production-in-the-southwestern-Iberian-Peninsula-the-findings-at-Perdigoes-Archaeological-Complex.pdf",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}

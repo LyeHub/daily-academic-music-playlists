@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "artists": [
+        "TheAdelaidean"
+      ],
+      "release_date": "2026-12-15",
+      "release_type": "album",
+      "title": "Reverberance"
+    },
+    {
+      "artists": [
+        "the burbank police department"
+      ],
+      "release_date": "2026-12-17",
+      "release_type": "ep",
+      "title": "The American Clock"
+    },
+    {
+      "artists": [
+        "Pharaoh Overlord"
+      ],
+      "release_date": "2026-11-20",
+      "release_type": "album",
+      "title": "7"
+    },
+    {
+      "artists": [
+        "DJD (Tokyo)"
+      ],
+      "release_date": "2026-12-16",
+      "release_type": "ep",
+      "title": "Look Up the Moon"
+    },
+    {
+      "artists": [
+        "Phoebe Bridgers"
+      ],
+      "release_date": "2026-12-16",
+      "release_type": "album",
+      "title": "lost demos"
+    },
+    {
+      "artists": [
+        "Kristof Bathory"
+      ],
+      "release_date": "2026-12-15",
+      "release_type": "album",
+      "title": "Neon Ruins"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-17",
+  "schema_version": 1
+}
