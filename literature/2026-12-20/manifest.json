@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Thermoluminescence (TL) signals in calcite originate from charge traps associated with crystal lattice defects, whose type and amount can be influenced by environmental conditions prevailing during calcification, suggesting their potential application as paleoenvironmental proxies. Here, we investigate the potential of blue band calcite TL signals emitted by the planktonic foraminifera\n                    <jats:italic>Globigerinoides ruber</jats:italic>\n                    white, sensu stricto, as paleoenvironmental proxies. We analyzed samples from three marine sediment cores collected in the western South Atlantic spanning contrasting climatic periods and oceanographic settings: the penultimate glacial–interglacial transition (143–122 ka) from core CDH-89 (equatorial Atlantic) and recent conditions from cores MD23-3669MC (equatorial Atlantic) and GeoB6211-1 (subtropical Atlantic). Our results reveal two consistent TL emissions correlated with independent paleoenvironmental proxies: a high-temperature signal at ~400°C (TL\n                    <jats:sub>400</jats:sub>\n                    ) and a low-temperature signal at ~65°C (TL\n                    <jats:sub>65</jats:sub>\n                    ). Comparisons with geochemical data (i.e., Mg/Ca, Mn/Ca, Fe/Ca, stable carbon and oxygen isotopic composition, measured on\n                    <jats:italic>G. ruber</jats:italic>\n                    ) show that TL\n                    <jats:sub>400</jats:sub>\n                    has a strong relationship with Mg/Ca-based sea surface temperature (SST), suggesting that this emission may reflect temperature-dependent crystal lattice defects formed during calcification and highlighting its potential as a proxy of SST. In contrast, TL\n                    <jats:sub>65</jats:sub>\n                    appears to record other environmental influences, potentially related to continental inputs of dissolved compounds, although its controlling factors remain less constrained.\n                  </jats:p>",
+      "authors": [
+        "Aline Govin",
+        "André Bahr",
+        "André Oliveira Sawakuchi",
+        "Breno de Souza Marques",
+        "Bruna Borba Dias",
+        "Carlos Ortiz",
+        "Cristiano Mazur Chiessi",
+        "Gelvam André Hartmann",
+        "Laura Kraft",
+        "Luke Skinner",
+        "Marília de Carvalho Campos",
+        "Paul Baker",
+        "Stefan Mulitza",
+        "Svetlana Radionovskaya",
+        "Tatiana Campese",
+        "Thays Desirée Mineli",
+        "Vinícius Ribau Mendes",
+        "Viviane Querollaine Pires Turman"
+      ],
+      "doi": "10.1017/qua.2026.10131",
+      "id": "doi:10.1017/qua.2026.10131",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《评估浮游有孔虫方解石热释光作为海表温度代用指标的潜力》：研究分析了南大西洋三个沉积岩芯中红拟抱球虫白色型方解石的蓝色波段热释光信号，发现约400°C的高温信号与基于镁钙比的海表温度存在强相关，提示其可能反映钙化过程中形成的温度依赖型晶格缺陷，值得关注其作为海表温度代用指标的潜力。",
+      "title": "Assessing the potential of thermoluminescence in planktonic foraminiferal calcite as a sea surface temperature proxy",
+      "topics": [
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.1017/qua.2026.10131",
+      "venue": "Quaternary Research",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>The vast Kimberley region of northwest Australia has limited palaeoenvironmental records due to its remote location and scarcity of well-preserved sediment archives. However, understanding the palaeoenvironment of this region is crucial for understanding the causes of hydroclimate variability, including those associated with the Indonesian–Australian Summer Monsoon (IASM), for the numerical modelling of past climate, and to provide environmental context for the region’s rich archaeological history. Monsoon rainforest patches found in the Kimberley provide excellent conditions for the preservation of palaeoenvironmental records due to their ability to retain moisture during regionally dry periods. Here we present multi-proxy results from the analyses of two sediment cores collected from monsoon rainforest patches representing the most northerly terrestrial palaeoenvironmental records for the Kimberley. Our records span the past ~2600 years, providing reconstructions of changes in vegetation dynamics and fire regimes. Results show that conditions were similar to present between 2600 and 2300 years BP, were much drier than present between 1500 and 1000 years BP and show a return to near-modern conditions ~1000 years BP. Changes in the regional moisture balance over the period contained in the records likely reflect monsoon activity, linked to changes in ENSO events.</jats:p>",
+      "authors": [
+        "Emma Henry",
+        "Geraldine Jacobsen",
+        "Hamish McGowan",
+        "Patricia S. Gadd",
+        "Rachel C. Rudd",
+        "Sabika Maizma",
+        "Teresa Dixon"
+      ],
+      "doi": "10.1177/09596836261507208",
+      "id": "doi:10.1177/09596836261507208",
+      "publication_date": "2026-12-16",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《澳大利亚西北部晚全新世生态变化及其与ENSO变率的联系》：该研究利用金伯利季风雨林沉积岩芯重建过去约2600年的植被动态与火情变化，揭示区域干湿状况与季风活动及ENSO事件的关联，为理解该地区水文气候变率与考古环境背景提供参考。",
+      "title": "Late Holocene ecological change in northwest Australia and connections to ENSO variability",
+      "topics": [
+        "palaeoenvironment"
+      ],
+      "url": "https://doi.org/10.1177/09596836261507208",
+      "venue": "The Holocene",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>\n                    The so‐called ‘8.2 ka event’ is one of the most significant climatic events of the Holocene. However, it remains poorly constrained by radiocarbon (\n                    <jats:sup>14</jats:sup>\n                    C) calibration data and coincides with the onset of a 140‐year plateau (\n                    <jats:italic>c</jats:italic>\n                    . 8170–8030 cal. a BP) in the most recent internationally agreed\n                    <jats:sup>14</jats:sup>\n                    C calibration curve (IntCal20), making it difficult to date samples relating to this period. New annually resolved\n                    <jats:sup>14</jats:sup>\n                    C measurements were taken over the period\n                    <jats:italic>c</jats:italic>\n                    . 8198–7998 cal. a BP from dendrochronologically dated\n                    <jats:italic>Pinus sylvestris</jats:italic>\n                    preserved in Irish peatlands, revealing greater\n                    <jats:sup>14</jats:sup>\n                    C calibration structure over the 8.2 ka plateau than originally anticipated by IntCal20. Since the long Irish oak tree‐ring chronology does not extend as far back as 8.2 cal. ka BP, the series was dated by long‐distance correlation between German and Irish pine chronologies. The start date of the early Irish pine chronology has been revised to a 1‐year shift from that which was previously suggested, and is now proposed to start at 8276 cal. a BP. Even though the proposed dendrochronological match remains tentative, the annually resolved\n                    <jats:sup>14</jats:sup>\n                    C data could be used to inform future calibration curves and palaeoecological/archaeological studies surrounding the 8.2 ka event.\n                  </jats:p>",
+      "authors": [
+        "David Brown",
+        "Elisabetta Dixon",
+        "Maarten Blaauw",
+        "Max C.A. Torbenson",
+        "Paula Reimer"
+      ],
+      "doi": "10.1111/bor.70100",
+      "id": "doi:10.1111/bor.70100",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《爱尔兰泥炭地松树围绕8.2千年事件的年度放射性碳测量》：该研究对爱尔兰泥炭地保存的树轮定年欧洲赤松在约8198至7998 cal. a BP期间开展年度分辨的放射性碳测量，揭示8.2千年平台期比IntCal20原先预期具有更丰富的放射性碳校准结构，并据此将早期爱尔兰松树年表的起始年代修订为8276 cal. a BP，可为未来校准曲线及围绕8.2千年事件…",
+      "title": "Annual radiocarbon measurements from Irish bog pine around the 8.2 ka event",
+      "topics": [],
+      "url": "https://doi.org/10.1111/bor.70100",
+      "venue": "Boreas",
+      "work_type": "journal_article"
+    }
+  ],
+  "schema_version": 1
+}
