@@ -1,0 +1,681 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "abstract": "The Middle Pleistocene levels TE19 and TE18 of Sima del Elefante (Sierra de Atapuerca, Spain) comprise nine faunal assemblages with a small lithic collection. Although these deposits were initially interpreted as a spring-hole, the processes responsible for the accumulation, modification, and preservation of the assemblage have remained poorly understood. This study presents the first comprehensive zooarchaeological, taphonomic, and spatial analysis of the TE19-TE18 units. A total of 2071 faunal remains were analyzed. Taxonomic composition, mortality profiles, skeletal representation, bone surface modifications, and spatial patterning were evaluated to identify the agents responsible for the accumulation and modification of the assemblage and to reconstruct its formation history. Equids dominate the faunal record, followed by bovids, cervids, and, locally, leporids and bears. Carnivore modifications are present throughout the sequence but occur at low to moderate frequencies, with furrowing as the most common alteration. Anthropogenic modifications are extremely scarce, with only one percussion mark identified. Spatial statistical analyses between faunal and 35 lithic artefacts recovered in TE19 reveal no significant association between both elements, indicating independent accumulation histories. The results suggest that the assemblage is best explained as a natural-trap accumulation resulting from the accidental entrapment of large herbivores within the cavity. Neither hominins nor carnivores appear to have acted as primary accumulating agents. However, bears likely used the cave for hibernation or denning, whereas other medium-large carnivores sporadically scavenged carcasses accumulated inside the trap. These findings provide insights into the paleoecology and site formation processes of the Atapuerca karst during the Middle Pleistocene.",
+      "authors": [
+        "Clara Mielgo",
+        "David M. Martín-Perea",
+        "David Martín‐Perea",
+        "Eudald Carbonell",
+        "Josep Vallverdú",
+        "Raquel Pérez",
+        "Rosa Huguet",
+        "Xosé Pedro Rodríguez Álvarez",
+        "Xosé-Pedro Rodríguez-Álvarez"
+      ],
+      "doi": "10.1016/j.jhevol.2026.103929",
+      "id": "doi:10.1016/j.jhevol.2026.103929",
+      "publication_date": "2026-12-17",
+      "sources": [
+        "crossref",
+        "openalex"
+      ],
+      "summary": "《重建西班牙阿塔普埃尔卡山脉埃莱凡特遗址中更新世动物群组合的形成过程》：该研究对埃莱凡特遗址TE19和TE18层位的2071件动物遗存开展动物考古、埋藏学与空间分析，发现马科动物占主导、食肉动物改造频率低至中等、人类改造极少且石制品与动物遗存无显著空间关联，据此提出该组合更可能源于大型食草动物意外陷入洞穴形成的自然陷阱堆积，并揭示熊类可能曾在此冬眠或筑巢，…",
+      "title": "Reconstructing the formation processes of the Middle Pleistocene assemblages at Sima del Elefante (Sierra de Atapuerca, Spain)",
+      "topics": [
+        "Atapuerca",
+        "bone surface modification",
+        "faunal assemblage",
+        "hominin",
+        "Middle Pleistocene",
+        "mortality profile",
+        "Sima del Elefante",
+        "site formation"
+      ],
+      "url": "https://doi.org/10.1016/j.jhevol.2026.103929",
+      "venue": "Journal of Human Evolution",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>\n                    <jats:italic toggle=\"yes\">Homo sapiens</jats:italic>\n                    dispersed out of Africa repeatedly before 80,000 years ago, but as far as we know, these dispersals left no detectable genetic ancestry in living non-Africans. Why they failed is unclear. We present luminescence ages from southern Oman for Nubian Levallois, a stone tool tradition that spread from the Nile Valley (approximately 150,000 years ago) to southern Arabia and the Levant (approximately 110,000 to 80,000 years ago). Its bounded chronology and geography, as well as the absence of any indigenous substrate in southern Oman, suggest that Nubian technology tracks a discrete population dispersal. This tradition disappeared with aridification and was followed in southern Oman by a distinct miniaturized industry. These results suggest that early human dispersals out of Africa were demographically fragile, and their success depended on climate.\n                  </jats:p>",
+      "authors": [
+        "Alan Cooper",
+        "Ali Al Mahri",
+        "Ali Al Mahrooqi",
+        "Amir Beshkani",
+        "Anthony E. Marks",
+        "Dominik Chlachula",
+        "Jan Kameník",
+        "Jeffrey I. Rose",
+        "Katarína Adameková",
+        "Lee J. Arnold",
+        "Matthew Meredith-Williams",
+        "Nuno Bicho",
+        "Osama Samawi",
+        "Osman Khaleel",
+        "Roman Garba",
+        "Rudolf W. Dellmour",
+        "Viktor Černý",
+        "Vitaly I. Usyk"
+      ],
+      "doi": "10.1126/science.aeg9511",
+      "id": "doi:10.1126/science.aeg9511",
+      "publication_date": "2026-12-17",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《停滞的十万年前人类走出非洲扩张浪潮》：该研究利用阿曼南部努比亚勒瓦娄哇石器的发光测年，重建了约15万年前从尼罗河谷扩散至阿拉伯半岛南部和黎凡特、约11万至8万年前消失的离散人群扩张，并指出其消失与干旱化相关，提示早期人类走出非洲的扩张在人口上脆弱且成败取决于气候，值得关注。",
+      "title": "A stalled 100,000-year-old human expansion wave out of Africa",
+      "topics": [
+        "Levallois"
+      ],
+      "url": "https://doi.org/10.1126/science.aeg9511",
+      "venue": "Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 17 December 2026 Source: L'Anthropologie Author(s): Abdul Adil Paray",
+      "authors": [
+        "Abdul Adil Paray"
+      ],
+      "doi": "10.1016/j.anthro.2026.103554",
+      "id": "doi:10.1016/j.anthro.2026.103554",
+      "publication_date": "2026-12-17",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:L'Anthropologie"
+      ],
+      "summary": "《印度纳尔马达河上游支流地区的细石器技术与晚更新世至全新世景观利用》：该研究考察印度纳尔马达河上游小支流沿线的细石器技术及晚更新世至全新世的景观利用，可供关注南亚史前石器技术与古人类活动空间关系的读者参考。",
+      "title": "Microlithic technology and Late Pleistocene–Holocene landscape use along minor tributaries of the upper Narmada Basin, India",
+      "topics": [
+        "lithic technology"
+      ],
+      "url": "https://doi.org/10.1016/j.anthro.2026.103554",
+      "venue": "L'Anthropologie",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>Accurate identification of root canals is crucial for an effective range of endodontic treatments. Advanced three-dimensional (3D) imaging techniques, including micro-CT, provide more accurate visualization of complex canal systems than two-dimensional (2D) imaging and other invasive laboratory procedures. The present study evaluated various convolutional neural network (CNN) architectures, including Resnet50, Resnet18, Resnet101, Inception v3, and Xception, to classify root canal systems based on micro-CT images using a Ahmed et al. coding system. Results demonstrated a high classification performance under controlled laboratory conditions, showing the potential of AI-based systems to enhance diagnostic accuracy and efficiency in endodontics. However, these findings reflect laboratory-based data, and clinical validation using real-world dental imaging modalities is still required to confirm model generalizability and reliability in clinical practice. Deep learning models detected root and canal anatomy and accurately classified their configurations, achieving effective classification using Ahmed et al. system. 5-fold cross-validation demonstrated high classification performance across the evaluated architectures. Inception V3 achieved highest mean classification accuracy (99.1 with error ± 0.5%), followed by ResNet50 (98.9 with error ± 0.6%). The corresponding F1 scores were 0.991 and 0.989, respectively. Future work could involve refining model architectures, exploring larger datasets, and further validating these systems in clinical settings when using other imaging systems to enhance their practical application in dentistry and endodontics. Also, future studies are needed to compare CNNs with specialized models such as U-Net for segmentation-based classification and Vision Transformers for capturing complex canal anatomical variations.</jats:p>",
+      "authors": [
+        "Aeman Elkezza",
+        "Hany Mohamed Aly Ahmed",
+        "Mohamed Hadi Habaebi",
+        "Mohammed Abdulla Salim Al Husaini",
+        "Muaiyed Mahmoud Ali Buzayan",
+        "Noor Azlin Yahya",
+        "Paul Michael Howell Dummer"
+      ],
+      "doi": "10.1371/journal.pone.0364312",
+      "id": "doi:10.1371/journal.pone.0364312",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《基于深度学习的牙齿显微CT图像根管自动分类以增强解剖学解读》：该研究评估Resnet50、Resnet18、Resnet101、Inception v3和Xception等卷积神经网络，依据Ahmed等编码系统对显微CT图像中的根管系统进行分类，五折交叉验证显示Inception V3平均分类准确率最高（99.1%±0.5%），ResNet50次之（98…",
+      "title": "Deep learning-based automated classification of root canals on micro-CT images of teeth for enhanced anatomical interpretation",
+      "topics": [
+        "CT／EDJ 分类与处理"
+      ],
+      "url": "https://doi.org/10.1371/journal.pone.0364312",
+      "venue": "PLOS One",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>The Shetland Islands are one of the key sites in the Atlantic Ocean to study tsunami deposits, with three major events identified during the Holocene so far. Here, we aim to (i) reconstruct hydrodynamics of the late-Holocene Dury Voe tsunami, (ii) constrain the sediment source area, and (iii) refine its age. Onshore sandy deposits bracketed by thick dystrophic peat as well as marine sediment from the intertidal to offshore zone were sampled at Dury Voe and subjected to laser diffraction grain-size analysis, heavy-mineral analysis using energy-dispersive X-ray spectroscopy and foraminiferal analysis. Furthermore, we present the first onshore luminescence datings for tsunami deposits on Shetland using quartz and feldspar. The combined results from grain-size and heavy-mineral analyses indicate that at least two major tsunami waves entrained fine-grained sediment from the intertidal zone down to ~14 m water depth. The proximal deposit, close to the coast, is separated into a massive and an inversely graded subunit, characteristic of deposition in a high-energy, high-density suspension flow, whilst further inland it shows two fining-upwards sequences, characteristic of a suspension grading and lower-energy, lower-density flow. Foraminiferal assemblages are diverse and abundant in the shallow-marine source deposits, but entirely missing in the tsunami deposits onshore, possibly due to post-sedimentary chemical dissolution in the very low-pH environment, which also affected the onshore heavy-mineral composition. Data from Bayesian age modelling of the luminescence ages, in combination with pre-existing age data, indicate tsunami impact at 1470–1270 cal yr BP (480–680 CE), with a median age of 1400 cal yr BP. Our findings refine tsunami hydrodynamics at Dury Voe and the overall tsunami chronology in the Shetland region, and highlight the role of acidic post-depositional environments in modifying palaeotsunami signatures.</jats:p>",
+      "authors": [
+        "Alexander Varychev",
+        "Anna Pint",
+        "Dominik Brill",
+        "Hans-Peter Meyer",
+        "Isa Schön",
+        "Katharina Hess",
+        "Max Engel",
+        "Nel Nussberger",
+        "Philipp Kempf",
+        "Sue Dawson",
+        "Tasnim Patel",
+        "Vanessa M.A. Heyvaert"
+      ],
+      "doi": "10.1177/09596836261507005",
+      "id": "doi:10.1177/09596836261507005",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《设得兰群岛杜里沃晚全新世海啸水动力学、沉积物物源与年代学》：该研究结合粒度、重矿物、有孔虫分析与首次陆上石英和长石释光测年，重建杜里沃晚全新世海啸的水动力过程、沉积物来源并细化其年代，值得关注其对设得兰地区海啸年代序列及酸性沉积后环境改造古海啸记录的启示。",
+      "title": "Late-Holocene tsunami hydrodynamics, sediment provenance and chronology from Dury Voe, Shetland Islands (UK)",
+      "topics": [
+        "luminescence dating"
+      ],
+      "url": "https://doi.org/10.1177/09596836261507005",
+      "venue": "The Holocene",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "This study presents a solid modeling method for planar double-enveloping toroidal worms with small center distances. The method uses moving coordinate frames to derive a mathematical model of the worm tooth flank and closed-form expressions for the coordinates of its points. The parameter domain is divided into a uniformly spaced grid. The grid points are computed in a single batch and grouped by helix to form a point cloud, which is then imported into three-dimensional modeling software for flank reconstruction and solid modeling. In a case study with a center distance of 15 mm, the method produces regularly spaced samples in the parameter domain without iterative equation solving. Meshing-equation residuals at the characteristic points are on the order of 10−13. The workflow supports the digital design and manufacture of this class of worms.",
+      "authors": [
+        "Kuiquan Wang",
+        "Heng Li",
+        "Weiyu Yu",
+        "Jie Peng",
+        "Shuaipeng Zhang"
+      ],
+      "doi": "10.6919/icje.202612_12(12).0028",
+      "id": "doi:10.6919/icje.202612_12(12).0028",
+      "publication_date": "2026-12-15",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《小中心距平面二次包络环面蜗杆的实体建模》：该研究提出一种小中心距平面二次包络环面蜗杆的实体建模方法，利用动坐标系推导齿面数学模型与点坐标闭式表达式，通过参数域均匀网格批量计算并按螺旋线分组生成点云，再导入三维建模软件完成齿面重构与实体建模；15毫米中心距算例表明该方法无需迭代求解方程即可获得规则采样，特征点啮合方程残差约为10⁻¹³，可为该类蜗杆的数字化…",
+      "title": "Solid Modeling of a Planar Double-Enveloping Toroidal Worm with a Small Center Distance",
+      "topics": [
+        "三维自动形态分析"
+      ],
+      "url": "https://icj-e.org/index.php/ojs/article/view/510",
+      "venue": "International Core Journal of Engineering",
+      "work_type": "article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Stable isotope analysis (SIA) is increasingly used alongside satellite telemetry to infer foraging habitats of migratory marine species, yet its effectiveness depends on consistent spatial patterns in isotopic baselines and animal foraging behavior as well as distinct isotopic values between foraging sites. Understanding the post‐nesting foraging habitat of sea turtles is important for identifying regions where turtle movement overlaps with anthropogenic threats, such as bycatch in marine fisheries, a major threat to these species. Post‐nesting foraging sites remain poorly defined for olive ridley turtles (\n                    <jats:styled-content style=\"fixed-case\">\n                      <jats:italic>Lepidochelys olivacea</jats:italic>\n                    </jats:styled-content>\n                    ) nesting along the Central African coast. We therefore evaluated the utility of SIA for identifying foraging habitats in this population. Of the 200 epidermis samples collected from nesting females at five beaches between 2007 and 2015, 39 were obtained from turtles equipped with satellite transmitters, allowing isotopic patterns to be compared with telemetry‐derived movements and foraging distributions in 29 of these tracked individuals. Cluster analysis of δ\n                    <jats:sup>13</jats:sup>\n                    C and δ\n                    <jats:sup>15</jats:sup>\n                    N values identified two significantly different isotopic groups. However, track visualization did not reveal distinct foraging patterns, and a generalized additive model indicated that curved carapace length, nesting beach, oceanographic conditions, and offshore foraging distance were not associated with cluster membership. Satellite‐tracked turtles from both clusters exhibited substantial overlap in migratory pathways and foraging distributions, with most individuals using Angolan waters for foraging. Olive ridley turtles are opportunistic feeders that follow a characteristic looping pattern within oceanographic currents off southwest Africa to locate food resources, resulting in broad and dynamic habitat use that may obscure spatial signals in isotope values. Opportunistic foraging behavior, extensive habitat use, and environmental variability may weaken spatial signals in isotopic values, limiting the ability of SIA alone to resolve foraging habitats in this population.\n                  </jats:p>",
+      "authors": [
+        "Tiffany M. Dawson",
+        "Pierre Didier Agamboue",
+        "Jean Pierre Baye",
+        "Eric Augowet Bongouno",
+        "François Lamou Boussamba",
+        "Floriane Cardiec",
+        "Paolo Casale",
+        "Emmanuel Chartrain",
+        "Claudio Ciofi",
+        "Daniel Costa",
+        "Philip D. Doherty",
+        "Philippe du Plessis",
+        "Francois Edgard Faure",
+        "Angela Formia",
+        "Brendan J. Godley",
+        "Richard Inger",
+        "Judicael Regis Kema Kema",
+        "Carmen Karen Kouerey Oliwina",
+        "Brice Didier Koumba Mabert",
+        "Jean Churley Manfoumbi",
+        "Pierre Brice Maganga",
+        "Kristian Metcalfe",
+        "Gianna Minton",
+        "Chiara Natali",
+        "Bienvenue Ondo Ndong",
+        "Jacob Nzegoue",
+        "Richard Parnell",
+        "Edgard Pemo‐Makaya",
+        "Guy‐Philippe Sounguet",
+        "Dominic Tilley",
+        "Lee White",
+        "Matthew J. Witt",
+        "Sara M. Maxwell"
+      ],
+      "doi": "10.1002/ece3.74932",
+      "id": "doi:10.1002/ece3.74932",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《将卫星遥测与稳定同位素分析相结合仍无法区分高移动性海洋脊椎动物的不同觅食生境》：研究以中非海岸筑巢的榄蠵龟为对象，比较39只雌龟表皮样本的碳氮稳定同位素与卫星追踪轨迹，发现同位素聚类虽分出两组，但两组个体的迁徙路径和觅食分布高度重叠，多数在安哥拉海域觅食，说明机会性觅食与广泛生境利用会削弱同位素的空间信号，值得关注其对稳定同位素分析单独识别觅食生境能力的…",
+      "title": "Integrating Satellite Telemetry With Stable Isotope Analysis Fails to Distinguish Separate Foraging Habitats in a Highly Mobile Marine Vertebrate",
+      "topics": [
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1002/ece3.74932",
+      "venue": "Ecology and Evolution",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Arturo C. Taboada",
+        "Carlos O. Limarino",
+        "Silvia N. Césari"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114437",
+      "id": "doi:10.1016/j.palaeo.2026.114437",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《晚古生代冈瓦纳西南部海侵—海退旋回与生物地层学：冰川海平面变化、构造与气候的相互作用》：该研究探讨冈瓦纳西南部晚古生代海侵—海退旋回及生物地层，分析冰川海平面变化、构造与气候的相互作用，适合关注地层学与古环境演变的读者参考。",
+      "title": "Late Paleozoic transgressive-regressive cycles and biostratigraphy in southwestern Gondwana: Interplay of glacioeustasy, tectonics, and climate",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114437",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Molar occlusal microwear and macroscale patterns of dental attrition represent the interaction between masticatory function on the one hand and ingested materials on the other. Dietary reconstruction in fossils utilizes dental tribology and biomechanical inferences from the facial skeleton. Interpretation depends on assumptions about grit loads, ingested foods, daily chewing cycle counts, and enamel thickness in fossil taxa. Even if these assumptions are approximately correct, dietary inferences are prone to errors, as we demonstrate from existing data in a comparison of a pair of extant, sympatric primates. Among Taï Forest colobines, red colobus (\n                    <jats:styled-content style=\"fixed-case\">\n                      <jats:italic>Piliocolobus badius</jats:italic>\n                    </jats:styled-content>\n                    ) have a diet that is neither particularly hard nor tough. King colobus (\n                    <jats:styled-content style=\"fixed-case\">\n                      <jats:italic>Colobus polykomos</jats:italic>\n                    </jats:styled-content>\n                    ) have a tougher diet. Grit loads in the colobines are comparable, but the phytoload in king colobus is much greater. In addition, king colobus chew significantly more per day than red colobus. Enamel thickness does not differ significantly between the species. Collectively, these observations lead to the apparently sensible prediction that king colobus will show greater degrees of microwear complexity and dental attrition on a macroscale. Counter to this prediction, microwear complexities of these two colobines are indistinguishable, while molar dentin exposure is consistently and significantly greater in red colobus monkeys. King colobus probably have greater bite force capacity than red colobus, despite the red colobus having a suite of masticatory features that are traditionally linked to hard‐object specialists. Red colobus skulls and dental wear belie field data indicating that they do not eat hard objects.\n                  </jats:p>",
+      "authors": [
+        "David J. Daegling",
+        "William Scott McGraw"
+      ],
+      "doi": "10.1002/ajpa.70413",
+      "id": "doi:10.1002/ajpa.70413",
+      "publication_date": "2026-12-19",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《红疣猴牙齿的摩擦学谜题》：该研究比较同域分布的红疣猴与王疣猴，发现尽管王疣猴食物更坚韧、每日咀嚼次数更多，两者微磨耗复杂度却无差别，而红疣猴磨牙牙本质暴露显著更多，提示依据牙齿磨耗和咀嚼特征推断食性可能产生误判，值得关注。",
+      "title": "The Tribological Enigma of Red Colobus Teeth",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70413",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>External anatomical landmarks are widely used to estimate skeletal limb dimensions, but their correspondence with underlying bone has not been fully quantified. This study evaluated correspondence and agreement between CT‐guided skin‐surface and skeletal measurements of femoral length, tibial length, direct leg length, and crural index (CI) within the same individuals.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>Postmortem CT scans from 111 adults were used to place bilateral skeletal landmarks and corresponding CT‐guided surface landmarks. Primary analyses used the left limb. Linear regression quantified associations, while Bland–Altman analysis, root mean square error, and mean absolute error assessed agreement. Right‐side analyses assessed laterality, and regression tested whether discrepancies varied with body mass index (BMI).</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      Surface and skeletal segment lengths were strongly associated (\n                      <jats:italic>R</jats:italic>\n                      <jats:sup>2</jats:sup>\n                       = 0.96–0.99). Surface thigh, shank, and direct leg lengths were shorter than skeletal counterparts by means of 17.7, 16.8, and 16.6 mm, respectively. Mean CI difference was 0.0047 (SD = 0.0134), with no significant proportional bias. Right‐side results were similar. Discrepancies varied modestly with BMI for femoral length (\n                      <jats:italic>R</jats:italic>\n                      <jats:sup>2</jats:sup>\n                       = 0.051), tibial length (\n                      <jats:italic>R</jats:italic>\n                      <jats:sup>2</jats:sup>\n                       = 0.082), and CI (\n                      <jats:italic>R</jats:italic>\n                      <jats:sup>2</jats:sup>\n                       = 0.148), but not direct leg length.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>Accurately localized surface landmarks retained a strong skeletal signal, but systematic offsets show that surface and skeletal measurements are not interchangeable. These findings provide a best‐case anatomical baseline for interpreting surface‐derived measurements and evaluating additional variability introduced by palpation. Although average CI bias was small, individual variation supports method‐specific evaluation of proportional measurements.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Miguel Ochoa",
+        "Patricia Ann Kramer"
+      ],
+      "doi": "10.1002/ajpa.70420",
+      "id": "doi:10.1002/ajpa.70420",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《CT引导体表标志与下肢骨骼测量之间的对应关系》：该研究利用111名成人的死后CT扫描，量化股骨长度、胫骨长度、直接腿长及小腿指数在体表标志与骨骼测量间的一致性与偏差，发现两者高度相关但存在系统性偏移，可为解读体表测量及评估触诊误差提供解剖学基线。",
+      "title": "Correspondence Between\n                    <scp>CT</scp>\n                    ‐Guided Surface Landmarks and Skeletal Lower‐Limb Measurements",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70420",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>\n                    The rock shelters of the Reinhäuser Wald (Lower Saxony, Germany) preserve rare, stratified archaeological and palaeoecological archives of the Lateglacial and Early Holocene anchored by repeated occurrences of the Laacher See Tephra (LST) dated to ~13 000 cal. a BP. Here, we integrate new AMS radiocarbon dates and faunal analyses from site Abri Stendel XVIII with a regional palaeoclimate analysis of securely dated Magdalenian and Hamburgian sites north of 50° N. At Abri Stendel XVIII, new excavations (2023–2024) confirm human activity between 15 962 and 14 910 cal. a BP (GS 2.1a), chronologically corresponding to the Late Magdalenian in central Europe. A further AMS date of 13 480–13 243 cal. a BP derives from the stratigraphic unit immediately below the LST and may indicate Final Palaeolithic activity at the site during the Allerød interstadial. Archaeozoological analysis of the Magdalenian assemblage identified reindeer (\n                    <jats:italic>Rangifer tarandus</jats:italic>\n                    ) as the dominant species, alongside wild horse (\n                    <jats:italic>Equus ferus</jats:italic>\n                    ) and hare (\n                    <jats:italic>Lepus</jats:italic>\n                    cf.\n                    <jats:italic>europaeus</jats:italic>\n                    ). Cut‐marked and burnt bones and antler working debris provide unequivocal evidence of human carcass processing, consistent with short‐term occupation in a cold, open tundra‐steppe environment. Radiocarbon‐dated charcoals, however, show unexpected Holocene intrusion to layers below the LST, demonstrating selective and limited downward movement of material and the need for rigid taphonomic control. A principal component analysis of bioclimatic variables reveals considerable climatic niche space overlap between Magdalenian and Hamburgian environments within contemporaneous cold‐open landscapes and despite the spatial partitioning between the Hamburgian range of the northern plains and the Magdalenian low mountain range at the beginning of the Meiendorf interstadial (GI 1e). By integrating securely dated archaeological evidence with palaeoecological proxies, this study provides a transferable framework for disentangling climatic, ecological and social drivers of hunter‐gatherer range shifts during rapid Lateglacial environmental change.\n                  </jats:p>",
+      "authors": [
+        "Felix Bittmann",
+        "Felix Riede",
+        "Gabriele Russo",
+        "Thomas Terberger",
+        "Tilman Böckenförde"
+      ],
+      "doi": "10.1111/bor.70101",
+      "id": "doi:10.1111/bor.70101",
+      "publication_date": "2026-12-17",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《同步考古学与古生态学：德国中部和北部晚旧石器时代环境与人类活动动态的高分辨率评估》：该研究整合Abri Stendel XVIII遗址的新AMS测年与动物考古分析及区域古气候数据，确认晚马格德林期人类活动并揭示驯鹿为主的寒冷开阔苔原草原环境，同时指出炭屑存在全新世侵入、需严格埋藏学控制，为理解晚冰期环境剧变下狩猎采集者活动范围变化提供可迁移框架。",
+      "title": "Synchronising archaeology and palaeoecology: a high‐resolution assessment of late Upper Palaeolithic environments and occupation dynamics in central and northern Germany",
+      "topics": [],
+      "url": "https://doi.org/10.1111/bor.70101",
+      "venue": "Boreas",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>Archaeological studies demonstrate the importance of wetlands in the Maya Lowlands and the range of ancient anthropogenic features that facilitated water management, including channels, fish weirs, levees, and dams. More recent remote sensing and geospatial modeling have transformed our understanding of such ancient hydrological features on a landscape scale in the Crooked Tree Wildlife Sanctuary (CTWS). Our prior geoarchaeological research has shown that Late Archaic groups constructed linear channels in order to corral fish into holding ponds for future use. To further our understanding of how wetland use evolved diachronically, we examine earthen features in the CTWS that have been identified as dams for regulating water flow in and out of a wetland lagoon where ancient fish‐trapping has been recorded. Geoarchaeological, geospatial, and chronometric studies indicate these two‐meter‐high earthen dams measure as much as a kilometer in length and were constructed in the Postclassic (Cal 1040–1520 CE), making them the largest recorded dams from this ancestral Maya period. These new radiocarbon dates suggest a much later construction for these anthropogenic features than previously thought. Here, we discuss the results of this new wetland investigation and what it reveals about the later use of the wetlands by Postclassic Maya groups.</jats:p>",
+      "authors": [
+        "Eleanor Harrison‐Buck",
+        "Fiona Haverland",
+        "Marieka Brouwer Burg",
+        "Samantha Krause"
+      ],
+      "doi": "10.1002/gea.70089",
+      "id": "doi:10.1002/gea.70089",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《伯利兹克鲁克德树野生动物保护区湿地中的水坝及其他人为特征研究》：该研究结合地质考古、地理空间与年代测定方法，考察保护区内被认定为调节湿地潟湖进出水流的土坝，发现这些高约两米、长达一公里的土坝建于后古典期（公元1040—1520年），是迄今记录的这一玛雅时期最大水坝，其年代远晚于此前认识，有助于理解后古典期玛雅群体对湿地的后期利用。",
+      "title": "Investigating Dams and Other Anthropogenic Features in the Wetlands of the Crooked Tree Wildlife Sanctuary, Belize",
+      "topics": [],
+      "url": "https://doi.org/10.1002/gea.70089",
+      "venue": "Geoarchaeology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Phenotypic integration refers to covariation among traits resulting from both genetic and ontogenetic processes. Integration influences evolutionary trajectories and the adaptive spaces available to different taxa. However, although integration is often assessed from the phenotype, observed phenotypic covariation differs from the underlying processes that constitute integration. Here, we compare the genotypic (\n                    <jats:bold>G</jats:bold>\n                    ) and phenotypic (\n                    <jats:bold>P</jats:bold>\n                    ) variance covariance matrices from the rhesus macaque (\n                    <jats:styled-content style=\"fixed-case\">\n                      <jats:italic>Macaca mulatta</jats:italic>\n                    </jats:styled-content>\n                    ) vertebral column to assess similarities and differences between these two matrices and how they affect assessments of integration and evolvability. We find strong similarity between the\n                    <jats:bold>G</jats:bold>\n                    and\n                    <jats:bold>P</jats:bold>\n                    matrices overall, but with differences between elements and specific structures. In general,\n                    <jats:bold>G</jats:bold>\n                    matrices display greater integration and reduced evolvability compared to\n                    <jats:bold>P</jats:bold>\n                    matrices for raw data, but the differences between estimates vary and are difficult to predict. The inverse relationship is true for size‐corrected data. Variables that rely on modeling the response to selection are more robust to matrix type and data type differences than those that rely only on the matrix. Importantly, rank order is typically maintained across matrices. Our study expands knowledge of\n                    <jats:bold>G</jats:bold>\n                    ‐\n                    <jats:bold>P</jats:bold>\n                    matrix correspondence in primates and the use of the\n                    <jats:bold>P</jats:bold>\n                    matrix for studies of integration and evolvability.\n                  </jats:p>",
+      "authors": [
+        "Catalina I. Villamil",
+        "Emily R. Middleton"
+      ],
+      "doi": "10.1002/ajpa.70414",
+      "id": "doi:10.1002/ajpa.70414",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《恒河猴脊柱G矩阵与P矩阵的比较及其对整合与可演化性估计的影响》：该研究比较恒河猴脊柱的基因型与表型方差协方差矩阵，发现两者总体相似但具体结构存在差异，且G矩阵通常显示更高整合与更低可演化性，而依赖选择响应建模的变量对矩阵类型更稳健，值得关注其对灵长类整合与可演化性研究的启示。",
+      "title": "A Comparison of the G and P Matrices in the Rhesus Macaque (\n                    <scp>\n                      <i>Macaca mulatta</i>\n                    </scp>\n                    ) Vertebral Column and Their Effects on Estimates of Integration and Evolvability",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70414",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The Criollo breed of horses (\n                    <jats:italic>Equus ferus caballus</jats:italic>\n                    ) exhibits a distinctive anatomy compared to modern horse breeds, including a stocky body with proportionally larger skulls, sturdy limbs, and back optimized for endurance, stability, and efficient movement rather than speed. In horses, morphometric traits are recognized as determinants of locomotor function; however, their influence on performance remains insufficiently quantified in the Criollo horses. This study evaluated the effects of conformation on kinematics during gaits (walk, trot, canter) and maneuvers (\n                    <jats:italic>esbarrada</jats:italic>\n                    and\n                    <jats:italic>volta‐sobre‐patas</jats:italic>\n                    ). Thirty‐five Criollo horses were morphometrically classified as mediolinear (height: length ratio ≤1.05) or longilinear (&gt;1.05). Two‐dimensional high‐speed videography was used to record gaits and maneuvers, and later evaluate kinematics. Data distribution was assessed for normality before parametric or nonparametric comparisons (\n                    <jats:italic>α</jats:italic>\n                     = 0.05). Longilinear horses exhibited longer strides, faster walking speed, and greater metatarsophalangeal extension at walk than mediolinear horses. At canter, they also exhibited greater scapulohumeral and humeroradioulnar joint movement. In contrast, mediolinear horses displayed greater tarsal motion and fetlock extension at trot, suggesting superior distal limb mobility and support. No morphometric differences were observed during the\n                    <jats:italic>esbarrada</jats:italic>\n                    maneuver, although longilinear horses took longer to perform repeated\n                    <jats:italic>volta‐sobre‐patas</jats:italic>\n                    maneuvers. These findings demonstrate that the Criollo's anatomical conformation primarily affects spatial aspects of locomotion, including stride amplitude and joint excursion. The integration of objective morphometric and kinematic analyses may improve performance assessment, support selective breeding programs, and inform discipline‐specific training strategies in saddle horses.\n                  </jats:p>",
+      "authors": [
+        "Bruna da Rosa Curcio",
+        "Charles Ferreira Martins",
+        "Gino Luigi Bonilla Lemos Pizzi",
+        "Karina Holz",
+        "Renato Lopes Previdelli",
+        "Roberta Blake"
+      ],
+      "doi": "10.1002/ar.70428",
+      "id": "doi:10.1002/ar.70428",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《克里奥洛马解剖结构探索：体尺形态如何塑造步态与动作中的二维运动学表现》：该研究对35匹克里奥洛马按体尺分为中长型与长型，用二维高速摄像分析其步态与动作，发现长型马步幅更长、步速更快，中长型马远端肢体活动与支撑更佳，可为马匹性能评估、选育和训练提供参考。",
+      "title": "Exploring the anatomy of Criollo horses (\n                    <i>Equus ferus caballus</i>\n                    ): How body morphometry shapes\n                    <scp>2D</scp>\n                    kinematic expression during gaits and maneuvers",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70428",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "David French",
+        "Han Yu",
+        "Ian T. Graham",
+        "Jintian Zheng",
+        "Na Xu",
+        "Shifeng Dai",
+        "Shuai Kang",
+        "Victor P. Nechaev",
+        "Xiaoyun Yan",
+        "Zhiqing Xie"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114438",
+      "id": "doi:10.1016/j.palaeo.2026.114438",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《华北鄂尔多斯盆地托阿尔期后降温阶段的阿连期陆地气候转型与煤中碳保存》：该研究聚焦托阿尔期后降温背景下鄂尔多斯盆地阿连期陆地气候转型及煤中碳保存，为理解该时期陆地气候演变与碳保存机制提供了参考。",
+      "title": "Aalenian terrestrial climate transition and carbon preservation in coal during post-Toarcian cooling in the Ordos Basin, North China",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114438",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Bo Chen",
+        "Ye Zhou",
+        "Yiman Fang",
+        "Wei Huang",
+        "Haoran Zong",
+        "Qiujie Chen"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114427",
+      "id": "doi:10.1016/j.palaeo.2026.114427",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《中国北方干旱区风成砂主量元素地球化学的物源与地表过程控制》：该研究探讨中国北方干旱区风成砂主量元素地球化学特征受物源与地表过程控制的情况，对理解干旱区风成沉积物来源及地表过程影响具有参考价值。",
+      "title": "Provenance and surface process controls on the major element geochemistry of aeolian sands across northern Chinese drylands",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114427",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Tory Schendel‐Vyvoda"
+      ],
+      "doi": "10.1002/ajpa.70424",
+      "id": "doi:10.1002/ajpa.70424",
+      "publication_date": "2026-12-18",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《我们如何思考：日常观念的隐秘生命》：梅雷迪思·F·斯莫尔在这部272页的著作中探讨日常观念背后的隐秘运作，由美国哲学会出版社于2026年出版，值得关注其对思维与观念形成机制的论述。",
+      "title": "How We Think: The Hidden Life of Everyday Ideas. By Meredith F.Small, Philadelphia, PA: The American Philosophical Society Press, 2026. 272 pp. $28.95/$28.95 (ebook/hardback). ISBN: 978‐1‐60‐618060‐0",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70424",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Qiufen Li",
+        "Sheng Liu",
+        "Guangyao Cao",
+        "Tongshan Wang",
+        "Cong Tan",
+        "Guanglu Zhang",
+        "Liu Peng",
+        "Zhou Wang",
+        "Yanyan Zhao",
+        "Lei Yang",
+        "Sanzhong Li"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114445",
+      "id": "doi:10.1016/j.palaeo.2026.114445",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《华南埃迪卡拉纪盖帽白云岩中硅质充填物的地球化学特征：不同环境的比较》：该研究比较了华南埃迪卡拉纪盖帽白云岩中硅质充填物在不同环境下的地球化学特征，可为理解这类硅质充填物的成因与环境差异提供参考。",
+      "title": "Geochemical characteristics of silica fillings in Ediacaran cap dolostones of South China: A comparison of different environments",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114445",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Guichun Liu",
+        "Jun Shen",
+        "Qinglai Feng",
+        "Xinqian Wang"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114447",
+      "id": "doi:10.1016/j.palaeo.2026.114447",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《赫南特冰期后北半球高海洋生产力促进黑色页岩形成——中国保山地块》：该研究探讨赫南特冰期后中国保山地块黑色页岩的形成机制，指出北半球高海洋生产力对其形成的促进作用，可供关注奥陶纪末冰期后沉积环境与黑色页岩成因的读者参考。",
+      "title": "High marine productivity promoted black shale formation after the Hirnantian glaciation in the Northern Hemisphere, Baoshan Block, China",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114447",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Fanbiao Kong",
+        "Haitao Chen",
+        "Guangju Jia",
+        "Xiaodong Miao",
+        "Shujian Xu",
+        "Yuxuan Zhan"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114450",
+      "id": "doi:10.1016/j.palaeo.2026.114450",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《气候与物源耦合控制对中国东部山东内陆与岛屿黄土差异的影响》：该研究探讨气候与物源如何共同控制山东内陆与岛屿黄土的差异，为理解区域黄土成因及古环境演变提供参考，值得关注。",
+      "title": "Coupled climatic and provenance controls on the contrasting inland and island loess of Shandong Province, Eastern China",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114450",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Jian Chen",
+        "Shou Wei Pan",
+        "YueHan Lu"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114443",
+      "id": "doi:10.1016/j.palaeo.2026.114443",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《将晚泥盆世三阶海平面振荡与约0.9–1.2百万年天文周期联系起来》：该研究探讨晚泥盆世三阶海平面振荡与约0.9–1.2百万年天文周期之间的关联，为理解地质历史时期海平面变化的驱动机制提供了新视角，值得关注。",
+      "title": "Linking third-order sea-level oscillations to ~0.9–1.2-Myr astronomical cycles during the Late Devonian",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114443",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "10.1002/ar.70419",
+      "id": "doi:10.1002/ar.70419",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《封面图像》：该文献仅提供封面图像信息，未给出论文题目、作者或摘要内容，无法据此说明具体研究主题，建议补充完整元数据后再作推荐。",
+      "title": "Cover Image",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70419",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "10.1002/ar.70418",
+      "id": "doi:10.1002/ar.70418",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《解剖学记录》期刊信息：该条目仅提供期刊名称与期次信息，未包含论文题目、作者或摘要内容，无法据此判断具体研究主题，建议核对来源以获取完整文献信息后再决定是否阅读。",
+      "title": "Issue Information",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70418",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "10.1002/ar.70420",
+      "id": "doi:10.1002/ar.70420",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《解剖学记录》期刊信息：该条目仅提供期刊名称与期次信息，未包含论文题目、作者或摘要内容，无法据此判断具体研究主题，建议核对来源后补充完整元数据再作参考。",
+      "title": "Issue Information",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70420",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Andrei A. Sinitsyn",
+        "István Major",
+        "Matthias Hüls",
+        "Stuart J. Fiedel",
+        "Yaroslav V. Kuzmin"
+      ],
+      "doi": "10.1016/j.quageo.2026.101790",
+      "id": "doi:10.1016/j.quageo.2026.101790",
+      "publication_date": "2026-12-19",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《俄罗斯中部科斯坚基14遗址坎帕尼亚火山碎屑岩层之下骨骼的AMS 14C交叉测年》：该研究对科斯坚基14遗址坎帕尼亚火山碎屑岩层下方的一块骨骼进行加速器质谱碳十四交叉测年，为检验该遗址相关地层的年代框架提供了关键测年数据，适合关注旧石器时代年代学与火山灰层定年的读者参考。",
+      "title": "AMS 14C cross-dating of a bone from below the Campanian Ignimbrite at the Kostenki 14 site (Central Russia)",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.quageo.2026.101790",
+      "venue": "Quaternary Geochronology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Min Xu",
+        "Shihao Liu",
+        "Wei Feng",
+        "Ya Ping Wang",
+        "Yang Yang",
+        "Yufeng Chen",
+        "Zhuoyi Wu"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114441",
+      "id": "doi:10.1016/j.palaeo.2026.114441",
+      "publication_date": "2026-12-19",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《自然与人类强迫重塑百年尺度三角洲演化：来自长江水下三角洲的证据》：该研究以长江水下三角洲为对象，探讨自然与人类强迫如何重塑百年尺度的三角洲演化，为理解大河三角洲在自然与人类双重作用下的长期变化提供了证据，值得关注。",
+      "title": "Natural and human forcing reshape centennial-scale deltaic evolution: Evidence from the Changjiang (Yangtze) subaqueous delta",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114441",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:7c309eb865e86947678ffce4a69db88facf9193e5749721cf41e312e2577bf13",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《面包、谷物与火：伊比利亚东北部铁器时代家庭燃烧结构的实验与民族考古研究》：该研究结合实验考古与民族考古方法，考察铁器时代家庭燃烧结构的功能与使用方式，为理解古代日常炊事与谷物加工提供实证视角，适合关注史前家庭生活与考古方法论的读者。",
+      "title": "Bread, Cereals and Fire: Experimental and Ethnoarchaeological Research on Iron Age Domestic Combustion Structures in North-Eastern Iberia",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://exarc.net/sites/default/files/2026-11/Bread%252C%2520Cereals%2520and%2520Fire_%2520Experimental%2520and%2520Ethnoarchaeological%2520Research%2520on%2520Iron%2520Age%2520Domestic%2520Combustion%2520Structures%2520in%2520North-Eastern%2520Iberia%2520_%2520The%2520EXARC%2520Journal.pdf&hl=zh-CN&sa=X&d=14341588239471894919&ei=Pi8la62yAdi06rQPgNfFkAk&scisig=AC6f9ed17NbU1_ADoQeAr4_QkVnU&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=1&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:faff62dfffd58f5e9403109b86fedcc9e1ba20ab85f5d5fbdc2d9610aeefa121",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《“我真希望你创造我，好让我死去”：走向史诗垃圾与废弃物的现象学》：该文从现象学角度探讨史诗中的垃圾与废弃物问题，值得关注其对废弃物如何参与史诗叙事与意义建构的分析。",
+      "title": "“I Wish You Had Created Me So That I Could Die.” Towards a Phenomenology of Epic Trash and Waste",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.tandfonline.com/doi/abs/10.1080/00071773.2026.2774223&hl=zh-CN&sa=X&d=2188351773398875533&ei=Pi8la_iAEPKM6rQP4IzykAU&scisig=AC6f9edpksLcwfV9beqoWibYKrJO&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=0&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:4f250bd42def2badc8faebf9a35b1318d0a5344046d6a47e80713d5b905230b5",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《格拉维特文化飞镖的制作与投射性能：一项实验研究》：该文通过实验方法探讨格拉维特文化飞镖的制作工艺与投射性能，为理解旧石器时代晚期狩猎武器技术提供实证参考，适合对史前技术与实验考古感兴趣的读者。",
+      "title": "Manufacture and Projectile Performance of Gravettian Fléchettes: An Experimental Approach Herstellung und Projektilfunktion von Fléchettes des Gravettien: Ein ...",
+      "topics": [],
+      "url": "https://kernsverlag.com/wp-content/uploads/2026/12/mgfu_34_2025_3.pdf",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
