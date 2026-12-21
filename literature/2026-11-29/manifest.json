@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Archaeological deposits are important for reconstructing past practice, but their formation histories and post-depositional processes are hard to identify and separate, and they are often reduced to broad labels as a result. Multi-method approaches help overcome this, yet they are usually employed in a linear and mostly isolated manner, leaving a gap in our interpretation of how a deposit and its contents accumulated and affected one another. We propose an iterative framework centered on combining multi-scalar observations, in which artifact biographies, functional analyses, and spatial analyses are cross-checked, so that the results of each reshape the questions asked of the others, across the scales of artifact, assemblage, deposit, and site. We applied this to a large Late Bronze Age IIa deposition pit (\n                    <jats:italic>favissa</jats:italic>\n                    ) from the Orthostats Temple in the Lower City of Hazor, that was previously interpreted as a long-term repository for discarded temple goods. By integrating ceramic analysis, use-alteration analysis, organic residue analysis, stratigraphic analysis, and archaeozoology in an iterative manner, we show that the pit more likely formed through a short, possibly single, episode of feasting or sacrifice, in which hundreds of heterogeneous vessels were used and discarded in varied patterns. The case shows how the convergence and contradiction between datasets, rather than their accumulation, can reveal new layers of interpretation.\n                  </jats:p>",
+      "authors": [
+        "Karine Taché",
+        "Mitya Kletzerman",
+        "Ron Palzur",
+        "Shlomit Bechar",
+        "Yitzchak Jaffe"
+      ],
+      "doi": "10.1007/s10816-026-09841-w",
+      "id": "doi:10.1007/s10816-026-09841-w",
+      "publication_date": "2026-11-28",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《通过迭代式多尺度分析重建复杂考古堆积：以青铜时代晚期夏琐为例》：该研究提出以器物生命史、功能分析与空间分析交叉校验的迭代框架，对夏琐下城正石神庙一处曾被视为长期废弃神庙物品存放处的晚青铜时代IIa大型堆积坑进行陶瓷、使用痕迹、有机残留、地层与动物考古综合分析，揭示其更可能形成于一次短暂的宴飨或祭祀活动，值得关注其如何借数据间的趋同与矛盾推进解释。",
+      "title": "Reconstructing Complex Archaeological Deposits Through Iterative Multi-scalar Analyses: A Case Study from Late Bronze Age Hazor",
+      "topics": [
+        "archaeozoology"
+      ],
+      "url": "https://doi.org/10.1007/s10816-026-09841-w",
+      "venue": "Journal of Archaeological Method and Theory",
+      "work_type": "journal_article"
+    }
+  ],
+  "schema_version": 1
+}
