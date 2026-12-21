@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-22",
+  "items": [
+    {
+      "abstract": "针对口腔X射线图像中牙齿结构复杂、边界模糊及类别像素分布不均衡导致的自动分割精度受限问题，本文以U型网络(U-Net)模型为基础，以损失函数优化为核心进行研究。首先，系统分析了U-Net的基本结构与图像分割机制；其次，以像素级交叉熵损失函数为基础，引入边缘约束机制，构建改进的损失优化策略，通过在模型训练过程中施加额外的结构约束，增强网络对目标轮廓区域的学习能力；最后，以Bitewing Radiology数据集为测试基准对所提出的方法进行测试。实验结果表明，改进后的方法在像素准确率、平均交并比及边界识别能力等指标上均取得显著提升。",
+      "authors": [
+        "曹艳艳",
+        "陈莹"
+      ],
+      "doi": "10.16009/j.issn.1009-5624.2026.15.028",
+      "id": "doi:10.16009/j.issn.1009-5624.2026.15.028",
+      "publication_date": "2026-07-31",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《基于U-Net的口腔图像牙齿自动分割优化研究》：该文以U-Net为基础，围绕损失函数优化，引入边缘约束机制构建改进策略，并在Bitewing Radiology数据集上验证，结果显示像素准确率、平均交并比及边界识别能力均有显著提升，适合关注口腔X射线图像牙齿自动分割的研究者参考。",
+      "title": "基于U-Net的口腔图像牙齿自动分割优化研究",
+      "topics": [
+        "中文牙齿方法补充"
+      ],
+      "url": "https://cjournal.hep.com.cn/1009-5624/CN/10.16009/j.issn.1009-5624.2026.15.028",
+      "venue": "信息记录材料",
+      "work_type": "article"
+    },
+    {
+      "abstract": "Abstract The morphological traits and survival strategies of Late Pleistocene East Asian archaic humans have long been attributed to “adaptive narratives” or “genetic innovations,” while neglecting the hard constraints of geometry, energy conservation, and the second law of thermodynamics to which organisms, as physical systems, must conform. Based on the LSED (Latitudinal Stress-Energy Dynamics) theoretical framework, this chapter systematically demonstrates, through three progressively nested physical constraints, that East Asian archaic human evolution is not a free search in open morphological space, but rather a necessary solution to physical boundary value problems. Constraint I — Geometric Thermodynamics: Under glacial low-temperature conditions, the rate of heat loss per unit volume scales with mass as M⁻¹/³. Coupling this with metabolic scaling laws ( B ∝ M ³/⁴ ) yields a minimum sustainable body size threshold M ≥ (C·ΔT/k)12/13. Individuals below this threshold cannot maintain core body temperature regardless of genotype. The high ΔT of East Asian glacial periods enforced a robust physique — not as “genetic innovation”, but as geometric necessity. Appendix Abstract The Nihewan Basin, a key Early Pleistocene archaeological locality in East Asia, has been invoked to challenge the “Luxi Thermodynamic Anchor”—a core proposition of the LSED (Late Pleistocene Shandong–Hebei Refugium) model, which posits that the Luxi sector served as a geothermal refugium during extreme glacial intervals. Critics argue that Nihewan’s ~2 Ma record of continuous hominin activity, apparently unaccompanied by pronounced geothermal expression, negates Luxi’s purported thermal necessity. This paper demonstrates that this objection rests on incomplete premises: the Nihewan Basin proper (encompassing the Yuxian and Yangyuan sub-basins) hosts confirmed geothermal systems—karst-fault conductive types (38–42°C) in Yuxian and mantle-plume-influenced medium–high temperature systems (>90°C bottom-hole) in Yangyuan. Rather than contradicting the LSED framework, Nihewan affirms it: geothermal resources, irrespective of mechanism, underpinned long-term glacial survival. The critical distinction lies not in geothermal presence but in visibility. Nihewan’s basin geomorphology naturally exposes cultural horizons; Luxi’s occupation surfaces lie buried beneath Late Pleistocene–Holocene Yellow River alluvium. Nihewan thus functions as a “visible reference” validating the pattern; Luxi as a “concealed test case” awaiting verification. Together they form a complementary evidentiary structure: Nihewan demonstrates that East Asia was persistently inhabited across glacial cycles; Luxi offers a candidate mechanism explaining how populations endured the harshest intervals.",
+      "authors": [
+        "Jing Zhang"
+      ],
+      "doi": "10.5281/zenodo.21694488",
+      "id": "doi:10.5281/zenodo.21694488",
+      "publication_date": "2026-07-30",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《中国山东演化模型第七章：演化形态与种群策略的物理锁定——几何热力学、能量预算与最小熵产生的三重约束》：该章基于LSED理论框架，论证东亚古人类演化并非开放形态空间中的自由搜索，而是几何热力学、能量守恒与热力学第二定律约束下的物理边值问题必然解，并以泥河湾盆地地热系统回应对其热力学锚点命题的质疑，值得关注古人类演化物理约束机制的读者阅读。",
+      "title": "China Shandong Evolution Model Chapter 7:The Physical Lockdown of Evolutionary Morphology and Population Strategy — Triple Constraints of Geometric Thermodynamics, Energy Budget, and Minimum Entropy Production",
+      "topics": [
+        "hominin",
+        "Nihewan Basin"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.21694488",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    },
+    {
+      "abstract": "The Southern Dispersal Hypothesis posits that the southern route of South Asia functioned as a “coastal highway” facilitating the eastward expansion of modern humans from Africa to East Asia during the Late Pleistocene. This chapter subjects that foundational presupposition – directional symmetry – to systematic interdisciplinary scrutiny. I develop the LSED (Lock-South-and-Exit-Doors) framework, a physical–geographical model that integrates oceanographic, geomorphological, palaeoclimatic, palaeoecological, and palaeodemographic lines of evidence to evaluate the passability of the South Asian southern route across glacial–interglacial cycles. The analysis identifies six independent barriers that collectively generate a systematic directional bias: (1) seasonally asymmetric monsoon-driven ocean currents; (2) glacial river-mouth incision forming impassable submarine canyons; (3) intergenerational knowledge zeroing from sea-level fluctuations; (4) the Sunda Shelf peat-swamp niche barrier; (5) multi-decadal monsoon resource unpredictability; and (6) the post-Toba African demographic vacuum. I formalise these barriers through an ordinal resistance ranking (eastward ΣR ≈ 42; westward ΣR ≈ 26; ratio ≈ 1.62) and validate the ranking’s robustness via one-at-a-time sensitivity analysis. The framework demonstrates that the South Asian southern route operated as a demographic one-way valve: sustained eastward population expansion from Africa toward East Asia was largely inhibited, while westward movement originating from East Asia remained viable. I derive three testable predictions (Prediction 13 〈P13〉– Prediction 15 〈P15〉) for empirical verification and outline the ecological and temporal windows – centred on MIS 3 (~55–40 ka) – during which westward dispersal along the “monsoon corridor” was most feasible. The LSED framework reframes the narrative of Late Pleistocene hominin dispersal from a unidirectional exodus out of Africa to an asymmetrical system in which eastward and westward flows were governed by fundamentally different physical and ecological constraints.",
+      "authors": [
+        "Jing Zhang"
+      ],
+      "doi": "10.5281/zenodo.21649208",
+      "id": "doi:10.5281/zenodo.21649208",
+      "publication_date": "2026-07-28",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《中国山东演化模型第六章：LSED框架与反向迁徙——物理屏障与单向阀》：该章以海洋学、地貌学、古气候、古生态与古人口学证据构建LSED框架，评估南亚南部路线在冰期—间冰期旋回中的可通行性，提出六类屏障造成方向性偏差，并给出可检验预测，值得关注其对晚更新世人类扩散单向性假设的挑战。",
+      "title": "China Shandong Evolution Model Chapter 6: The LSED Framework and Reverse Migration – Physical Barriers and the One-Way Valve",
+      "topics": [
+        "hominin",
+        "hominin dispersal"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.21649208",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "work_type": "article"
+    }
+  ],
+  "schema_version": 1
+}
