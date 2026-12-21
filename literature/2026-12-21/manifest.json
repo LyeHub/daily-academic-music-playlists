@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "abstract": "Las concreciones óseas son un fenómeno frecuente pero poco estudiado en los conjuntos paleontológicos y arqueológicos. A menudo se omiten en los estudios tafonómicos o se eliminan durante los procesos de restauración, pese a que pueden contener información clave sobre los procesos postdeposicionales. Este trabajo presenta la primera fase de un proyecto preliminar de carácter multiescalar, cuyo objetivo es caracterizar las concreciones asociadas a restos óseos desde la escala macroscópica hasta la micro y nanoestructural. Se exponen aquí los resultados del análisis macroscópico de 484 concreciones identificadas en 335 restos óseos de la secuencia superior (TE18-TE19) del yacimiento Sima del Elefante (Atapuerca, España). Se propone un protocolo descriptivo estandarizado para la clasificación de las concreciones óseas que, aplicado al análisis espacial, permite identificar patrones diagéneticos diferenciados, con una mayor concentración de concreciones internas en los sectores oriental y noroccidental. Las variaciones en textura y distribución interna sugieren cierta heterogeneidad microambiental y múltiples trayectorias de mineralización. Estos resultados refuerzan el valor de las concreciones como fuentes de información y su papel dual en la conservación y alteración de los restos, sentando las bases para futuros estudios de alta resolución sobre la preservación fósil en secuencias kársticas.",
+      "authors": [
+        "Clara Mielgo, David M. Martín-Perea, Héctor del Valle, Josep Vallverdú, Rosa Huguet"
+      ],
+      "doi": "",
+      "id": "paperfp:67a99aadc76c815a64e227fc765239203b6a6bf82604dbb0760563dceebde6c6",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "rss:Spanish Journal of Palaeontology"
+      ],
+      "summary": "《骨骼结核的宏观分析：为多尺度埋藏学模型奠定基础》：该研究对西班牙阿塔普埃尔卡Sima del Elefante遗址上部层位335件骨骼遗存中的484个结核进行宏观分析，提出标准化描述方案并结合空间分析识别出不同成岩模式，显示结核可作为埋藏后过程的重要信息来源，值得关注化石保存与喀斯特序列埋藏学研究。",
+      "title": "Análisis macroscópico de concreciones en hueso: sentando las bases para un modelo tafonómico multiescalar.",
+      "topics": [
+        "Atapuerca",
+        "Sima del Elefante"
+      ],
+      "url": "https://turia.uv.es/index.php/sjpalaeontology/es/article/view/32991",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:79370fce9843c4c83330935d7b37470953c91412017077d7d7fc91b23a9c5dda",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《南部非洲阿舍利文化向中石器时代过渡的区域差异性》：该研究考察南部非洲从阿舍利文化向中石器时代过渡的区域差异，有助于理解这一关键文化转变在不同地区呈现的多样面貌。",
+      "title": "Regional variability in the Acheulian to Middle Stone Age transition in southern Africa AF Blackwood1, 2, 3, J. Wilkins3, 4, LJ Arnold5, M. Demuro5, G. Boschian6, 7 ...",
+      "topics": [
+        "Acheulian",
+        "Middle Stone Age"
+      ],
+      "url": "https://uwcscholar.uwc.ac.za/server/api/core/bitstreams/4dbcaa46-845c-49c4-9752-60551c6999d9/content",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:3284011ee2fe47c3b2b1ce5d26369c1d1a39d34febfe15762802dbc0eba732d3",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《利用ZooMS与动物考古学评估法国伊泽尔省拉格朗德里瓦尔岩棚的中石器时代狩猎策略》：该研究结合ZooMS与动物考古学方法考察拉格朗德里瓦尔岩棚的中石器时代狩猎策略，对关注动物考古学与狩猎行为研究的读者具有参考价值。",
+      "title": "Assessing Mesolithic Hunting Strategies Using ZooMS and Zooarchaeology at La Grande Rivoire Rockshelter (Isère, France)",
+      "topics": [
+        "zooarchaeology"
+      ],
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/oa.70194",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:6c55b4261a6e04c0c3febab557aa36835085a3af9a78a4462dc895fcb0f8d19f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《早期古人类年内饮食变化》：该研究聚焦早期古人类在一年之内的饮食差异，有助于理解其食物获取的季节性变化，值得关注。",
+      "title": "Intraannual dietary variability in early hominins",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://www.pnas.org/doi/full/10.1073/pnas.2617141123",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:c733aa1b0aaaff3e424af93722873a1f959ae30ace47c7c57e9583566bdbca1f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《华南晚中更新世石器技术：系统综述》：该文系统梳理华南晚中更新世石器技术的研究进展，有助于了解该地区旧石器时代技术演变的整体面貌，适合关注中更新世人类行为与技术发展的研究者参考。",
+      "title": "Lithic technologies during the Late Middle Pleistocene in South China: a systematic review",
+      "topics": [
+        "Middle Pleistocene"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://link.springer.com/article/10.1007/s12520-026-02596-1&hl=zh-CN&sa=X&d=7720482424651097362&ei=wCMna5PhHeuBieoP3tuViQo&scisig=AC6f9eej5pLEBU_I9Xzp4_6q09XR&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=6&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "El coral rugoso Cyathaxonia se distribuye desde el Devónico Superior hasta el Pérmico inferior y es frecuente en el área del Guadiato y la cuenca de Los Santos de Maimona (Ossa Morena, SO de España). Estudiamos la morfología y la microestructura esquelética de ejemplares del Viseense superior e identificamos dos especies. Cyathaxonia cornu es de pequeño tamaño y presenta una estructura septal fibrosa, abierta y continua. Cyathaxonia rushiana es mayor y de contorno más ovalado. Sus septos abiertos son fibrosos en los ejemplares de ambientes de alta energía y fibrolamelares en los de ambientes disfóticos de baja energía. Interpretamos estas diferencias como adaptaciones ambientales. Proponemos que los caracteres derivados del patrón estructural conservado de C. cornu justifican el reconocimiento de una nueva especie cuando se presentan de forma constante en una población. Su aparición esporádica en asociaciones por lo demás homogéneas es más compatible con una variación patológica o ecofenotípica. La comparación con poblaciones del Bashkiriense–Moscoviense de la cordillera Cantábrica permite identificar tendencias morfológicas que aparecieron o desaparecieron durante el Carbonífero.",
+      "authors": [
+        "Santiago Falces-Delgado, Sergio Rodríguez, Isabel Rodríguez-Castro"
+      ],
+      "doi": "",
+      "id": "paperfp:b54a883ce94628995cbe3614ba5346f64af6cb90eb2dbeb4813c0364d2c6ce93",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "rss:Spanish Journal of Palaeontology"
+      ],
+      "summary": "《奥萨莫雷纳上维宪阶Cyathaxonia属的微结构特征：在分类学中的用途》：该研究考察了西班牙西南部奥萨莫雷纳地区上维宪阶Cyathaxonia珊瑚的形态与骨骼微结构，识别出两种物种，并发现C. rushiana的隔壁结构随高能或低能环境呈纤维状或纤维片状差异，据此提出C. cornu的稳定结构特征可用于新种识别，而零星出现更可能是病理或生态表型变异，并…",
+      "title": "Características microestructurales del género Cyathaxonia en el Viseense superior de Ossa Morena: utilidad en taxonomía",
+      "topics": [],
+      "url": "https://turia.uv.es/index.php/sjpalaeontology/es/article/view/32469",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "En este trabajo se describen dos placas dentarias aisladas pertenecientes a peces pulmonados (Dipnoos) procedentes del afloramiento de Vallongas (Elx, España), constituyendo la primera evidencia confirmada en el registro mesozoico de la península ibérica. Las piezas fueron recuperadas en depósitos detríticos, interpretados como rellenos de canal de edad carniense, y han sido analizadas mediante microscopía electrónica de barrido (SEM-EDS), difracción de rayos X (DRX/FRX) y petrografía de lámina delgada. Los rasgos morfológicos y biométricos de las placas (número y disposición de crestas, ángulo mesolingual, patrón de denteones) permiten su asignación provisional al género Ferganoceratodus. Los análisis mineralógicos muestran una composición dental rica en Ca y P, compatible con hidroxiapatita y una matriz arenisca tipo arcosa submadura en el sedimento de relleno. Estos hallazgos amplían la distribución paleogeográfica conocida del género en el Triásico superior y aportan nueva información sobre los ambientes fluvio-lacustres carnianos en la Cordillera Bética. Además, se discuten las implicaciones paleoecológicas y las limitaciones derivadas del escaso material disponible.",
+      "authors": [
+        "David Vento-Diéguez, Francisco Javier Molina Hernandez"
+      ],
+      "doi": "",
+      "id": "paperfp:93e201f87b96d45340b9f64d735165865003706d16c97a08a0af77ddb938a573",
+      "publication_date": "2026-12-20",
+      "sources": [
+        "rss:Spanish Journal of Palaeontology"
+      ],
+      "summary": "《伊比利亚半岛上三叠统肺鱼：中生代记录中的首批证据》：该研究描述了西班牙埃尔切Vallongas露头出土的两块孤立肺鱼齿板，经扫描电镜、X射线衍射和薄片岩相学分析，暂归入Ferganoceratodus属，是伊比利亚半岛中生代记录中首个确认的肺鱼证据，可了解该属上三叠统古地理分布及贝蒂克山脉卡尼期河流—湖泊环境。",
+      "title": "Peces pulmonados del Triásico Superior de la península ibérica: primeras evidencias en el registro mesozoico",
+      "topics": [],
+      "url": "https://turia.uv.es/index.php/sjpalaeontology/es/article/view/32523",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:20c778a966d43148915157bc9ef051e5a015ec6b1800b8f94308aa23d11cc2af",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《晚更新世至全新世拉乔拉洞穴遗址形成：伊比利亚北部海岸资源利用与气候变率背景下的考察》：该研究聚焦拉乔拉洞穴的遗址形成过程，并将其置于伊比利亚北部海岸资源开发与气候波动的背景中加以考察，为理解该地区史前人类活动与环境变化的关系提供了具体案例，值得关注。",
+      "title": "Late Pleistocene-Holocene site formation at La Chora Cave in the context of coastal resource exploitation and climatic variability in northern Iberia",
+      "topics": [
+        "site formation"
+      ],
+      "url": "https://www.researchsquare.com/article/rs-12063930/latest",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:fdec5a659b197d952f6a56160c6426a8affe601eff0f9cfcfe2953cbb8420851",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《将再修锐与回收利用石片作为基纳莫斯特文化中尼安德特人流动性的代理指标》：该研究以石片的再修锐和回收利用为切入点，探讨基纳莫斯特文化中尼安德特人的流动性，为理解旧石器时代中期人类的迁徙与资源利用策略提供了新的分析视角，值得旧石器考古与人类演化研究者关注。",
+      "title": "Resharpening and recycling flakes as a proxy for Neanderthal mobility in the Quina Mousterian",
+      "topics": [
+        "Neanderthal"
+      ],
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364302",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:457e370676228e8abe1cd11076ad9b241f5fb1e3dc14cdc974e63f3dfaf7a862",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《南高加索的人工颅骨变形：年代学、形态多样性与人口历史》：该研究考察南高加索地区人工颅骨变形的年代序列、形态差异及其与人口历史的关系，为理解该地区古代人群的文化实践与人群流动提供了跨学科视角，值得关注体质人类学与考古学研究的读者阅读。",
+      "title": "ARTIFICIAL CRANIAL DEFORMATION IN THE SOUTH CAUCASUS: CHRONOLOGY, MORPHOLOGICAL DIVERSITY, AND POPULATION HISTORY FROM THE ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=http://sciencejournals.ge/index.php/HAE/article/view/1047&hl=zh-CN&sa=X&d=169200602151269070&ei=wCMna5PhHeuBieoP3tuViQo&scisig=AC6f9efCqBO3rVtF-jN51IdGTFGA&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=7&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:f8ca101e87474a0093ac55c42f263c500b2e5d02a6648fd5ff35de8487c09f9d",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《安纳托利亚的气候变率与区域轨迹：公元前6千纪晚期至前5千纪早期的韧性视角》：该研究从韧性视角考察安纳托利亚在公元前6千纪晚期至前5千纪早期的气候变率与区域发展轨迹，值得关注其对气候波动与区域社会应对关系的探讨。",
+      "title": "Climate Variability and Regional Trajectories in Anatolia: A Resilience Perspective on the Late 6th and Early 5th Millennia BC",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4103A63E700B5F1A6E2ABCB2981DB3BB/S0079497X26101030a.pdf/climate_variability_and_regional_trajectories_in_anatolia_a_resilience_perspective_on_the_late_6th_and_early_5th_millennia_bc.pdf&hl=zh-CN&sa=X&d=12501743952214477679&ei=wCMna5PhHeuBieoP3tuViQo&scisig=AC6f9ec-4XQh3tzemE31p62-dTq9&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=2&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:d5cb4836492c75d74d28046a6f13d8e8804159a554131d0afe8dcc1f4730fb78",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《将钙纳入多同位素饮食重建：以现代与晚更新世灰狼为例》：该研究把钙同位素整合进多同位素饮食重建框架，并以现代和晚更新世灰狼为案例加以检验，为利用多种同位素更全面地推断动物食性提供了方法参考，值得关注饮食重建与同位素示踪的研究者阅读。",
+      "title": "Integrating calcium into multi-isotope dietary reconstructions: an example with modern and late Pleistocene gray wolves",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S0277379126006177&hl=zh-CN&sa=X&d=15964625969467824354&ei=wCMna5PhHeuBieoP3tuViQo&scisig=AC6f9edMqXsrVkRg8VlwauWrtj94&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:faf838ba2788ce99e12cb5e34d8454be39db89b9edb35e0b3e4b0944df8a9ab4",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《塔拉坎岛潮间带腹足类群落中Williamia sp.的单种优势：对生物多样性的启示》：该研究考察塔拉坎岛潮间带腹足类群落中Williamia sp.的单种优势现象及其对生物多样性的影响，值得关注其对潮间带群落结构与多样性保护的启示。",
+      "title": "MONOSPECIFIC DOMINANCE OF Williamia Sp. IN INTERTIDAL GASTROPOD COMMUNITIES ON TARAKAN ISLAND: IMPLICATIONS FOR BIODIVERSITY ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://ejournal.brin.go.id/berita_biologi/article/download/11815/13788&hl=zh-CN&sa=X&d=13668857060998031436&ei=wCMna4uUNuLKieoP7ZLuoAU&scisig=AC6f9edji4cR64DFIZG7diRhmvvQ&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=1&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:364a01798cd775a2ce197eb31a7cd87727708d43238e0fadb1107c94ff6af4c6",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《伊比利亚半岛西南部最早的金生产证据之一：佩尔迪戈埃斯考古遗址群的发现》：该研究聚焦佩尔迪戈埃斯考古遗址群出土的黄金生产遗存，为探讨伊比利亚半岛西南部早期黄金生产提供了关键证据，适合关注史前冶金与伊比利亚考古的读者阅读。",
+      "title": "Some of the oldest evidence of gold production in the southwestern Iberian Peninsula: the findings at Perdigões Archaeological Complex",
+      "topics": [],
+      "url": "https://tp.revistas.csic.es/index.php/tp/article/download/1120/1429",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:1e89d4f37edfbef9bed044f700b48d2628cad4ab69aa57df3415d9130652cc30",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《现代解剖学意义上人类在巽他古陆东部康厄安岛的技术创新与岛屿适应》：该研究探讨现代人类在康厄安岛的技术创新与岛屿适应，为理解巽他古陆东部岛屿环境中的技术演化与适应策略提供了参考。",
+      "title": "Technological innovation and island adaptation of anatomically modern humans on Kangean Island, eastern Sundaland",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352226726000978&hl=zh-CN&sa=X&d=18233197135645893494&ei=wCMna5PhHeuBieoP3tuViQo&scisig=AC6f9eel2FzmIpmCGB-3PfmXgVGV&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=5&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:15af53fd6e61742f5940bae78ffeb366299ecade03a396464e3745e9d596a143",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《北美古印第安记录中凹槽技术的消亡》：该论文探讨北美古印第安考古记录中凹槽技术逐渐消失的现象，适合关注史前石器技术演变与考古学研究的读者阅读。",
+      "title": "The Extinction of Fluting in the North American Paleoindian Record",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7576C3204A9FAA36A4CAFCBC51C45F9C/S2755095826100333a.pdf/extinction_of_fluting_in_the_north_american_paleoindian_record.pdf&hl=zh-CN&sa=X&d=7136601629626758626&ei=wCMna5PhHeuBieoP3tuViQo&scisig=AC6f9eeOvYxrgvdMN4f9Afy3AfEw&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=9&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:dd76a4acbe7d321ca4ec06e6c4d443bd99e0d79015ecc0b0c571a5ff6f3c323c",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《特尔亚尔穆特附近早期青铜时代203a遗址的软体动物》：该研究考察了特尔亚尔穆特附近早期青铜时代203a遗址出土的软体动物，为理解该遗址先民的资源利用与生计活动提供了动物考古学线索，值得关注早期青铜时代黎凡特地区考古的研究者阅读。",
+      "title": "The Mollusks from Early Bronze Age Site 203a, near Tel Yarmut",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://publications.iaa.org.il/cgi/viewcontent.cgi%3Farticle%3D2631%26context%3Datiqot&hl=zh-CN&sa=X&d=3082227753262935795&ei=wCMna4uUNuLKieoP7ZLuoAU&scisig=AC6f9eewIsm2Oce4-A4jnM1CTe7H&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=2&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:ca03f3d34f1dbaa68a0542747824b0f787fdfd3fa6c6b13fab64c066fd8d0d0a",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《恩吉斯2号仍在哺乳吗？来自比利时MIS 3晚期尼安德特儿童断奶缺失的间接证据》：该研究通过间接证据探讨比利时MIS 3晚期尼安德特儿童恩吉斯2号是否尚未断奶，为理解尼安德特儿童的哺乳与断奶行为提供了新的线索，值得关注。",
+      "title": "Was Engis 2 still nursing? Indirect evidence of the absence of weaning in a Neandertal child from late MIS 3 Belgium/Engis 2 était-il encore allaité? Preuve indirecte ...",
+      "topics": [],
+      "url": "https://biblio.naturalsciences.be/associated_publications/anthropologica-prehistorica/anthropologica-et-praehistorica/bibliographic-references/ap-136/AP136_WILLIAMS_etal_Engis_OK.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:4688c852f4a4d8e58495a1f47e9ff21f9eaaab106ab6238f2d59d59ff2cd49f9",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《铜石并用时代南高加索的动物考古学与生物分子学洞见》：该研究从动物考古学与生物分子学角度探讨铜石并用时代的南高加索，为理解该地区这一时期的生计与动物利用提供了跨学科视角，值得关注。",
+      "title": "Zooarchaeological and Biomolecular Insights into the Chalcolithic South Caucasus",
+      "topics": [],
+      "url": "https://reports.sci.am/index.php/reports/article/download/52/42",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
