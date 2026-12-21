@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "artists": [
+        "Alva Noto & Ryuichi Sakamoto"
+      ],
+      "release_date": "2026-08-26",
+      "release_type": "single",
+      "title": "Conversation 6"
+    },
+    {
+      "artists": [
+        "Kevin Cole"
+      ],
+      "release_date": "2026-12-21",
+      "release_type": "ep",
+      "title": "Greatest Misses"
+    },
+    {
+      "artists": [
+        "Van Morrison"
+      ],
+      "release_date": "2026-12-20",
+      "release_type": "album",
+      "title": "Veedon Fleece"
+    },
+    {
+      "artists": [
+        "Yulatraktors"
+      ],
+      "release_date": "2026-12-21",
+      "release_type": "live",
+      "title": "Yulatraktors: Live at the Wein Salon, Berlin 2026"
+    },
+    {
+      "artists": [
+        "Matoy"
+      ],
+      "release_date": "2026-12-22",
+      "release_type": "single",
+      "title": "Magic Mirror"
+    },
+    {
+      "artists": [
+        "Kemialliset Ystävät"
+      ],
+      "release_date": "2026-11-27",
+      "release_type": "album",
+      "title": "Joskussaaret "
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-22",
+  "schema_version": 1
+}
