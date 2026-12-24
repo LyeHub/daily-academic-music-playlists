@@ -1,0 +1,721 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Neandertals and\n                    <jats:italic>Homo sapiens</jats:italic>\n                    exhibit distinct femoral morphologies despite sharing obligate bipedalism and, during the Pleistocene, broadly similar hunter‐gatherer lifestyles. Among the most notable differences are cortical bone distribution and curvature, both of which are interpreted as biomechanical responses to bending loading. We tested the hypothesis that these features represent integrated components of a common adaptive response to bipedal locomotion. To test this, we analyzed femora from 123 individuals encompassing both Neandertals and\n                    <jats:italic>H. sapiens</jats:italic>\n                    from the Middle Pleistocene to the present. Second moments of area, relative cortical area, and sagittal curvature were computed on the same locations on the diaphysis using a single morphometric approach. We compared patterns of cortical distribution and curvature among groups and assessed individual‐level covariation between these features using two‐block partial least squares analyses and correlation matrices. Our results confirm that the primary distinction between Neandertals and\n                    <jats:italic>H. sapiens</jats:italic>\n                    lies in cortical distribution and sagittal curvature rather than in relative cortical area. Except for extant humans,\n                    <jats:italic>H. sapiens</jats:italic>\n                    show a decrease in anteroposterior cortical distribution through time, whereas curvature remains comparatively stable. Neandertals display a different pattern with a more mediolaterally oriented cortical distribution along with a greater sagittal curvature compared to\n                    <jats:italic>H. sapiens</jats:italic>\n                    . At the individual level, however, curvature and cross‐sectional properties show limited covariation, and no consistent pattern is shared across\n                    <jats:italic>H. sapiens</jats:italic>\n                    groups and Neandertals. These findings suggest that femoral morphostructure in Neandertals and\n                    <jats:italic>H. sapiens</jats:italic>\n                    represent independent and distinct evolutionary trajectories. This suggests that obligate bipedalism in hominins can be associated with different biomechanical models even among closely related species.\n                  </jats:p>",
+      "authors": [
+        "Anna Maria Kubicka",
+        "Camille de Becdelievre",
+        "François Marchal",
+        "Frederic Santos",
+        "Gilles Berillon",
+        "Hila May",
+        "Quentin Cosnefroy",
+        "Quentin Cosnefroy, Gilles Berillon, Anna Maria Kubicka, Camille de Becdelievre, Tony Chevalier, Frederic Santos, Hila May, François Marchal",
+        "Tony Chevalier"
+      ],
+      "doi": "10.1002/ar.70415",
+      "id": "doi:10.1002/ar.70415",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《尼安德特人与智人股骨的不同生物力学模型：来自曲率与横截面特性的启示》：该研究比较123具中更新世至今的尼安德特人与智人股骨，发现两者主要差异在皮质骨分布与矢状曲率而非相对皮质面积，且个体层面二者协变有限，提示股骨形态结构代表独立而不同的演化轨迹，值得关注双足行走生物力学模型的多样性。",
+      "title": "Distinct biomechanical models of the femur among Neandertals and\n                    <i>Homo sapiens</i>\n                    : Insights from curvature and cross‐sectional properties",
+      "topics": [
+        "hominin",
+        "Middle Pleistocene"
+      ],
+      "url": "https://doi.org/10.1002/ar.70415",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>Bone concretions are a frequent yet understudied feature in palaeontological and archaeological assemblages. Often overlooked or removed during restoration, these mineral deposits may encapsulate critical taphonomic and diagenetic information. This paper presents the first phase of an ongoing preliminary multiscale project aimed at characterizing bone-associated concretions from macro- to nanoscale. Here we report a macro-level analysis of 484 concretions affecting 335 bone specimens from the upper sequence (TE18-TE19) of Sima del Elefante site (Atapuerca, Spain). We proposed variables to classify and describe the bone-associated concretions (e.g., location, position, type, texture, and relationship to bone anatomy). Based on the results, spatial analysis reveals distinct diagenetic patterns across the units, with internal concretions (trabecular and medullary) more concentrated in the eastern and northwestern sectors. Variations in texture and internal distribution suggest microenvironmental heterogeneity and multiple mineralization pathways. Furthermore, some concretions preserve anatomical connections or deform bones, highlighting their dual role in preservation and destruction. These results underscore the interpretative potential of concretions as taphonomic indicators and geochemical archives. By developing a standardized descriptive protocol, this study establishes a foundation for future high-resolution analyses and promotes a more nuanced understanding of fossil preservation dynamics in karstic contexts.</jats:p>",
+      "authors": [
+        "Clara Mielgo",
+        "David M. Martín-Perea",
+        "Héctor Del Valle",
+        "Josep Vallverdú",
+        "Rosa Huguet"
+      ],
+      "doi": "10.7203/sjp.32991",
+      "id": "doi:10.7203/sjp.32991",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《骨骼结核的宏观分析：为多尺度埋藏学模型奠定基础》：该研究对西班牙阿塔普埃尔卡Sima del Elefante遗址上部层位335件骨骼标本上的484个结核进行宏观分析，提出位置、类型、质地及与骨骼解剖关系等分类变量，揭示不同单元间成岩模式差异及微环境异质性，并指出结核兼具保存与破坏骨骼的双重作用，值得关注其作为埋藏学指标与地球化学档案的潜力。",
+      "title": "Análisis macroscópico de concreciones en hueso: sentando las bases para un modelo tafonómico multiescalar.",
+      "topics": [
+        "Atapuerca",
+        "Sima del Elefante"
+      ],
+      "url": "https://doi.org/10.7203/sjp.32991",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Communications Earth & Environment, Published online: 23 December 2026; doi:10.1038/s43247-026-04319-9 A rapid marine transgression impacted early Neolithic settlement patterns by reducing coastal habitable land availability, as inferred from stratigraphic observations obtained using the microtremor horizontal-to-vertical spectral ratio method, which is applicable in water-rich coastal environments.",
+      "authors": [
+        "Meigen Zhang",
+        "Guoping Sun",
+        "Deke Xu",
+        "Bing Song",
+        "Yajie Dong",
+        "Naiqin Wu",
+        "Daojing Wang",
+        "Houyuan Lu"
+      ],
+      "doi": "",
+      "id": "paperfp:fce7128bf20065892d882968878b0aba9a543a0dea5f117588d071d9f4eab7c3",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "rss:Communications Earth & Environment"
+      ],
+      "summary": "《微动探测揭示中国东部河姆渡地区地层与海岸古环境背景》：该研究利用微动水平与垂直谱比法获取地层观测，推断快速海侵通过减少海岸可居住土地影响了早期新石器时代聚落格局，方法适用于富水海岸环境，值得关注。",
+      "title": "Microtremor survey reveals stratigraphy and coastal paleoenvironment context of the Hemudu area, eastern China",
+      "topics": [
+        "paleoenvironment",
+        "stratigraphy"
+      ],
+      "url": "https://www.nature.com/articles/s43247-026-04319-9",
+      "venue": "Communications Earth & Environment",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "This article offers a critical historiographical review and analytical synthesis of Palaeolithic research in Azerbaijan from 1953 to 2025. Its primary objective is to reconstruct the development of Palaeolithic studies, evaluate changes in research methodology, summarise the principal archaeological and paleoanthropological results, and identify unresolved problems and future research priorities. The study is based on a systematic analysis of field investigations, stratigraphic sequences, lithic industries, paleoanthropological discoveries, and absolute dating results accumulated over more than seventy years. The history of Palaeolithic research in Azerbaijan is divided into two main stages: the Soviet period , characterised by large-scale discoveries and the formation of a national Palaeolithic research school, and the period of independence , marked by methodological renewal, interdisciplinary approaches, and international collaboration. As a result of these investigations, eight stratified cave sites and more than twenty open-air Palaeolithic sites have been recorded and studied. Archaeological and paleoanthropological evidence indicates that representatives of the genus Homo inhabited Azerbaijan from at least the Early Pleistocene, approximately 2 million years ago. The region is therefore interpreted as an important corridor and zone of early human settlement and evolutionary processes in the South Caucasus. Materials from key sites document the presence of Homo erectus, Homo heidelbergensis, Homo neanderthalensis, and Homo sapiens, as well as the development of Acheulean, Mousterian, and related cultural traditions, including the Guruchay archaeological culture. The article highlights recent advances in absolute dating methods (OSL, radiocarbon), geoarchaeological studies, and international expeditions, which have significantly refined the chronology and paleoenvironmental context of Palaeolithic occupations. The article also highlights persistent research gaps, particularly in Upper Palaeolithic research. It outlines key future tasks, including systematic surveys, digital site mapping, and broader integration of Azerbaijan's Palaeolithic record into Eurasian research frameworks. Keywords: Azerbaijan, South Caucasus",
+      "authors": [
+        "Yagub Mammadov"
+      ],
+      "doi": "10.30546/679523.2.2026.005.1001",
+      "id": "doi:10.30546/679523.2.2026.005.1001",
+      "publication_date": "2026-12-11",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《阿塞拜疆旧石器时代发展史：成就、问题与未来任务》：该文系统梳理1953至2025年阿塞拜疆旧石器时代研究，评述方法论演变与主要考古及古人类学成果，指出旧石器时代晚期研究等空白并提出未来任务，适合关注南高加索早期人类定居与演化走廊的读者参考。",
+      "title": "History of the Development of the Paleolithic in Azerbaijan: Achievements, Problems and Future Tasks",
+      "topics": [
+        "Acheulean",
+        "Homo erectus",
+        "Neanderthal",
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.30546/679523.2.2026.005.1001",
+      "venue": "Tempus Pontem: Azerbaijan Journal of Archaeology and Anthropology",
+      "work_type": "article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:f895344f70a50534d2a720dbffd8e52f4475b3195fb5e8dfe51a6287950dd1d8",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《安徽东至华龙洞遗址出土的晚中更新世猕猴头骨化石》：该研究报道了华龙洞遗址发现的晚中更新世猕猴头骨化石，为探讨该时期猕猴的演化与古环境背景提供了新的化石材料，值得古人类学与古生物学研究者关注。",
+      "title": "A late Middle Pleistocene macaque cranium fossil unearthed from the Hualongdong site in Dongzhi, Anhui",
+      "topics": [
+        "Hualongdong",
+        "Middle Pleistocene"
+      ],
+      "url": "https://www.anthropol.ac.cn/EN/10.16359/j.1000-3193/AAS.2026.0054",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Carolina Cucart-Mora",
+        "Kamilla Laustsen Lomborg",
+        "Jan-Olaf Reschke",
+        "Matt Grove",
+        "Marie‐Hélène Moncel"
+      ],
+      "doi": "10.13140/rg.2.2.36016.19208",
+      "id": "doi:10.13140/rg.2.2.36016.19208",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《伊比利亚案例：重建西欧最早古人类（约110万年前）的生态位》：该研究聚焦西欧最早古人类在伊比利亚的生态位重建，为理解早期人类如何适应欧洲环境提供了具体案例，值得古人类学与人类演化研究者关注。",
+      "title": "THE IBERIAN CASE: RECONSTRUCTING THE NICHE OF WEST EUROPE'S FIRST HOMININS (ca. 1.1 Ma)",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://doi.org/10.13140/rg.2.2.36016.19208",
+      "venue": "",
+      "work_type": "article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Breeding aggregations of migratory marine animals are frequently composed of individuals that use different foraging areas, each with their own ecological characteristics, environmental conditions, and migratory routes. Because differences among foraging areas may affect the body size and reproductive output of individuals at breeding sites (a phenomenon known as carryover effects), understanding foraging area contributions and carryover effects is essential for contextualizing shifts in breeding population abundance, productivity, and stability over time. In this study, we leveraged advanced techniques—stable isotope analysis for foraging area assignment and subpopulation‐wide genetic tagging for individual‐based reproductive monitoring—to quantify carryover effects in loggerhead sea turtles (\n                    <jats:styled-content style=\"fixed-case\">\n                      <jats:italic>Caretta caretta</jats:italic>\n                    </jats:styled-content>\n                    ) using three distinct foraging areas in the Northwest Atlantic Ocean: (1) Mid‐Atlantic Bight (MAB), (2) South Atlantic Bight (SAB), and (3) Subtropical Northwest Atlantic (SNWA). Our results indicate that foraging area influences reproductive parameters through two non‐mutually exclusive pathways: (1) indirectly, by affecting adult body size, which in turn influences parameters such as clutch size and breeding frequency, and (2) directly, by influencing factors related to reproductive phenology or timing independent of body size. Loggerheads using the MAB and SNWA were larger than those using the SAB, which facilitated larger clutch sizes and shorter remigration intervals but not higher clutch frequencies. MAB and SNWA turtles also had shorter remigration intervals than SAB turtles, irrespective of body size. Foraging area and body size both influenced parameters related to reproductive phenology (arrival day and season duration); however, the implications of these carryover effects are unclear. These results demonstrate that the ecological, environmental, and/or anthropogenic conditions experienced by turtles during both juvenile development and between breeding seasons affect adult body size and eventual/associated reproductive output. Conservation planning must therefore include a region‐specific perspective, recognizing that protecting each of these distinct foraging areas is crucial to sustaining the ecological diversity and adaptive capacity of loggerheads in the Northwest Atlantic.\n                  </jats:p>",
+      "authors": [
+        "Joseph B. Pfaller",
+        "Brian M. Shamblin",
+        "Hannah B. Vander Zanden",
+        "Mariela Pajuelo",
+        "Karen A. Bjorndal",
+        "Alan B. Bolten",
+        "Campbell J. Nairn",
+        "S. Michelle Pate",
+        "Mark G. Dodd",
+        "DuBose B. Griffin",
+        "Matthew H. Godfrey",
+        "Scott F. Eastman",
+        "Kristina L. Williams",
+        "Elizabeth Darrow",
+        "Paul Hillbrand",
+        "Kimberly M. Andrews",
+        "Breanna L. Ondich",
+        "Daniel Evans",
+        "Kyle Dettloff",
+        "Simona A. Ceriani"
+      ],
+      "doi": "10.1002/ece3.74947",
+      "id": "doi:10.1002/ece3.74947",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《量化高度洄游海洋物种的遗留效应：西北大西洋的蠵龟》：该研究利用稳定同位素分析判定觅食区域并结合亚种群遗传标记开展个体繁殖监测，量化了西北大西洋三个觅食区蠵龟的遗留效应，发现觅食区既通过影响成体体型间接影响窝卵数和繁殖频率，也独立于体型直接影响繁殖物候，为区域特异性的保护规划提供了依据。",
+      "title": "Quantifying Carryover Effects in a Highly Migratory Marine Species: Loggerhead Turtles in the Northwest Atlantic Ocean",
+      "topics": [
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1002/ece3.74947",
+      "venue": "Ecology and Evolution",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>\n                    Baleen whale diets are often characterized through postmortem examination of stomach contents, a method biased by the differential digestibility of physical prey parts and by the potential misrepresentation of healthy populations when sampling only deceased individuals. Alternatively, fecal samples can act as a noninvasive and potentially more informative proxy for diet. Dietary composition can be inferred from fecal samples using multiple methods, including stable isotope analysis and DNA sequencing, although whether results differ between methods is not clear. To address this gap, we generated a stable isotope mixing model (SIMM) and performed whole‐genome sequencing (WGS) on 20 humpback whale (\n                    <jats:styled-content style=\"fixed-case\">\n                      <jats:italic>Megaptera novaeangliae</jats:italic>\n                    </jats:styled-content>\n                    ) fecal samples collected near the western entrance to the Juan de Fuca Strait, British Columbia, Canada. DNA extractions and subsequent WGS were successful for all 20 of the fecal samples; however, seven of the 20 fecal samples had insufficient mass for stable isotope analysis, rendering a sample size of 13 for the SIMM. Both approaches yielded comparable dietary estimates, with krill (\n                    <jats:italic>Euphausia</jats:italic>\n                    spp.) constituting the dominant prey component (64%, 95% credibility interval: 43%–82% using the SIMM; 62.9%, SD = 32.6% using WGS), suggesting similar utility of either method. However, our SIMM outputs were sensitive to estimated isotopic discrimination factors between diet and feces, which are virtually impossible to measure empirically in baleen whales and other species unsuited to controlled feeding experiments. Further, the accuracy of SIMMs hinges on the availability of temporally and spatially relevant isotope values for the prey species included in the model. Considering these limitations, WGS appears to be more reliable for diet reconstruction in baleen whales and other taxa where opportunistic fecal sampling is the primary means of dietary assessment.\n                  </jats:p>",
+      "authors": [
+        "Rhys Jenson",
+        "David A. S. Rosen",
+        "Juan José Alava",
+        "Sheila J. Thornton"
+      ],
+      "doi": "10.1002/ece3.74914",
+      "id": "doi:10.1002/ece3.74914",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《对机会性采集的粪便样本进行稳定同位素和DNA分析以重建须鲸饮食》：该研究结合稳定同位素混合模型与全基因组测序分析加拿大不列颠哥伦比亚省胡安·德富卡海峡西入口附近采集的20份座头鲸粪便样本，两种方法均显示磷虾为主要猎物成分，但同位素模型对难以实测的食粪同位素分馏因子敏感，提示全基因组测序在须鲸等依赖机会性粪便采样的物种饮食重建中更可靠，值得关注。",
+      "title": "Stable Isotope and\n                    <scp>DNA</scp>\n                    Analyses of Opportunistically Collected Fecal Samples for Diet Reconstruction in Baleen Whales",
+      "topics": [
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1002/ece3.74914",
+      "venue": "Ecology and Evolution",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "Publication date: Available online 23 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Nan Zhan, Guoqiang Chu, Pingping Li, Ting Huang, Manman Xie, Qing Sun",
+      "authors": [
+        "Guoqiang Chu",
+        "Manman Xie",
+        "Nan Zhan",
+        "Pingping Li",
+        "Qing Sun",
+        "Ting Huang"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114456",
+      "id": "doi:10.1016/j.palaeo.2026.114456",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《全新世东亚夏季风北缘水文气候演变与空间异质性：来自中国东北的正构烷烃记录与碳同位素》：该研究利用中国东北的正构烷烃记录与碳同位素，探讨全新世东亚夏季风北缘的水文气候演变及其空间异质性，为理解季风边缘区古水文变化提供参考。",
+      "title": "Holocene hydroclimate evolution and spatial heterogeneity at the East Asian summer monsoon northern margin: <em>n</em>-alkanes records and carbon isotopes from Northeast China",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114456",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Journal of Quaternary Science, EarlyView.",
+      "authors": [
+        "John A. Matthews",
+        "Peter Wilson",
+        "Peter Wilson, John A. Matthews"
+      ],
+      "doi": "10.1002/jqs.70154",
+      "id": "doi:10.1002/jqs.70154",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Journal of Quaternary Science"
+      ],
+      "summary": "《对斯蒂芬·哈里森与埃德·安德森〈北威尔士南特莱谷的岩屑冰川〉一文的评论》：该文针对北威尔士南特莱谷岩屑冰川研究提出评论，涉及第四纪科学中岩屑冰川的识别与解释问题，可供关注冰川地貌与第四纪环境研究的读者参考。",
+      "title": "Comments on ‘A talus rock glacier in Nantlle Valley, North Wales’ by Stephan Harrison and Ed Anderson",
+      "topics": [],
+      "url": "https://doi.org/10.1002/jqs.70154",
+      "venue": "Journal of Quaternary Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Freshwater fishes are an important component of the Neogene fossil record of South America. They have been recorded in the Acre fossil fauna, with considerable taxonomic and ecological diversity. Novel findings from the Patos locality in Acre State have produced several specimens representing 11 taxa, including the first occurrences in the fossil record of the genera\n                    <jats:italic>Agamyxis</jats:italic>\n                    ,\n                    <jats:italic>Glanidium</jats:italic>\n                    , and\n                    <jats:italic>Trachycorystes</jats:italic>\n                    . These taxa comprise two orders, Characiformes and Siluriformes, with four and seven taxa respectively. The taxa found in the Patos locality are representative of typical modern Amazonian assemblages in the region's drainages, suggesting substantial ecological conservatism. A clustering reanalysis of the updated list of the Rio Acre fossil fish fauna is consistent with previous findings in the literature regarding clustering structure in fossil assemblages during the Neogene of South America.\n                  </jats:p>",
+      "authors": [
+        "Annie S. Hsiou",
+        "Edson Guilherme",
+        "Fellipe Muniz",
+        "Gustavo A. Ballen",
+        "Gustavo A. Ballen, Karina Alencar, Fellipe Muniz, Edson Guilherme, Leonardo Aldrin, Silvia Lomba, Lucas R. Dias‐Costa, Annie S. Hsiou",
+        "Karina Alencar",
+        "Leonardo Aldrin",
+        "Lucas R. Dias‐Costa",
+        "Silvia Lomba"
+      ],
+      "doi": "10.1002/ar.70431",
+      "id": "doi:10.1002/ar.70431",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《阿克里鱼类多样性回溯：巴西阿克里河化石动物群古鱼类学》：该研究基于帕托斯地点新发现的11个鱼类分类单元，包括Agamyxis、Glanidium和Trachycorystes三属的化石首现记录，涵盖脂鲤目与鲇形目，并重新聚类分析阿克里河化石鱼类动物群，揭示其与现代亚马逊流域组合的生态保守性，值得关注南美新近纪淡水鱼类演化与古生态的读者阅读。",
+      "title": "Acrean fish diversity back in time: Paleoichthyology of the Rio Acre fossil fauna in Brazil",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70431",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Current hypotheses on the development of the hoof capsule and distal phalanx are based on incomplete morphological evidence. Thus, based on the analysis of 76 fetal hooves, this study provided the first detailed chronological characterization of the integumentary and skeletal morphogenesis of the horse's digit throughout a full gestation. The results revealed that the presumptive hoof is recognizable at 36 days, primarily in the forelimbs. Moreover, the bony cap, of intramembranous ossification, assumes its precursor role in the formation of the distal phalanx, acting as a possible inducer of epidermal differentiation of the hoof starting at 50 days of gestation. Endochondral ossification begins in the proximal and distal phalanges at 90 days, extending to the middle phalanx at 150 days and to the distal sesamoid bone in the last 300 days of gestation. Concurrently, the integument specializes in a proximal‐distal sequence with the development of the limbic and coronary cushions, the Eponychium ungulae, and, last but not least, the permanent hoof capsule. The critical alignment between the distal phalanx and the hoof wall, essential for podotroclear stability, is completed at 270 days. These findings provide ontogenetic benchmarks with direct implications for the early diagnosis of conditions such as laminitis and podotrochleosis. It is concluded that the architectural arrangement of the hoof is programmed early and in an orderly manner during gestation, through the interaction of genetic and mechanical factors, providing new morphological parameters for the early diagnosis of foot disorders in mature horses.</jats:p>",
+      "authors": [
+        "Adriana Raquel de Almeida da Anunciação",
+        "Flávio Desessards De La Corte",
+        "Horst Erich König",
+        "Luciano de Morais‐Pinto",
+        "Mario Kurtz Filho",
+        "Mario Kurtz Filho, Vitor Pires Pereira, Samuel Esteban Núñez‐Cook, Adriana Raquel de Almeida da Anunciação, Flávio Desessards De La Corte, Horst Erich König, Luciano de Morais‐Pinto",
+        "Samuel Esteban Núñez‐Cook",
+        "Vitor Pires Pereira"
+      ],
+      "doi": "10.1002/ar.70429",
+      "id": "doi:10.1002/ar.70429",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《马蹄匣与远节指骨的胎儿形态发生：新的个体发育基准》：该研究基于76例胎儿蹄标本，首次系统刻画了马趾在整个妊娠期皮肤与骨骼的形态发生时间线，发现蹄原基在36天可辨、骨帽自50天起可能诱导蹄表皮分化、远节指骨与蹄壁的关键对位在270天完成，为蹄叶炎和舟骨病等疾病的早期诊断提供了新的形态学参数，值得关注。",
+      "title": "Fetal morphogenesis of the equine hoof capsule and distal phalanx: New ontogenetic benchmarks",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70429",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    As apex carnivores, leopard seals (\n                    <jats:italic>Hydrurga leptonyx</jats:italic>\n                    ) evolved to capture prey underwater. Leopard seals use multiple foraging strategies, including biting and suction filter feeding. Grip‐and‐tear feeding is a specialized biting strategy, and leopard seals are the only pinniped (seals, sea lions, walruses) with skull and dentition adaptions for it. Leopard seals likely have muscular adaptations for grip‐and‐tear feeding, but we lack data on their cranial and mandibular muscle morphology. Therefore, our objectives were to analyze leopard seals' craniomandibular muscles (i.e., facial expression, mastication, soft palate, tongue, and hyoid muscles), compare them to other pinnipeds, and examine the relationship between musculoskeletal structure and function in aquatic feeding. We dissected the heads of four stranded leopard seals from New Zealand and found that they have 32 craniomandibular muscles broadly matching those of other pinnipeds. However, leopard seals have muscle changes associated with both grip‐and‐tear and suction filter feeding. For grip‐and‐tear feeding, leopard seals have enlarged mastication muscles and modifications to the attachments of the temporalis that likely lead to greater bite force generation, as well as modifications to the digastric that may increase their maximum gape. For suction filter feeding, leopard seals have robust tongue and mentalis muscles that help form the mouth into a circle and generate suction pressures. We also find evidence of risks associated with feeding; three seals had feeding‐related injuries to the teeth, tongue, face, or neck. Our findings showcase the musculoskeletal phenotypic traits underlying leopard seals' ability to operate as an apex predator. More broadly, our study highlights the importance of muscle and skeletal adaptations in facilitating underwater feeding in marine mammals.\n                  </jats:p>",
+      "authors": [
+        "Ariel Leahy",
+        "Carolina A. Bonin",
+        "Emily S. Sperou",
+        "Ingrid N. Visser",
+        "Krista van der Linde",
+        "Renato Borras‐Chavez",
+        "Samuel Rivera",
+        "Sarah S. Kienle",
+        "Sarah S. Kienle, Ariel Leahy, Renato Borras‐Chavez, Emily S. Sperou, Samuel Rivera, Ingrid N. Visser, Carolina A. Bonin, Krista van der Linde"
+      ],
+      "doi": "10.1002/ar.70425",
+      "id": "doi:10.1002/ar.70425",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《为了更好地咬住你：顶级哺乳动物捕食者豹海豹头部肌肉的功能形态学》：该研究解剖了四只搁浅豹海豹的头部，发现其32块颅颌肌肉虽与其他鳍足类大体相似，却存在与撕咬摄食和吸滤摄食相关的肌肉变化，如咀嚼肌增大、颞肌附着改变可能增强咬合力，二腹肌改变可能增大张口幅度，舌肌与颏肌发达有助于形成圆形口部并产生吸力，还发现三只个体存在与摄食相关的牙齿、舌、面部或颈部损伤，…",
+      "title": "The better to bite you with: Functional morphology of the head musculature of an apex mammalian predator, the leopard seal",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70425",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>The protection of the skin surface from ice formation in Antarctic fishes occurs by various anatomical–physiological mechanisms. Terminal differentiation of keratinocytes in the epidermis of two species of Antarctic fishes occurs by organelles degeneration, lipidization, and superficial disintegration of these cells, together with mucous secretions that also contain Anti‐Freeze Glycoproteins (AFGPs). Numerous mitochondria with few tubular cristae and smooth endoplasmic vesicles are present in differentiating keratinocytes. This condition has suggested checking for the presence of a UCP1 (Uncoupling Protein 1 or thermogenin) in the differentiating and degenerating keratinocytes. A specific immunohistochemical study on the skin of two species of Antarctic fishes has been carried out. The study reveals an uneven distribution of UCP1 in the epidermis, in particular present in the external tiers (layers) of the epidermis that are in direct contact with the freezing water. No UCP1 is present in the sparse mucous cells and their secretions. Immunolabeling for UCP1 is almost absent in the dermis. It is hypothesized that as keratinocytes mature in the more external tiers of the epidermis their mitochondria degenerate and this process determines uncoupling ATP production with generation of heat. The epidermal lipid‐rich layers may form an external thermal barrier that, in addition to AFGPs, protects the skin of these fishes from freezing, but further physiological studies are needed to clarify this hypothesis.</jats:p>",
+      "authors": [
+        "Lorenzo Alibardi"
+      ],
+      "doi": "10.1002/ar.70424",
+      "id": "doi:10.1002/ar.70424",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《解偶联蛋白UCP1/产热素在南极鱼类皮肤中的表达》：该研究通过免疫组化检测两种南极鱼类皮肤，发现UCP1主要分布于直接接触冰水的最外层表皮，而黏液细胞及真皮几乎无表达，据此推测角质形成细胞成熟时线粒体退化导致ATP解偶联产热，表皮富脂层或与抗冻糖蛋白共同构成防冻热屏障，值得关注其提出的假说及后续生理学验证需求。",
+      "title": "Uncoupling protein\n                    <scp>UCP1</scp>\n                    /thermogenin is expressed in the skin of Antarctic fishes",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70424",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 24 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Kaitao Ni, Li Wu, Chuang Bao, Fira Yuandinda, Weibin Li, Wenshen Xiao, Rujian Wang, Bin Yan",
+      "authors": [
+        "Bin Yan",
+        "Chuang Bao",
+        "Fira Yuandinda",
+        "Kaitao Ni",
+        "Li Wu",
+        "Rujian Wang",
+        "Weibin Li",
+        "Wenshen Xiao"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114457",
+      "id": "doi:10.1016/j.palaeo.2026.114457",
+      "publication_date": "2026-12-24",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《一种校正冰筏碎屑对基于激光粒度古水流重建影响的非参数端元建模方法》：该研究提出非参数端元建模方法，用于校正冰筏碎屑对激光粒度古水流重建的干扰，为提升古水流重建可靠性提供了新思路，值得关注。",
+      "title": "A Non-parametric end-member modelling approach to correct Ice-rafted debris influence on laser grain-size-based paleocurrent reconstruction",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114457",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2b39aff468a9639191bc2691b93aa5f8d725a80b87c40ce4050451d7bca14542",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《整合微创古蛋白质组学与放射性碳测年研究塞尔维亚Svinjarička Čuka新石器时代骨器工业》：该研究将微创古蛋白质组学与放射性碳测年相结合，用于分析塞尔维亚Svinjarička Čuka遗址的新石器时代骨器工业，值得关注其如何以低损伤方式获取骨器材料信息并建立年代框架。",
+      "title": "Integrating minimally-invasive palaeoproteomics and radiocarbon dating to the study of the Neolithic osseous industry at Svinjarička Čuka, Serbia",
+      "topics": [
+        "palaeoproteomics"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://rai.ai.ac.rs/bitstream/id/8081/bitstream_8081.pdf&hl=zh-CN&sa=X&d=7644636741710280477&ei=KPQqa-frE6OP6rQP5oXDsAg&scisig=AC6f9edroj7CaK7Jd95zLEnf3HO9&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=5&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "<jats:p>The replacement name Barbatia carlesroyoi is proposed for Barbatia (Barbatia) mongini (Bivalvia, Arcidae) from the upper Albian of Bonansa (Huesca, Spain). Salvan originally described a distinct species as Arca (Barbatia) mongini from the Paleocene of Morocco. Subsequently, this taxon was transferred to the genus Barbatia and has been treated as Barbatia mongini by several authors. Under this generic assignment, the name established by Royo is a junior secondary homonym of Salvan's species. As no available synonyms exist for the replacement of the junior homonym, a new replacement name (nomen novum) is proposed in accordance with the relevant provisions of the International Code of Zoological Nomenclature. The new epithet honours Carles Royo, author of the original species description, while leaving the diagnosis, description, type locality and type material unchanged.</jats:p>",
+      "authors": [
+        "Luis Moliner"
+      ],
+      "doi": "10.7203/sjp.37065",
+      "id": "doi:10.7203/sjp.37065",
+      "publication_date": "2026-12-23",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《卡莱斯罗约拟魁蛤：比利牛斯阿尔布期双壳类新替代名》：该文为西班牙韦斯卡省博南萨上阿尔布期的双壳类Barbatia (Barbatia) mongini Royo, 1998提出新替代名Barbatia carlesroyoi，因原名与Salvan描述于摩洛哥古新世的同名种构成次同名，且无可用异名，故依《国际动物命名法规》另立新名，并保留原诊断、描述、模式…",
+      "title": "&lt;i&gt;Barbatia carlesroyoi&lt;/i&gt;, a new replacement name for &lt;i&gt;Barbatia (Barbatia) mongini&lt;/i&gt; Royo, 1998 (Bivalvia, Arcidae) from the Pyrenean Albian",
+      "topics": [],
+      "url": "https://doi.org/10.7203/sjp.37065",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Se propone el nombre de reemplazo Barbatia carlesroyoi para Barbatia (Barbatia) mongini (Bivalvia, Arcidae) del Albiense superior de Bonansa (Huesca, España). Salvan describió originalmente una especie distinta como Arca (Barbatia) mongini procedente del Paleoceno de Marruecos. Posteriormente, dicho taxón fue transferido al género Barbatia y tratado como Barbatia mongini por diversos autores. En el marco de esta asignación genérica, el nombre establecido por Royo es un homónimo secundario posterior de la especie de Salvan. Puesto que no existen sinónimos disponibles que puedan emplearse como sustitutos, se introduce un nuevo nombre de reemplazo (nomen novum) de conformidad con las disposiciones pertinentes del Código Internacional de Nomenclatura Zoológica. El nuevo epíteto honra a Carles Royo, autor de la descripción original de la especie, manteniéndose inalterados la diagnosis, la descripción, la localidad tipo y el material tipo originales.",
+      "authors": [
+        "Luis Moliner"
+      ],
+      "doi": "",
+      "id": "paperfp:2e0f4ca2493f39c438a7a68c3314699a99110c65f7fe3d3db2ead849ccfd1b16",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "rss:Spanish Journal of Palaeontology"
+      ],
+      "summary": "《比利牛斯阿尔布期双壳类Barbatia carlesroyoi新名：Barbatia (Barbatia) mongini Royo, 1998的替代名》：该文为西班牙韦斯卡Bonansa上阿尔布期的双壳类Barbatia (Barbatia) mongini提出替代名Barbatia carlesroyoi，因该名与Salvan描述于摩洛哥古新世的同名…",
+      "title": "Barbatia carlesroyoi nom. nov., nombre de reemplazo para Barbatia (Barbatia) mongini Royo, 1998 (Bivalvia, Arcidae) del Albiense pirenaico",
+      "topics": [],
+      "url": "https://turia.uv.es/index.php/sjpalaeontology/es/article/view/37065",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>We describe and illustrate abundant, diverse, well-preserved graptolites from the Lower Member of the Vinini Formation in the Roberts Mountains, Nevada. Four species of benthic dendroids and 25 species of planktic graptoloids indicate correlation with the Isograptus lunatus to Levisograptus austrodentatus biozones. The specimens occur in a submarine fan succession deposited off the Cordilleran margin of Laurentia. Most collections come from calcareous quartz sandstones that also yield diverse conodonts. These assemblages link the graptolite zones to the conodont zonations of the North American Midcontinent and Baltica, and the North American Whiterock Series to the global Dapingian and lower Darriwilian stages. Turbidity currents swept unconsolidated sand, shallow-water graptolite and conodont remains, and occasional shelly fossils across the carbonate shelf and down the continental slope. On the continental rise, these remains mixed with graptolites and conodonts accumulating in deeper water. The mixed assemblages allow correlation of the stratigraphic successions and depositional histories of the Cordilleran carbonate platform and the submarine fan beyond the continental margin.</jats:p>",
+      "authors": [
+        "Erin Schuster",
+        "Stanley Finney"
+      ],
+      "doi": "10.7203/sjp.33353",
+      "id": "doi:10.7203/sjp.33353",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《美国内华达州尤里卡县罗伯茨山维尼尼组下段怀特洛克期（中奥陶世）笔石》：该研究描述并图示了维尼尼组下段丰富、多样且保存完好的笔石，包括4种底栖树形笔石和25种浮游笔石，据此可与Isograptus lunatus至Levisograptus austrodentatus生物带对比，并将笔石带与北美中大陆及波罗的古牙形石分带、北美怀特洛克统与全球大坪期及达瑞…",
+      "title": "Whiterockian (Middle Ordovician) Graptolites from the Lower Member of the Vinini Formation, Roberts Mountains, Eureka County, Nevada, USA",
+      "topics": [],
+      "url": "https://doi.org/10.7203/sjp.33353",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Se describen e ilustran graptolitos abundantes, diversos y bien conservados del miembro inferior de la Formación Vinini, en las montañas Roberts (Nevada). Cuatro especies de dendroideos bentónicos y 25 de graptoloideos planctónicos permiten la correlación con las biozonas comprendidas entre Isograptus lunatus y Levisograptus austrodentatus. Los fósiles proceden de una sucesión de abanico submarino depositada frente al margen cordillerano de Laurentia. La mayoría de las colecciones procede de areniscas cuarzosas calcáreas que también contienen conodontos diversos. Estas asociaciones permiten correlacionar las zonas de graptolitos con las zonaciones de conodontos del Midcontinent norteamericano y de Báltica, y la serie Whiterock norteamericana con el Dapingiense y el Darriwiliense inferior de la escala global. Las corrientes de turbidez transportaron arenas no consolidadas, restos de graptolitos y conodontos de aguas someras y, ocasionalmente, fósiles con concha a través de la plataforma carbonatada y talud abajo. En la elevación continental, estos restos se mezclaron con los de graptolitos y conodontos que se acumulaban a mayor profundidad. Las asociaciones mixtas permiten correlacionar las sucesiones estratigráficas y las historias deposicionales de la plataforma carbonatada cordillerana y del abanico submarino situado frente al margen continental.",
+      "authors": [
+        "Stanley Finney, Erin Schuster"
+      ],
+      "doi": "",
+      "id": "paperfp:fd473dd3948f8cc9f2b25ece05490e798ac99cb0f015f06d0a482eafa3d669a4",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "rss:Spanish Journal of Palaeontology"
+      ],
+      "summary": "《美国内华达州罗伯茨山维尼尼组下段怀特罗克期（中奥陶世）笔石》：该文描述并图示了维尼尼组下段丰富、多样且保存完好的笔石，包括4种底栖树形笔石和25种浮游笔石，可对比伊索笔石带至南方齿笔石带之间的生物带，并借助笔石与牙形石组合将北美中大陆及波罗的地带与全球大坪期和达瑞威尔期早期对比，值得关注奥陶纪生物地层与沉积环境研究的读者阅读。",
+      "title": "Graptolitos whiterockianos (Ordovícico Medio) del miembro inferior de la Formación Vinini, Montañas Roberts, Nevada, EE. UU.",
+      "topics": [],
+      "url": "https://turia.uv.es/index.php/sjpalaeontology/es/article/view/33353",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>This paper describes two isolated dental plates of lungfish (Dipnoi) from the Vallongas outcrop (Elx, Spain). They constitute the first confirmed evidence of Dipnoi in the Mesozoic record of the Iberian Peninsula. The pieces were recovered from detrital deposits interpreted as Carnian-age channel fills and have been analysed using scanning electron microscopy (SEM-EDS), X-ray diffraction (DRX/FRX) and thin section petrography. The morphological and biometric features of the plates (number and arrangement of ridges, mesolingual angle, dentine pattern) suggest their provisional assignment to the genus Ferganoceratodus. Mineralogical analyses show a dental composition rich in Ca and P compatible with hydroxyapatite and a submature arkose-type sandstone matrix in the fill sediment. These findings extend the known palaeogeographic distribution of the genus in the Upper Triassic, and provide new information on the Carnian fluvial-lacustrine environments in the Betic Cordillera. The palaeoecological implications and limitations derived from the scarce available material are also discussed.</jats:p>",
+      "authors": [
+        "David Vento-Diéguez",
+        "Francisco Javier Molina Hernandez"
+      ],
+      "doi": "10.7203/sjp.32523",
+      "id": "doi:10.7203/sjp.32523",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《伊比利亚半岛上三叠统肺鱼：中生代记录中的首次证据》：该研究描述了西班牙埃尔克斯Vallongas露头发现的两块孤立肺鱼齿板，是伊比利亚半岛中生代肺鱼的首个确证证据，并借助扫描电镜、X射线衍射与薄片岩相学分析，初步将其归入Ferganoceratodus属，进而扩展了该属在上三叠世的古地理分布，并为贝蒂克山脉卡尼期河流—湖泊环境提供新信息，值得关注。",
+      "title": "Lungfish from the Upper Triassic of the Iberian Peninsula: First evidence in the Mesozoic record",
+      "topics": [],
+      "url": "https://doi.org/10.7203/sjp.32523",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>The rugose coral Cyathaxonia ranges from the Upper Devonian to the lower Permian and is common in the Guadiato Area and the Los Santos de Maimona Basin (Ossa Morena, SW Spain). We examined the morphology and skeletal microstructure of upper Visean specimens and identified two species. Cyathaxonia cornu is small, with an open, continuous fibrous septal structure. Cyathaxonia rushiana is larger and more oval. Its open septa are fibrous in specimens from high-energy settings and fibrolamellar in those from low-energy, dysphotic settings. We interpret these differences as environmental adaptations. We propose that characters derived from the conserved C. cornu structuralpattern warrant recognition of a new species when they recur consistently within a population. Sporadic occurrences in otherwise homogeneous assemblages are more consistent with pathological or ecophenotypic variation. Comparison with Bashkirian–Moscovian populations from the Cantabrian Mountains identifies morphological trends that appeared or disappeared during the Carboniferous</jats:p>",
+      "authors": [
+        "Isabel Rodríguez-Castro",
+        "Santiago Falces-Delgado",
+        "Sergio Rodríguez"
+      ],
+      "doi": "10.7203/sjp.32469",
+      "id": "doi:10.7203/sjp.32469",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《奥萨莫雷纳上维宪阶杯轴珊瑚属的微结构特征：在分类学中的应用》：该研究考察了西班牙西南部奥萨莫雷纳地区上维宪阶杯轴珊瑚标本的形态与骨骼微结构，识别出两个种，并发现高能环境与低能弱光环境中隔片纤维结构存在差异，将其解释为环境适应；作者据此提出，源自保守结构模式的特征若在种群中持续重现，应被认定为新种，而零散出现更可能反映病理或生态表型变异，并与坎塔布连山脉巴…",
+      "title": "Microstructural identity of the genus &lt;i&gt;Cyathaxonia &lt;/i&gt;in the upper Visean of Ossa Morena: utility in taxonomy",
+      "topics": [],
+      "url": "https://doi.org/10.7203/sjp.32469",
+      "venue": "Spanish Journal of Palaeontology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:c64e6ad5eda2cf9b41b2d214217503b0cba6519004d6cff03a6cba51131dbd2b",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《阿尔塔米拉洞穴格拉维特时期的年代学与生计策略》：该研究聚焦西班牙坎塔布里亚桑蒂利亚纳德尔马尔的阿尔塔米拉洞穴在格拉维特时期的年代序列与生计策略，适合关注旧石器时代晚期人类生存方式与洞穴遗址研究的读者阅读。",
+      "title": "Chronology and subsistence strategies during the Gravettian in the Cave of Altamira (Santillana del Mar, Cantabria)",
+      "topics": [
+        "subsistence"
+      ],
+      "url": "https://ucrisportal.univie.ac.at/en/publications/chronology-and-subsistence-strategies-during-the-gravettian-in-th/",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:f2fd115d16ffd7ea0840aed137cfc1db64ae442ccfb2e9c69b9f3b4895a1e18f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《过去人类的比较：意大利富马内洞穴的晚期尼安德特人与早期智人》：该研究聚焦意大利富马内洞穴中晚期尼安德特人与早期智人的对比，为理解两类人群的行为与文化差异提供了考古学视角，值得关注。",
+      "title": "Humanity of the past compared: the Late Neanderthals and early Homo sapiens at Grotta di Fumane, Italy.",
+      "topics": [
+        "Neanderthal"
+      ],
+      "url": "https://sfera.unife.it/handle/11392/2643770",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:bae63ab2b14faaecd3ff7543d88e899ed3ecc3b1fc2c9c069b83092c51febba4",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《西班牙东南部贝蒂克山脉格拉纳达地质公园瓜迪克斯-巴萨盆地上新世湿地的碳酸盐沉积》：该研究聚焦瓜迪克斯-巴萨盆地上新世湿地的碳酸盐沉积，有助于了解该地区古湿地环境与沉积过程，适合关注地质公园与古环境研究的读者参考。",
+      "title": "Carbonate sedimentation in the Pliocene wetlands of the Guadix-Baza Basin (Granada Geopark, Betic Cordillera, southeastern Spain)",
+      "topics": [],
+      "url": "https://link.springer.com/article/10.1007/s41513-026-00355-8",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:76b5aefa2cc680d6a4fd2d11f9160a2ccff9cccb3b13b86ecd55c52cd1f57ffb",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《瑞典南部中石器时代晚期与新石器时代燧石石叶生产技术中的延续与变迁：社会技术框架结构的变化》：该研究考察瑞典南部中石器时代晚期至新石器时代燧石石叶生产技术的延续与变迁，并分析社会技术框架结构的变化，适合关注史前技术传统与社会组织关系的读者阅读。",
+      "title": "Continuity and Change in Late Mesolithic and Neolithic Flint Blade Production Technology in Southern Sweden: Variation in Socio-technical Framework Structures ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.jna.uni-kiel.de/index.php/jna/article/view/1769&hl=zh-CN&sa=X&d=10282479974923737515&ei=KPQqa-frE6OP6rQP5oXDsAg&scisig=AC6f9ecdZzqJ7z_V61SNo0Ap8Xl3&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:8438abe66266c4619ad3941bfcb3a26d3bf25666bdd4a8c63f24fd75300ab287",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《伊比利亚中部早中期青铜时代石范：两件新的平斧范》：该文报道伊比利亚中部早中期青铜时代的两件新发现平斧石范，为研究当时金属铸造技术与区域交流提供了新的实物材料，值得关注青铜时代冶金考古的读者阅读。",
+      "title": "Early–Middle Bronze Age stone molds in Central Iberia: two new flat ax molds",
+      "topics": [],
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/10426914.2026.2766843",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:02ee37591f794bedfb3bb58bc2f6d02bb208fb4fb3b7cb3ea74e54b9a5ad5396",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《不同蛋白质来源在犬饲粮中的应用：对适口性和消化率的影响》：该研究探讨不同蛋白质来源对犬只采食接受度与消化率的影响，可为犬粮配方中蛋白质原料的选择提供参考。",
+      "title": "Einsatz unterschiedlicher Proteinquellen in der Fütterung von Hunden: Effekte auf die Akzeptanz und Verdaulichkeit",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://elib.tiho-hannover.de/receive/tiho_mods_00016383&hl=zh-CN&sa=X&d=15792780749106230030&ei=KPQqa82iLcue6rQPlN3QuAs&scisig=AC6f9eeeBCLaBxmmyEDlCK9tMBkI&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=2&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:b3ea9a28bb65edb9797200b1d58ca07314edceeee582a033969e5ead9474378d",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《从青铜时代到古代中亚绵羊长期延续性的基因组特征》：该研究对中亚绵羊从青铜时代到古代的基因组特征进行分析，探讨其长期延续性，值得关注古代中亚畜牧遗传史的研究者阅读。",
+      "title": "Genomic characterisation of long-term continuity in ancient Central Asian sheep from the Bronze Age to Antiquity",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.biorxiv.org/content/10.64898/2026.12.16.774155.full.pdf&hl=zh-CN&sa=X&d=9563999632217833302&ei=KPQqa82iLcue6rQPlN3QuAs&scisig=AC6f9ec-lOiefljLuMaMMqTMF1KB&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=0&folt=cit",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:fa7c3b4bd69e043ea1e6547c16b0c19aeb40cfe2b4cd5fd14d641002ace2138c",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《记录海洋同位素3阶段洞熊骨骼组合的综合方案》：该文献提出一套用于记录海洋同位素3阶段洞熊骨骼组合的综合方案，为相关骨骼材料的系统记录与比较提供方法参考，值得关注。",
+      "title": "INTEGRATED PROTOCOL FOR DOCUMENTING MIS 3 CAVE BEAR BONE ASSEMBLAGES",
+      "topics": [],
+      "url": "https://www.travaux-racovitza.com/journals/downloads/26/art05.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:c11a624aad831b2573b73d805dc7f1c814bfb74b342d64aee3b4dea7c404344f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《探究旧石器时代晚期施瓦本汝拉山与法国西南部马鹿上颌犬齿饰品的社交功能与交换》：该研究聚焦马鹿上颌犬齿饰品在两地之间的交换及其社交功能，为理解旧石器时代晚期人群的远距离联系与象征行为提供了具体视角，值得关注。",
+      "title": "Investigating the social functions and exchange of Upper Paleolithic red deer (Cervus elaphus) maxillary canine ornaments in the Swabian Jura & Southwest France",
+      "topics": [],
+      "url": "https://www.sciencedirect.com/science/article/pii/S0278416526000796",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:f2e269db5d164de7fec07afe5599d7f195bb1f845be85abe5ae37c3b1bbe6e1f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《“深入”仪式：通过生物分子与同位素方法追溯马耳他塔斯-西尔吉的长期动物管理与来源》：该研究运用生物分子与同位素手段考察塔斯-西尔吉遗址的长期动物管理与来源，为理解仪式语境中的动物利用提供了新的分析视角，值得关注。",
+      "title": "Looking “into” rituals: tracing long-term animal management and provenance at Tas-Silġ, Malta, through a biomolecular and isotopic approach",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S1040618226004891&hl=zh-CN&sa=X&d=7540017888559304334&ei=KPQqa-frE6OP6rQP5oXDsAg&scisig=AC6f9ee50aGCjlOhlqTKEuduY4Rn&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=4&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:6a8d393bcd610d61b4a92a9c221fa56d96a1e79639db62aa85fd244ef0fb9461",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《巴西巴伊亚州坎波福尔莫索拉热杜阿塔柳天然陷阱中的第四纪化石沉积：埋藏学与古生态学意义》：该研究考察天然陷阱中第四纪化石沉积的埋藏学特征及其古生态学意义，为理解化石如何在该类沉积环境中富集与保存提供参考，适合关注第四纪古生态与埋藏学的读者阅读。",
+      "title": "Quaternary fossil deposit in a natural pitfall trap, Lajedo do Atalho, Campo Formoso, Bahia, Brazil: Taphonomic and paleoecological implications",
+      "topics": [],
+      "url": "https://www.sciencedirect.com/science/article/pii/S1040618226004908",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:eace8c8a315312566eb7ec2bcf0dded2d8ae7ec50271434d92c3eb5b181bc431",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《波兰南部奥尔沙尼察早期新石器时代遗址黑曜石的使用痕迹与地球化学分析》：该研究结合使用痕迹与地球化学分析考察该遗址出土黑曜石，有助于了解早期新石器时代黑曜石的来源与使用方式，值得关注。",
+      "title": "Use-wear and geochemical analysis of obsidian from the Early Neolithic site at Olszanica, Southern Poland",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352409X26006735&hl=zh-CN&sa=X&d=9520357976704097948&ei=KPQqa-frE6OP6rQP5oXDsAg&scisig=AC6f9eetQr3w0AoQFkFj4pMYzkJ4&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=0&folt=rel",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
