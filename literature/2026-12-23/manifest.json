@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "abstract": "",
+      "authors": [
+        "Arianna Weingarten",
+        "Ivo Verheijen",
+        "Jordi Serangeli",
+        "Charoula M. Fotiadou",
+        "Meret Häusler",
+        "Alexander Stoessel",
+        "Nicholas J. Conard",
+        "Cosimo Posth"
+      ],
+      "doi": "10.1016/j.cub.2026.11.065",
+      "id": "doi:10.1016/j.cub.2026.11.065",
+      "publication_date": "2026-12-22",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《来自中更新世舍宁根的深度分化哺乳动物线粒体基因组》：该研究分析了舍宁根中更新世遗址的哺乳动物线粒体基因组，揭示出深度分化的谱系，值得关注其对理解该时期哺乳动物遗传多样性与演化的意义。",
+      "title": "Deeply divergent mammalian mitogenomes from Middle Pleistocene Schöningen",
+      "topics": [
+        "Middle Pleistocene",
+        "Schöningen"
+      ],
+      "url": "https://doi.org/10.1016/j.cub.2026.11.065",
+      "venue": "Current Biology",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "<jats:p>Nanopore sequencing infers DNA sequence by monitoring the changes in ionic current produced as single DNA molecules traverse a nanometre-scale pore. Its modest input requirements, long read lengths and real-time data output appear well matched to ancient DNA, which is typically scarce in template abundance, short in fragment length and poorly preserved. Yet the first reported successful application of the Oxford Nanopore Technologies (ONT) platform to authentic ancient DNA appeared only in 2025, which places this combination at the stage of feasibility validation rather than routine use. Adjusting its stance accordingly, this paper first sets out the questions zooarchaeology asks and its practical requirements of molecular methods; it then describes the principle of nanopore sequencing and the ancient DNA workflow, examines the application evidence currently available, and assesses what the technique can do—and under which conditions—for species identification, population genetic analysis, ancient pathogen detection and epigenetic research. Drawing on published ancient genomic studies of East Asian pigs, cattle and dogs as reference points, it discusses the division of labour between a nanopore-based route and the established second-generation (short-read) route, and addresses the constraints imposed by fragment length, endogenous DNA content, and the interference between sequencing error and damage signals.</jats:p>",
+      "authors": [
+        "Qingxia Yan"
+      ],
+      "doi": "10.54691/qcfkv689",
+      "id": "doi:10.54691/qcfkv689",
+      "publication_date": "2026-12-21",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《动物考古学中的纳米孔测序：新方法与新视角》：该文梳理动物考古学对分子方法的需求，介绍纳米孔测序原理与古DNA流程，评估其在物种鉴定、群体遗传分析、古病原体检测和表观遗传研究中的应用证据与条件，并以东亚猪、牛、犬的古基因组研究为参照讨论其与二代短读长路线的分工，值得关注古DNA与动物考古交叉研究的读者阅读。",
+      "title": "Nanopore Sequencing in Zooarchaeology: New Methods and New Perspectives",
+      "topics": [
+        "ancient DNA",
+        "zooarchaeology"
+      ],
+      "url": "https://doi.org/10.54691/qcfkv689",
+      "venue": "Frontiers in Science and Engineering",
+      "work_type": "journal-article"
+    }
+  ],
+  "schema_version": 1
+}
