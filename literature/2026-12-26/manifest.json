@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "abstract": "The extent to which dietary flexibility enabled some predators to persist through late Pleistocene environmental changes remains ambiguous because interpreting carbon (δ 13 C) and nitrogen (δ 15 N) isotopes can be challenging in environmentally dynamic systems. We integrate calcium isotopes (δ 44 Ca) with δ 13 C and δ 15 N analysis to reconstruct the diet of gray wolves ( Canis lupus ) across the Late Pleistocene glacial transition in eastern Beringia (Yukon, Canada). During this interval, the mammoth steppe was replaced by boreal forest and novel tundra vegetation, humans populated the region, and several megafaunal species disappeared; conversely, others like gray wolves, persisted through to the Holocene and into the present day. We analyzed a cumulative 71 modern and fossil specimens of gray wolves and potential prey species for stable isotopes and radiocarbon. Specimens were screened for diagenetic alteration, contamination and outliers (six were excluded) and came from a restricted region within ∼250 km of Dawson or Old Crow, Yukon, minimizing spatial isotopic variability. For our Pleistocene reconstructions the addition of calcium isotopes increased isotopic separation among prey taxa, improved dietary mixing model precision, and reduced the dependence of dietary reconstructions on ecologically informed priors. This triple isotope approach highlights that gray wolves shifted their diet throughout the glacial transition. Dietary mixing models indicate that horse ( Equus sp.) represented up to 84% of late Pleistocene wolf diets, whereas modern wolves exhibit a broader, more opportunistic diet consisting largely of smaller prey. The combination of isotopes applied in this study supports that gray wolf dietary flexibility was a key factor in their survival through the terminal Pleistocene megafauna extinction.",
+      "authors": [
+        "Auguste Hassler",
+        "Clement Pierre Bataille",
+        "Clément P. Bataille",
+        "Danielle Fraser",
+        "Eve E. Lindroos",
+        "Lu Yang",
+        "Scott Rufolo",
+        "Zoe Landry",
+        "Zoltan Mester",
+        "Zoltán Mester"
+      ],
+      "doi": "10.1016/j.quascirev.2026.110408",
+      "id": "doi:10.1016/j.quascirev.2026.110408",
+      "publication_date": "2026-12-14",
+      "sources": [
+        "crossref",
+        "openalex",
+        "rss",
+        "rss:Quaternary Science Reviews"
+      ],
+      "summary": "《将钙纳入多同位素饮食重建：以现代和晚更新世灰狼为例》：该研究结合钙、碳、氮稳定同位素重建加拿大育空地区晚更新世冰期转型期灰狼的饮食，发现钙同位素提高了猎物类群区分度与混合模型精度，并揭示灰狼饮食从以马为主转向更广泛的机会性取食，为理解其度过巨型动物灭绝提供了依据。",
+      "title": "Integrating calcium into multi-isotope dietary reconstructions: an example with modern and late Pleistocene gray wolves",
+      "topics": [
+        "stable isotope"
+      ],
+      "url": "https://doi.org/10.1016/j.quascirev.2026.110408",
+      "venue": "Quaternary Science Reviews",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:ade511f3c74c63831fe93cbe89bee5523199a73bb83cba3925654cb5981b9556",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《成岩物源模型（DPM）的数据集与脚本：重新审视西班牙阿塔普埃尔卡加莱里亚遗址的中更新世人类下颌骨》：该研究围绕成岩物源模型的数据集与脚本，重新审视加莱里亚遗址的中更新世人类下颌骨，对关注阿塔普埃尔卡遗址与中更新世人类演化的读者具有参考价值。",
+      "title": "Datasets Scripts for Diagenetic Provenance Model (DPM). Reframing the Middle Pleistocene human mandible from Galeria site (Atapuerca, Spain)",
+      "topics": [
+        "Atapuerca",
+        "Middle Pleistocene"
+      ],
+      "url": "https://investigacion.ubu.es/documentos/6a88a11323e6a06bf3862671",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "Archaeological wood charcoal preserves information about past vegetation and fuel use, but determining where a charcoal fragment originally formed within a tree remains challenging. Here, we test whether tip-to-base conduit widening, the systematic increase in xylem vessel diameter with distance from the tip, can be used to reconstruct the original position of archaeological wood within the tree. A modern reference dataset was developed from four Amygdalus species sampled systematically from the tip towards the base. Vessel diameter increased predictably with distance from the tip in all species, and the mean diameter of the ten largest vessels (Top10) provided a strong calibration for the tree-form species (R 2 = 0.881). Experimental charring followed by micro-computed tomography (micro-CT) validated that this anatomical signal remained measurable after carbonization and could be recovered non-destructively from charcoal. The calibration was applied to 23 annual rings from 12 Palaeolithic Amygdalus charcoal fragments from Manot Cave, Israel. Five rings fell within the modern calibration range, with reconstructed distances of 2.75–5.96 m from the tip, while 18 contained corrected vessel diameters exceeding the upper limit of the modern reference dataset (>6.1 m). The predominance of large vessels indicates that wood originating from basal parts of almond trees entered the fires and that fuel use at Manot was not restricted to twigs and small branches. Tip-to-base conduit widening therefore provides a new quantitative approach for reconstructing the original position of archaeological wood within a tree and offers a new means of investigating past fuel procurement and use.",
+      "authors": [
+        "Akbar Akhmedov",
+        "Elisabetta Boaretto",
+        "Eugenia Mintz",
+        "Jamoliddin Bobokalonzonda",
+        "Lior Regev",
+        "Mario Boboev",
+        "Mariyo Boboev",
+        "Muhtor Nasirov",
+        "Nodirjon Bobokandov",
+        "Timur D. Karimov",
+        "Timur Karimov",
+        "Valentina Caracuta",
+        "Vlad Brumfeld",
+        "Xiao-Meng Sui",
+        "XiaoMeng Sui"
+      ],
+      "doi": "10.1016/j.jas.2026.106755",
+      "id": "doi:10.1016/j.jas.2026.106755",
+      "publication_date": "2026-12-24",
+      "sources": [
+        "crossref",
+        "openalex",
+        "rss",
+        "rss:Journal of Archaeological Science"
+      ],
+      "summary": "《从梢到基的导管加宽：一种重建考古燃料木在树中原初位置的木材解剖学方法》：该研究利用导管直径随距树梢距离增加而规律加宽的解剖学信号，结合现代扁桃属参考数据与微CT无损检测，重建了以色列马诺特洞穴旧石器时代木炭在树中的原初位置，发现燃料木多来自树干基部而非仅限细枝，为探究古代燃料采集与利用提供了新的定量途径。",
+      "title": "Tip-to-base conduit widening: A wood-anatomical approach to reconstructing the original position of archaeological fuelwood within trees",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.jas.2026.106755",
+      "venue": "Journal of Archaeological Science",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:5d73ffc3d2f04684c7aa093689d669d84ace4a19da92f53f6185d9d4fed4f40b",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《中更新世舍宁根遗址高度分化的哺乳动物线粒体基因组》：该研究聚焦中更新世舍宁根遗址的哺乳动物线粒体基因组，揭示其高度分化特征，为理解该时期哺乳动物遗传多样性与演化关系提供了新的线索，值得古生物学与演化生物学研究者关注。",
+      "title": "Deeply divergent mammalian mitogenomes from Middle Pleistocene Schöningen",
+      "topics": [
+        "Middle Pleistocene",
+        "Schöningen"
+      ],
+      "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01636-2",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "Publication date: Available online 24 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Qingyu Ma, Jun Wang, Ming Xiao, Yu Lin, Guangbiao Wei, Su-Chin Chang, Hai Xing",
+      "authors": [
+        "Guangbiao Wei",
+        "Hai Xing",
+        "Jun Wang",
+        "Ming Xiao",
+        "Qingyu Ma",
+        "Su-Chin Chang",
+        "Yu Lin"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114454",
+      "id": "doi:10.1016/j.palaeo.2026.114454",
+      "publication_date": "2026-12-24",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《重庆正阳盆地上白垩统红层的地球化学与年代学：对恐龙大规模死亡的意义》：该研究通过地球化学与年代学分析探讨重庆正阳盆地上白垩统红层的形成背景及其对恐龙大规模死亡事件的指示意义，可供关注恐龙灭绝与古环境演变的读者参考。",
+      "title": "Geochemistry and geochronology of the Upper Cretaceous red beds in the Zhengyang Basin, Chongqing, SW China: implications for dinosaur mass mortality",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114454",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:bd9710ea8053816477936455acae4e94da63d3d5a482532949b6b6f8ab20f159",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《评估用于古人类年龄估算的化石年代校准》：该研究聚焦古人类年龄估算中的化石年代校准问题，对相关校准方法进行评估，适合关注古人类年代学与测年校准的研究者参考。",
+      "title": "Evaluating Fossil Date Calibrations for Hominin Age Estimation",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://onlinelibrary.wiley.com/doi/abs/10.1002/ajpa.70417&hl=zh-CN&sa=X&d=15204962644954606814&ei=UFYua7zcHPqY6rQP1aeW4QE&scisig=AC6f9ef6GEqFjbdWePTcv98Wgr7f&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=5&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:4e7070a9e8a6ce51a05f051161aa6a473599a881274e11b4f78f5adf22a7a131",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《季风变率下秦岭稳定温带生物群系支持古人类长期占据》：该研究探讨了东亚中部秦岭地区在季风变率背景下稳定温带生物群系对古人类长期占据的支持作用，为理解古人类与环境的长期关系提供了新视角，值得关注。",
+      "title": "Long-term hominin occupation supported by stable temperate biomes under monsoon variability in the Qinling Mountains, central East Asia",
+      "topics": [
+        "hominin"
+      ],
+      "url": "https://www.pnas.org/doi/full/10.1073/pnas.2600145123",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Jiachen Cai",
+        "Xiangli Wang",
+        "James R. Hein",
+        "Mu Liu",
+        "Mingyu Zhao"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114452",
+      "id": "doi:10.1016/j.palaeo.2026.114452",
+      "publication_date": "2026-12-25",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《新生代气候变冷期间氧最低带扩张的钼同位素证据》：该研究利用钼同位素为新生代气候变冷期间氧最低带扩张提供证据，值得关注其对气候变冷与海洋缺氧演变关系的探讨。",
+      "title": "Molybdenum isotope evidence for oxygen minimum zone expansion during the cenozoic climate cooling",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114452",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Wenxuan Tang",
+        "Puyi Zhu",
+        "Chao Wu",
+        "Yuhai Wang",
+        "Jun Kuang",
+        "Haibin Li",
+        "Yan Dong",
+        "Yuchun Wu",
+        "Bingye Zhu",
+        "Jinghao Qian",
+        "Wenxi Wang",
+        "Kejia Ding",
+        "Peng Qian"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114455",
+      "id": "doi:10.1016/j.palaeo.2026.114455",
+      "publication_date": "2026-12-25",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《松泽遗址空白区的地貌与行为控制：长江下游三角洲埋藏的全新世古河道与高程依赖型聚落》：该研究探讨长江下游三角洲松泽遗址空白区的地貌与人类行为控制因素，聚焦埋藏的全新世古河道与随高程变化的聚落分布，为理解该区域史前聚落选址与环境关系提供参考。",
+      "title": "Geomorphic and behavioural controls on the Songze site-gap zone: a buried Holocene palaeochannel and elevation-dependent settlement in the lower Yangtze delta",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114455",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:ca37a758b4622c3740686acac85e739706c2de0cd28bfc85275a8c7a9403eeb8",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《考古地层学：分析与描述指南》：该文献聚焦地层学主题，提供分析与描述的方法指引，适合关注考古地层学方法论的读者参考。",
+      "title": "Archaeostratigraphy: A Guide to Analysis and Description",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "https://www.cambridge.org/core/elements/archaeostratigraphy/FBC2069DE6AFFD829A54D2AFBF602467",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:b837b44cdc9e77afcecb75b0274926c695c0fc9b14a25159d9b87f533c2171b8",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《叠加在千年尺度全新世水文气候趋势上的百年振荡：来自安纳托利亚中部莫甘湖和埃米尔湖的多指标证据》：该研究利用莫甘湖与埃米尔湖的多指标记录，揭示全新世水文气候在千年尺度趋势之上叠加的百年振荡，为理解区域水文气候变率的多尺度特征提供证据，值得关注。",
+      "title": "Centennial oscillations superimposed on millennial-scale Holocene hydroclimate trends: Multi-proxy evidence from Lakes Mogan and Eymir (Central Anatolia)",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.academia.edu/download/136295465/Ocakoglu_et_al_2026_Lakes_Mogan_and_Eymir_Central_Anatolia_.pdf&hl=zh-CN&sa=X&d=7196770491226412883&ei=UFYua7zcHPqY6rQP1aeW4QE&scisig=AC6f9eceKmFgpgjWHdFEvmLyzGUh&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:9aa0373371b6c072dbc20fbb7e019e0c90aadfd938495cb37a321ad5ab683315",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《考古耳石中可溶性有机质的成岩作用与同位素完整性：对新石器时代晚期欧洲鲈营养级重建的启示》：该研究考察考古耳石中可溶性有机质的成岩作用及其同位素完整性，并探讨其对欧洲鲈营养级重建的影响，值得关注耳石同位素古生态应用的读者阅读。",
+      "title": "Diagenesis and isotopic integrity of soluble organic matter in archaeological otoliths: Implications for trophic reconstruction in late Neolithic Dicentrarchus labrax from ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S2352409X26006814&hl=zh-CN&sa=X&d=10460717115387371622&ei=UFYua7zcHPqY6rQP1aeW4QE&scisig=AC6f9edg_qr3S84jHbMtRYvIa_CQ&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=0&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:13f666bc7889e44ac820ea04935e52e25acec833b97354c1c3e4ee6cb957a5ff",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《记录考古记录：数字考古学与地层单位概念关系的反思》：该文反思数字考古学与地层单位概念之间的关系，探讨数字技术如何影响考古记录的呈现与理解，适合关注考古记录数字化与地层学理论的读者阅读。",
+      "title": "Documenting the archaeological record: reflections on the relationship between digital archaeology and the concept of the stratigraphic unit",
+      "topics": [],
+      "url": "https://cris.unibo.it/handle/11585/1096956",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:89c65475fd1a887fd3860391a4faa7cc22bbba52c219bb36f584311c6c7b1855",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《晚更新世至早全新世秘鲁南部潘帕莱丘萨沙漠绿洲的海洋适应与带柄尖状器》：该研究考察潘帕莱丘萨沙漠绿洲在晚更新世至早全新世的海洋适应与带柄尖状器，为理解南美太平洋沿岸早期人群的生计方式与石器技术提供了具体案例，值得关注。",
+      "title": "Late Pleistocene–Early Holocene maritime adaptations and stemmed points at the desert oasis of Pampa Lechuza in southern Peru",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.nature.com/articles/s41598-026-83059-4&hl=zh-CN&sa=X&d=2238799232967895037&ei=UFYua7zcHPqY6rQP1aeW4QE&scisig=AC6f9edHynBSQ6rZGPYQOrLgsxIa&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=9&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:660757ab769c55aa3b86e7714fbe4faa3353ab81d59c87a87bf20f09143fccd6",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《斯特克方丹洞穴第2段早期的小型哺乳动物：揭示南非南方古猿的上新世环境背景》：该研究通过分析斯特克方丹洞穴第2段早期的小型哺乳动物化石，探讨南非南方古猿所处上新世的环境背景，为理解古人类生存环境提供线索，值得古人类学与环境考古研究者关注。",
+      "title": "Micromammals from an early phase of Member 2, Sterkfontein Caves: Revealing the Pliocene environmental context of Australopithecus in South Africa",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S0047248426001247&hl=zh-CN&sa=X&d=9601897860238928638&ei=UFYua7zcHPqY6rQP1aeW4QE&scisig=AC6f9ecA00Yx-tsD2EMScoh6xekF&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=6&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:37a0e6d3d0c603526de9dbc69ed05fb4717ae9e68418e6dca20242f9c811f88e",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《支架式身份：考古记录中的自我与象征》：该论文探讨考古记录中自我认同与象征意义的关系，适合关注身份考古与象征研究的读者参考。",
+      "title": "Scaffolded Identity: Selfhood and Symbolism in the Archaeological Record",
+      "topics": [],
+      "url": "https://corijnvanmazijk.com/wp-content/uploads/2026/11/0.-van-mazijk-and-cole-article-mazijk.com--1.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:86c7eb704d41413564bdffa2f22329d4d3d1cb4f18a49afedd30662994e513a2",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《沿大陆新石器路线狩猎采集者与农民混合的时空增长》：该研究考察大陆新石器传播路线上狩猎采集者与农民基因混合在空间和时间上的增长，为理解新石器时代人群互动与基因交流的时空格局提供了参考。",
+      "title": "Spatial and temporal increase of Hunter-Gatherer-Farmer admixture along the Continental Neolithic route",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.biorxiv.org/content/biorxiv/early/2026/12/19/2026.12.17.774780.full.pdf&hl=zh-CN&sa=X&d=9689606566252646920&ei=UFYua7zcHPqY6rQP1aeW4QE&scisig=AC6f9efceAE4xjJP8dRd6hiBSRkd&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=4&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:2a7b8bb557b00d9fde25ab604bcdc116e6eda7ffad5a13f442a4f490fe1feb2f",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《同步考古学与古生态学：中欧及周边地区晚旧石器时代晚期环境与人类占据动态的高分辨率评估》：该研究通过高分辨率方法整合考古学与古生态学证据，考察晚旧石器时代晚期中欧及周边地区的环境变化与人类占据动态，值得关注其如何揭示环境与人类活动之间的关联。",
+      "title": "Synchronising archaeology and palaeoecology: a high‐resolution assessment of late Upper Palaeolithic environments and occupation dynamics in central and ...",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://onlinelibrary.wiley.com/doi/pdf/10.1111/bor.70101&hl=zh-CN&sa=X&d=4159874769241846134&ei=UFYua7zcHPqY6rQP1aeW4QE&scisig=AC6f9ecje0PrkDL1eRTq723f7W4c&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=7&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:0d7bb05d314f16fa7612c538628c4cf2d3c0c3c815885ef0b17c53aa4773a7ea",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《科瓦热诺韦萨“浴缸环”假说不支持全新世中期人类占据马略卡岛》：该文重新检验科瓦热诺韦萨遗址“浴缸环”沉积假说，论证其不足以证明全新世中期人类已占据马略卡岛，对地中海岛屿早期人类定居年代讨论具有参考价值。",
+      "title": "The Cova Genovesa “bathtub ring” hypothesis does not support mid-Holocene human occupation of Mallorca",
+      "topics": [],
+      "url": "https://www.nature.com/articles/s43247-026-04174-8",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:1ff2b5c81fe7fdc504f2b0d774752a954653bd3d7f8c0a189ec076cb0e67a69b",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《恩特洛阿纳·措阿纳遗址的终端罗伯格工业（莱索托）：更新世与全新世交界期的石器技术连续性》：该研究考察莱索托恩特洛阿纳·措阿纳遗址的终端罗伯格石器工业，探讨更新世与全新世交界期石器技术的延续性，为理解该时段南部非洲石器技术演变提供参考。",
+      "title": "The terminal Robberg at Ntloana Tšoana (Lesotho): lithic technological continuity across the Pleistocene/Holocene boundary",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.tandfonline.com/doi/pdf/10.1080/0067270X.2026.2772293&hl=zh-CN&sa=X&d=5126687952647301988&ei=UFYua5jKM_TWieoPqbL4sAM&scisig=AC6f9eeJJzchT6iDaM2Q5IgrWMCF&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=1&folt=cit",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
