@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "abstract": "Publication date: Available online 26 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Dong Lin, Hongjun Liu, Honggang Xin, Cheng Li, Shengbin Feng, Xinkai Chen",
+      "authors": [
+        "Cheng Li",
+        "Dong Lin",
+        "Honggang Xin",
+        "Hongjun Liu",
+        "Shengbin Feng",
+        "Xinkai Chen"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114460",
+      "id": "doi:10.1016/j.palaeo.2026.114460",
+      "publication_date": "2026-12-26",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《湖泊植被与气候档案：鄂尔多斯盆地西南部晚三叠世至早侏罗世古环境的多指标重建》：该研究利用多指标方法重建鄂尔多斯盆地西南部晚三叠世至早侏罗世的古植被与古气候，为理解该时期湖泊环境演变提供了新的证据，值得古环境研究者关注。",
+      "title": "Lacustrine archives of vegetation and climate: Multi-proxy reconstruction of Late Triassic–Early Jurassic paleoenvironments in the southwestern Ordos Basin",
+      "topics": [
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114460",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "目的 基于深度学习构建CTMU-Net模型，实现成人口腔全景片牙齿的自动分割，并评估其分割效果，以期为更高效、更精准、更智能的医疗服务提供参考。方法 回顾性收集2021—2024年南昌大学第三附属医院500例患者的口腔全景片，由经培训且通过一致性检验的住院医师使用ITK-SNAP软件标注牙齿外形，按9∶1比例随机分为训练组与测试组。基于U-Net构建CTMU-Net模型，通过消融实验及与多种先进分割模型的比较实验，评估其牙齿分类分割性能。结果 CTMU-Net模型在自建数据集上的Dice系数（Dice）、豪斯多夫距离（HD）、召回率（Recall）、特异度（Spe）、精确率（Pre）、准确率（Acc）、交并比（IoU）分别为0.932 4、0.054 4、0.939 1、0.979 5、0.928 8、0.970 1、0.876 1，分类分割结果的Dice、Recall、Spe、Pre、Acc均大于0.9，且分割边界更光滑。结论 CTMU-Net模型在口腔全景片牙齿自动分割与分类中性能优异，具有较好的临床应用价值。",
+      "authors": [
+        "徐尾霞",
+        "段彧",
+        "易玉根",
+        "李诺平",
+        "吴子怡",
+        "吴君豪",
+        "邓蔚"
+      ],
+      "doi": "10.13764/j.cnki.lcsy.2026.05.010",
+      "id": "doi:10.13764/j.cnki.lcsy.2026.05.010",
+      "publication_date": "2026-10-19",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《基于CTMU-Net模型的口腔全景片牙齿自动分割研究》：该研究基于U-Net构建CTMU-Net模型，利用500例成人口腔全景片评估牙齿自动分割与分类性能，结果显示Dice系数达0.9324、准确率0.9701且分割边界更光滑，值得关注其在口腔影像智能分析中的应用价值。",
+      "title": "基于CTMU-Net模型的口腔全景片牙齿自动分割研究",
+      "topics": [
+        "中文牙齿方法补充"
+      ],
+      "url": "https://cjournal.hep.com.cn/1009-8194/CN/10.13764/j.cnki.lcsy.2026.05.010",
+      "venue": "Practical Clinical Medicine",
+      "work_type": "article"
+    },
+    {
+      "abstract": "Publication date: Available online 26 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Ennie Schulze, Ulrich Struck, Manja Hethke, Kai Hartmann, Johannes Zieger, Spyridon Bellas, Sophie Busekrus, Frank Riedel",
+      "authors": [
+        "Ennie Schulze",
+        "Frank Riedel",
+        "Johannes Zieger",
+        "Kai Hartmann",
+        "Manja Hethke",
+        "Sophie Busekrus",
+        "Spyridon Bellas",
+        "Ulrich Struck"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114448",
+      "id": "doi:10.1016/j.palaeo.2026.114448",
+      "publication_date": "2026-12-26",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《希腊科斯岛格拉斯期—卡拉布里亚期过渡期东地中海大陆季节性水文气候演化》：该研究聚焦格拉斯期—卡拉布里亚期过渡期东地中海大陆的季节性水文气候演化，以希腊科斯岛为研究对象，为理解该关键地质时期的区域水文气候变化提供了具体案例。",
+      "title": "Seasonal hydroclimate evolution in the continental Eastern Mediterranean during the Gelasian-Calabrian transition (Kos, Greece)",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114448",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:af37334f2f0285bc3d1b490649d9401c9cdf89aaa681cf789ec95a97daebc3b8",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《奥杜威-阿舍利过渡与东非直立人的出现：埃塞俄比亚梅尔卡昆图雷的贡博雷一号遗址》：该研究聚焦东非直立人出现与奥杜威-阿舍利技术过渡的关系，并以贡博雷一号遗址为切入点，适合关注古人类演化与旧石器技术变迁的读者参考。",
+      "title": "La transición olduyavense-achelense y la aparición de Homo erectus en África oriental: el yacimiento de Gombore I (Melka Kunture, Etiopía)",
+      "topics": [
+        "Homo erectus"
+      ],
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=11040377",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:p>The long‐term occupation of the Tibetan Plateau offers an important context for investigating human responses to extreme environments, yet the skeletal consequences of high‐altitude life remain insufficiently understood. It remains unclear whether ancient Plateau populations exhibited body‐form patterns consistent with high‐altitude constraints, and whether such patterns were broadly shared or regionally diverse across the Plateau. This study examines body size and proportions in 158 adults from five Tibetan Plateau archeological sites spanning the Early Metal Age to late historical periods, and two lowland comparative sites in China. Stature, body mass, bi‐iliac breadth, and intra‐limb proportions were assessed using validated methods. The southern and central Tibetan Plateau groups (SCTP) generally exhibit smaller estimated stature and body mass than the lowland groups, although patterns vary among sites and sexes. At Phiyang‐Dungkar, males average 159 cm and 62 kg, while females average 149 cm and 52 kg, smaller than their pre‐Ming lowland Zhijiaozhongxin counterparts in northern China (Males: 166 cm, 68 kg; Females: 155 cm, 56 kg). Crural indices tend to be lower in some SCTP groups, suggesting relatively shorter tibiae, whereas brachial index, trunk‐to‐lower‐limb proportions, and pelvic breadth relative to stature show weaker patterning. Body form also varies within the Plateau: individuals from more northerly Pukar‐Gongma, particularly females, approach the lowland range. These findings document substantial regional variation in body form among ancient Plateau populations. Interpreting this variation requires consideration of environmental conditions, behavioral strategies, social context, and population history.</jats:p>",
+      "authors": [
+        "Doudou Cao",
+        "Emma Pomeroy",
+        "Feng Yang",
+        "Haibing Yuan",
+        "Hongliang Lu",
+        "Jiaxing Zou",
+        "Kunzhang Ji",
+        "Shargan Wangdue",
+        "Shuai Li",
+        "Tinley Tsring",
+        "Xiangyu Liu",
+        "Yongxian Li",
+        "Yuanhong He"
+      ],
+      "doi": "10.1002/ajpa.70419",
+      "id": "doi:10.1002/ajpa.70419",
+      "publication_date": "2026-12-26",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《高地塑造：古青藏高原人群身体形态变异的骨骼证据》：该研究通过158名成年个体的骨骼数据，考察青藏高原五个考古遗址人群的身高、体重、骨盆宽度和肢骨比例，发现南部与中部高原人群普遍较矮小、胫骨相对较短，而北部人群更接近低地水平，揭示了高原人群身体形态的显著区域差异，值得关注高原环境适应与人群历史的研究者阅读。",
+      "title": "Shaped by the Highlands: Skeletal Evidence for Body Form Variation Among Ancient Tibetan Plateau Populations",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70419",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Natasha M.D. Cavanaugh",
+        "Duanlu Shi",
+        "Carling R. Walsh",
+        "Nawaf A. Nasser",
+        "Eduard G. Reinhardt",
+        "Jennifer M. Galloway",
+        "Hendrik Falck",
+        "Helen M. Roe",
+        "R. Timothy Patterson"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114458",
+      "id": "doi:10.1016/j.palaeo.2026.114458",
+      "publication_date": "2026-12-26",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《加拿大西北地区中部晚全新世水文气候变率的亚十年分辨率重建：来自湖泊地球化学与粒度记录》：该研究利用湖泊地球化学和粒度记录重建晚全新世水文气候变率，分辨率达亚十年尺度，为理解该地区高分辨率水文气候变化提供了新证据，值得关注。",
+      "title": "A sub decadal-resolution reconstruction of Late-Holocene hydroclimate variability from lacustrine geochemical and grain-size records in the central Northwest Territories, Canada",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114458",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Benjamin M. Auerbach",
+        "Felicia C. Madimenos",
+        "J. Josh Snodgrass",
+        "Krystal S. Tsosie"
+      ],
+      "doi": "10.1002/ajpa.70430",
+      "id": "doi:10.1002/ajpa.70430",
+      "publication_date": "2026-12-26",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《困境还是愿景？走向生物人类学中的数据伦理话语》：该文探讨生物人类学中的数据伦理问题，值得关注其如何将数据伦理从困境转化为学科发展的愿景。",
+      "title": "Dilemma or Desideratum? Toward a Discourse on Data Ethics in Biological Anthropology",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70430",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:d8da8bcc92a6a88c0e0878a2d9fde1405927ca3e6c7889357de0b3e6fc05b55c",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《塞尔维亚东南部莱斯科瓦茨希萨尔遗址的地层学与绝对年代学——对晚期青铜时代年代学研究的一项贡献》：该研究聚焦希萨尔遗址的地层序列与绝对年代测定，为理解晚期青铜时代的年代框架提供依据，适合关注巴尔干地区史前考古与年代学问题的读者参考。",
+      "title": "Stratigraphy and Absolute Chronology of the Site of Hisar in Leskovac, Southeastern Serbia-A Contribution to the Study of the Chronology of the Late Bronze and ...",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://rai.ai.ac.rs/bitstream/handle/123456789/2578/bitstream_8099.pdf%3Fsequence%3D1&hl=zh-CN&sa=X&d=3935478511539224764&ei=Id0va8mTFua-6rQP86TE8AQ&scisig=AC6f9edLhVCmpygPNC1IWCSoxD3f&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=6&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:16668785c200111258ef15950ffc65b965afa08642786d01840c95559a072bf3",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《摩洛哥新石器时代埃尔基芬与鲁阿齐-斯希拉特遗址人类臼齿釉质生长速率的组织学研究》：该研究通过组织学方法分析两处遗址人类臼齿的釉质生长速率，为理解新石器时代人群的牙齿发育与生活史提供实证依据，适合关注生物考古与牙齿人类学的读者参考。",
+      "title": "A histological study of enamel growth rates in human molars from Neolithic El Kiffen and Rouazi-Skhirat, Morocco",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.sciencedirect.com/science/article/pii/S0003996926003535&hl=zh-CN&sa=X&d=16173701494825893468&ei=Id0va8mTFua-6rQP86TE8AQ&scisig=AC6f9ecYQn2WIDDb7tvIR4YyhLHU&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=0&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:909322797153a899e62cc1f190e5fa2cb9ceb7397b604a5115341035465cdfae",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《通过在线连续浸提与放射性碳测年揭示法国圣塞赛尔沙泰勒佩龙文化化石贝壳珠收藏》：该研究利用在线连续浸提结合放射性碳测年，对法国圣塞赛尔遗址沙泰勒佩龙文化的贝壳珠化石收藏进行分析，为理解这些贝壳珠的年代与埋藏过程提供了新的测年证据，值得关注旧石器时代装饰品与年代学研究的人阅读。",
+      "title": "Châtelperronian fossil collection for shell beads at Saint-Césaire (France) revealed by online sequential leaching and radiocarbon dating",
+      "topics": [],
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B5110E1EA1E6BBFDD2250171BCBC4459/S0033822226102896a.pdf/chatelperronian-fossil-collection-for-shell-beads-at-saint-cesaire-france-revealed-by-online-sequential-leaching-and-radiocarbon-dating.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:83756032b6681b7b7e0ccac839d02575de97e9266e68c2824fc8d3643187c58d",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《法国夏朗德省普拉卡尔洞穴出土的旧石器时代穿孔动物牙齿：一处墓葬的线索》：该研究考察普拉卡尔洞穴出土的旧石器时代穿孔动物牙齿，并将其作为一处墓葬的线索加以探讨，值得关注旧石器时代埋葬习俗与装饰品研究的读者阅读。",
+      "title": "Dents animales paléolithiques perforées à la grotte du Placard (Charente, France). Indices d'une sépulture de",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://prehistoiredusudouest.fr/wp-content/uploads/2026/09/14-PSO-34-1-a.pdf&hl=zh-CN&sa=X&d=11150825556717762789&ei=Id0va-PBMKygieoP0OaTGQ&scisig=AC6f9ef4TqYHJKHU_JIiWd3YlxzU&oi=scholaralrt&hist=cauAAVQAAAAJ:14825883241465008768:AC6f9eeUsORSl8YKZJiNMa-catRR&html=&pos=0&folt=cit",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
