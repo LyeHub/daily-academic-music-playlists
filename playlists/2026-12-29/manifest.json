@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "artists": [
+        "Quiet Comet"
+      ],
+      "release_date": "2026-12-25",
+      "release_type": "album",
+      "title": "in the dark, to the sun"
+    },
+    {
+      "artists": [
+        "Matoy"
+      ],
+      "release_date": "2026-12-29",
+      "release_type": "single",
+      "title": "Funk Recipe"
+    },
+    {
+      "artists": [
+        "Midnight In Saskatchewan"
+      ],
+      "release_date": "2026-12-29",
+      "release_type": "ep",
+      "title": "EMOtional: Outtakes"
+    },
+    {
+      "artists": [
+        "Shiiko"
+      ],
+      "release_date": "2026-12-23",
+      "release_type": "single",
+      "title": "Amethysia VIP"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-29",
+  "schema_version": 1
+}
