@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "artists": [
+        "Coakira",
+        "GATERROR"
+      ],
+      "release_date": "2026-12-25",
+      "release_type": "album",
+      "title": "Coakira vs GATERROR"
+    },
+    {
+      "artists": [
+        "Dosey"
+      ],
+      "release_date": "2026-12-29",
+      "release_type": "ep",
+      "title": "where do we go together?"
+    },
+    {
+      "artists": [
+        "Various Artists"
+      ],
+      "release_date": "2026-12-24",
+      "release_type": "album",
+      "title": "Music Lovers Club #008"
+    },
+    {
+      "artists": [
+        "SKEI"
+      ],
+      "release_date": "2026-12-30",
+      "release_type": "ep",
+      "title": "I'm the Witch You Made"
+    }
+  ],
+  "playlist_name": "每日音乐 2026-12-30",
+  "schema_version": 1
+}
