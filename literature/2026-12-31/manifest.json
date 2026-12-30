@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "abstract": "Neanderthals (Homo neanderthalensis) display a distinctive craniofacial architecture, with a projecting midface, broad nasal aperture and receding zygomatics, traditionally explained through separate adaptive hypotheses, such as cold adaptation, heavy masticatory loading or specific muscular demands. The cranial base and cervical spine, in turn, have largely been studied in isolation, and a unified account of how these regions functioned together is still lacking. Building on a systematic review of the fossil record (Boggioni et al. 2025), we propose an integrative interpretation in which the neck acts as a structural and functional driver of Neanderthal cranial evolution. From Middle Pleistocene populations such as Atapuerca-Sima de los Huesos to the \"classic\" Neanderthals of the last glaciation, a suite of cranial and cervical traits covaries as an integrated network shaped by both functional demands and inherited constraints. Short, wide and robust cervical vertebrae with elongated, horizontally oriented spinous processes, an expanded occipital region for powerful nuchal muscles, a reduced external occipital protuberance and a peculiar semicircular canal morphology point to reduced cervical lordosis and limited flexion-extension, favouring head stability over mobility. We argue that this rigidity triggered a \"morpho-functional cascade\": compensatory changes in head posture and cranial base shape, followed by anterior displacement and reorientation of the mandible with remodelling of the masticatory apparatus, and finally adaptation of the face to forward-shifted dental arcades, resulting in midfacial prognathism. Together with further brain expansion, these changes shaped the definitive Neanderthal morphology. Biomechanically, the occipito-cervical junction worked as a first-class lever balancing nuchal muscles against the facial mass, with the mandible acting as an integrated third-class lever; this coupling limited the need for wide mandibular excursions, preserving airway patency and reducing neurovascular stress. The same configuration may also have served thermoregulation: a short, broad neck reduced exposed surface area, dense musculature contributed to heat production and insulation, and cervical vascular geometry may have limited heat loss. We further hypothesize a role for brown adipose tissue (BAT) in UCP1-mediated non-shivering thermogenesis. The early appearance of many of these traits in European Middle Pleistocene populations, around 400 ka or earlier, is consistent with the accretion model, with repeated glacial cycles amplifying the trend. A strong, stable head-neck system would have favoured short-range, high-intensity activities such as close-contact hunting, in contrast with the lighter, more flexible build of Homo sapiens, better suited to endurance and mobility. Overall, Neanderthal anatomy emerges as a coherent adaptive design in which posture, strength, respiration and thermal efficiency operated as interdependent components, and in which structural constraints actively channelled evolutionary change.",
+      "authors": [
+        "Barbara Coletti",
+        "Giorgio Manzi"
+      ],
+      "doi": "10.4436/jass.10402",
+      "id": "doi:10.4436/jass.10402",
+      "publication_date": "2026-12-28",
+      "sources": [
+        "openalex"
+      ],
+      "summary": "《尼安德特人头颅：一种特殊形态的功能再评估》：该文整合化石记录，提出颈部作为结构与功能驱动力塑造尼安德特人头颅演化的解释，将中面部前突、颅底与颈椎特征联系为相互依存的适应网络，并讨论其对头部稳定、呼吸、体温调节及近距离高强度活动的影响，值得关注古人类形态功能研究。",
+      "title": "The Neanderthal cranium: functional reappraisal of a peculiar morphology.",
+      "topics": [
+        "Atapuerca",
+        "Middle Pleistocene",
+        "Neanderthal",
+        "Sima de los Huesos"
+      ],
+      "url": "https://doi.org/10.4436/jass.10402",
+      "venue": "Journal of anthropological sciences",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 29 December 2026 Source: Quaternary Environments and Humans Author(s): Kristin Ismail-Meyer, Johannes Reich, Amy Holguin, Lieveke van Vugt, Hans Huisman, Ariane Ballmer, Michael Charles, Marco Hostettler, André F. Lotter, Goce Naumov, Valentina Todoroska, Amy Bogaard, Willy Tinner, Albert Hafner",
+      "authors": [
+        "Albert Hafner",
+        "Amy Bogaard",
+        "Amy Holguin",
+        "André F. Lotter",
+        "Ariane Ballmer",
+        "Goce Naumov",
+        "Hans Huisman",
+        "Johannes Reich",
+        "Kristin Ismail-Meyer",
+        "Lieveke van Vugt",
+        "Marco Hostettler",
+        "Michael Charles",
+        "Valentina Todoroska",
+        "Willy Tinner"
+      ],
+      "doi": "10.1016/j.qeh.2026.100134",
+      "id": "doi:10.1016/j.qeh.2026.100134",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Quaternary Environments and Humans"
+      ],
+      "summary": "《重建北马其顿新石器时代与青铜时代遗址普洛查·米乔夫格勒的遗址形成过程：微形态学、考古学、考古植物学与孢粉学的综合方法》：该研究综合微形态学、考古学、考古植物学与孢粉学方法，重建北马其顿普洛查·米乔夫格勒遗址的遗址形成过程，适合关注史前遗址形成与多学科整合研究的读者。",
+      "title": "Reconstructing Site Formation Processes at the Neolithic and Bronze Age site of Ploča Mičov Grad, North Macedonia: An Integrated Micromorphological, Archaeological, Archaeobotanical, and Palynological Approach",
+      "topics": [
+        "site formation"
+      ],
+      "url": "https://doi.org/10.1016/j.qeh.2026.100134",
+      "venue": "Quaternary Environments and Humans",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "Publication date: Available online 29 December 2026 Source: Palaeogeography, Palaeoclimatology, Palaeoecology Author(s): Pang Yanchun, Michael Steiner, He Yangjian, Hu Qiang, Ji Wenhu, Zhang Mengshao, Liang Siyu, Zhu Xiyu, Li Xinyang, Xiang Fan, Lin Li",
+      "authors": [
+        "He Yangjian",
+        "Hu Qiang",
+        "Ji Wenhu",
+        "Li Xinyang",
+        "Liang Siyu",
+        "Lin Li",
+        "Michael Steiner",
+        "Pang Yanchun",
+        "Xiang Fan",
+        "Zhang Mengshao",
+        "Zhu Xiyu"
+      ],
+      "doi": "10.1016/j.palaeo.2026.114464",
+      "id": "doi:10.1016/j.palaeo.2026.114464",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:Palaeogeography Palaeoclimatology Palaeoecology"
+      ],
+      "summary": "《磷驱动的寒武纪早期动物辐射及其后续脱耦：来自华南的证据》：该研究基于华南证据探讨磷如何驱动寒武纪早期动物辐射及此后二者关系的脱耦，为理解早期动物演化的环境控制机制提供了新视角，值得关注。",
+      "title": "Phosphorus-driven early Cambrian animal radiation and subsequent decoupling: Evidence from South China",
+      "topics": [],
+      "url": "https://doi.org/10.1016/j.palaeo.2026.114464",
+      "venue": "Palaeogeography, Palaeoclimatology, Palaeoecology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Ontogeny, evolutionary pressures, and head and neck movement all contribute to safe and efficient swallowing, breathing, and vocalization. While compensatory postures such as the “chin‐tuck” maneuver are used in swallowing therapy, handheld device use has introduced a novel context in which healthy individuals assume a flexed neck posture while eating and speaking. This study assessed whether head flexion in healthy adults changes the configuration and position of hyolaryngeal structures across individuals of varying age, sex, height, and weight. We placed 60 fixed landmarks and semilandmarks on lateral radiographs of 85 healthy subjects in a neutral upright posture and full neck flexion. Two‐dimensional geometric morphometric analyses and thin‐plate spline analysis quantified variation in hyoid and larynx position relative to the head and neck across these biophysical factors. When modeled together, sex, height, and weight were each independently associated with the shape of the full configuration, and weight contributed most strongly in flexion. Taller and heavier individuals exhibited longer cervical‐throat dimensions and less severe mandibular retraction in flexion. In contrast, hyoid position was associated with sex rather than body size in both postures, with males exhibiting a more inferiorly placed hyoid and epiglottis. These findings parallel the intended effects of the chin‐tuck maneuver, suggesting that habitual device‐related flexion may replicate swallowing changes to varying degrees across biophysical demographics. Laryngeal structure and function vary with sex and body size, underscoring the functional implications of posture for airway protection and vocal communication in healthy individuals.</jats:p>",
+      "authors": [
+        "Ashly N. Romero",
+        "Ashly N. Romero, Chris Turner, Meagan Perkins, Lucas Brown, Peishu Li, Beatriz Barragan, Caitlin B. Yoakum",
+        "Beatriz Barragan",
+        "Caitlin B. Yoakum",
+        "Chris Turner",
+        "Lucas Brown",
+        "Meagan Perkins",
+        "Peishu Li"
+      ],
+      "doi": "10.1002/ar.70438",
+      "id": "doi:10.1002/ar.70438",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《健康成人颈部屈曲时舌骨喉位置变化的几何形态测量学研究》：该研究利用侧位X线片上的标志点与几何形态测量分析，考察年龄、性别、身高和体重如何影响颈部完全屈曲时舌骨与喉部相对头颈的位置，发现性别、身高和体重各自独立关联整体构型，且男性舌骨与会厌位置更偏下，值得关注其对吞咽、气道保护与发声功能的意义。",
+      "title": "A geometric morphometric approach to variation in hyolaryngeal position during neck flexion in healthy adults",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70438",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "American Journal of Biological Anthropology, Volume 192, Issue 1, January 2027.",
+      "authors": [],
+      "doi": "10.1002/ajpa.70379",
+      "id": "doi:10.1002/ajpa.70379",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《封面与编辑委员会》：这是《美国生物人类学杂志》2027年1月第192卷第1期的封面与编委会信息，可供了解该期期刊的编辑团队与出版概况。",
+      "title": "Cover &amp; Editorial Board",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70379",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objective</jats:title>\n                    <jats:p>This study aims to present an open‐access dataset of high‐resolution microCT images of squirrel monkey crania derived from historically significant experimental studies on postnatal protein deficiency conducted over 30 years ago within the framework of the New Physical Anthropology, and to demonstrate its utility for investigating questions in biological anthropology, including the effects of postnatal malnutrition on brain development.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Material and Methods</jats:title>\n                    <jats:p>\n                      The dataset consists of microCT scans of 40 squirrel monkey (\n                      <jats:styled-content style=\"fixed-case\">\n                        <jats:italic>Saimiri boliviensis</jats:italic>\n                      </jats:styled-content>\n                      ) crania derived from historical experiments on postnatal protein deficiency in captive‐born animals in Argentina. It includes control and protein‐restricted groups with varying timing and intensity of dietary manipulation. As an example of its application, endocasts were reconstructed from microCT data and quantified using landmarks and semilandmarks, and geometric morphometric analyses were performed to assess size and shape variation among experimental groups.\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Analyses of 40 endocasts indicate that most variation in size and shape is driven by age and severe postnatal protein restriction. Individuals in the extreme low‐protein group show significantly smaller endocasts, while shape differences are mainly characterized by a clear separation between juveniles and adults, with partial overlap among adult dietary groups.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>Overall, the dataset highlights the value of revisiting legacy experimental material produced by biological anthropologists to address new questions in cranial growth using contemporary methods.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "J. B. Romero",
+        "J. B. Romero, S. M. Seguel, V. Dressino, P. N. Gonzalez, S. I. Perez, J. Barbeito‐Andrés",
+        "J. Barbeito‐Andrés",
+        "P. N. Gonzalez",
+        "S. I. Perez",
+        "S. M. Seguel",
+        "V. Dressino"
+      ],
+      "doi": "10.1002/ajpa.70429",
+      "id": "doi:10.1002/ajpa.70429",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《源自经典营养不良实验的松鼠猴颅骨开放获取显微计算机断层扫描数据集》：该研究公开了40只松鼠猴颅骨的高分辨率显微CT图像，涵盖对照组与不同时期和强度的蛋白质限制组，并示例重建颅内模进行几何形态测量，发现极端低蛋白组颅内模显著较小，为利用当代方法重新审视历史实验材料研究颅骨生长提供了宝贵资源。",
+      "title": "Open‐Access Micro Computed Tomography (\n                    <scp>microCT</scp>\n                    ) Imaging of a Squirrel Monkey Cranium Dataset Derived From Classic Malnutrition Experiments",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70429",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The swordfish,\n                    <jats:italic>Xiphias gladius</jats:italic>\n                    , is an iconic pelagic predator that inhabits the mesopelagic zone during the day, where it hunts prey under dim light conditions. However, almost nothing is known about its olfactory system. The gross morphology and fine structure of the swordfish olfactory organ were investigated using fine dissection, light microscopy and both scanning and transmission electron microscopy, and compared with those of other teleosts within a phylogenetic framework. The incurrent nostril of swordfish is surrounded by a forward‐facing funnel‐like flap, whereas the large excurrent nostril lies dorso‐caudal to it. No ventilatory sac was observed. The olfactory organ is circular with about 34 lamellae radiating from a short midline raphe. The olfactory sensory epithelium (mean area of 4.4 mm\n                    <jats:sup>2</jats:sup>\n                    per lamellar surface) occupies about 50% of the lamellar surface and forms a large continuous epithelium, embedded with numerous discrete, oval islands of non‐sensory epithelium. Ciliated (mean density of 46,800 mm\n                    <jats:sup>−2</jats:sup>\n                    ) and microvillous (mean density of 3800 mm\n                    <jats:sup>−2</jats:sup>\n                    ) olfactory receptor neurons populate the sensory epithelium at a density ratio of 13:1, and the rosette of one individual was estimated to contain ~20 million olfactory receptor neurons. The circular rosette and the sensory epithelial topography of swordfish are shared with the distantly related tunas, suggesting convergence associated with a fast, continuously swimming pelagic lifestyle. Within the Carangiformes, the striped marlin, jacks, and dolphinfish share this topography, whereas the barracuda, archerfish, and flatfishes do not. The results suggest that swordfish rely on forward swimming to ventilate their nasal chamber and possess a well‐developed olfactory organ.\n                  </jats:p>",
+      "authors": [
+        "Bonnie J. Holmes",
+        "Caroline C. Kerr",
+        "Julian Pepperell",
+        "Lucille Chapuis",
+        "Myoung‐Hoon Ha",
+        "Myoung‐Hoon Ha, Julian Pepperell, Bonnie J. Holmes, Caroline C. Kerr, Lucille Chapuis, Travis L. Dutka, Shaun P. Collin",
+        "Shaun P. Collin",
+        "Travis L. Dutka"
+      ],
+      "doi": "10.1002/ar.70439",
+      "id": "doi:10.1002/ar.70439",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《剑鱼（剑鱼科，真骨鱼类）的嗅觉器官：鼻腔大体形态及嗅觉受体神经元的超微结构特征与拓扑分布》：该研究通过精细解剖与光镜、扫描及透射电镜，首次系统描述剑鱼嗅觉器官的形态与超微结构，发现其嗅觉感觉上皮面积大、纤毛与微绒毛嗅觉受体神经元密度比达13:1，单个嗅玫瑰体约含2000万个嗅觉受体神经元，并提示其依靠前游通气、嗅觉器官发达，且圆形嗅玫瑰体与感觉上皮分布与…",
+      "title": "The olfactory organ of the swordfish,\n                    <i>Xiphias gladius</i>\n                    (\n                    <scp>Xiphiidae</scp>\n                    ,\n                    <scp>Teleostei</scp>\n                    ): Gross morphology of the nasal chamber and both ultrastructural characterization and topographic distribution of olfactory receptor neurons",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70439",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Computed tomography (CT) has provided non‐destructive avenues for revealing endocranial structures in fossil cynodonts for over two decades. However, palaeoneurological studies remain taxonomically biased, with early‐diverging gomphodontians being comparatively understudied, limiting our understanding of neurosensory evolution across the cynodont radiation. Here, we present the first modern, detailed palaeoneurological description of\n                    <jats:italic>Diademodon tetragonus</jats:italic>\n                    , a gomphodontian cynodont from the Middle Triassic of Gondwana. CT segmentation enabled three‐dimensional reconstructions of the cranial endocast, inner ear, nasal cavity, and associated neurovascular structures, including the maxillary canal. These are compared within a broad comparative framework spanning early‐diverging cynodonts to more well‐nested gomphodontians, probainognathians, and mammaliaforms. The endocranial morphology reveals inner ear structures consistent with sensitivity to low‐frequency sound. Relatively small olfactory bulbs suggest diurnality, and are distinctly separated by a median ridge. Maxillary canal morphology indicates a snout adapted for direct tactile interaction with the environment rather than whisker‐based sensing. Ontogenetic comparisons further suggest that\n                    <jats:italic>Diademodon</jats:italic>\n                    may represent one of the earliest occurrences of parietal foramen closure during growth within Cynodontia. These features indicate that\n                    <jats:italic>Diademodon</jats:italic>\n                    exhibits a largely early‐diverging cynodont sensory organization, while also displaying characteristics typically seen in more derived forms, supporting a gradual evolution of neurosensory morphology.\n                  </jats:p>",
+      "authors": [
+        "Charlotte M. Bird",
+        "Stephan Lautenschlager",
+        "Thomas P. Ducrey",
+        "Thomas P. Ducrey, Charlotte M. Bird, Stephan Lautenschlager"
+      ],
+      "doi": "10.1002/ar.70432",
+      "id": "doi:10.1002/ar.70432",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《通过计算机断层扫描揭示三叠纪犬齿兽类四角冠齿兽的古神经学》：该研究利用CT三维重建四角冠齿兽的颅腔内模、内耳、鼻腔及上颌管等结构，发现其内耳对低频声音敏感、嗅球较小且被中脊分隔、吻部适于直接触觉接触而非胡须感知，并提示其可能是犬齿兽类中顶孔在生长过程中闭合的最早实例之一，为理解犬齿兽类神经感官形态的渐进演化提供了新证据。",
+      "title": "The palaeoneurology of the Triassic cynodont\n                    <i>Diademodon tetragonus</i>\n                    unveiled through computed tomography",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70432",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Neuropeptide Y (NPY), a key modulator of stress resilience, is known to oppose the excitatory influence of corticotropin‐releasing factor (CRF), a neuropeptide central to regulating the stress response. Although NPY and CRF are both expressed in the central nucleus of the amygdala (CeA), the cellular substrates mediating their interaction within this region have remained unclear. In this study, we performed dual immunofluorescence and electron microscopy to investigate the anatomical relationship between NPY and CRF in the CeA of naïve, unstressed male rats. Immunofluorescence revealed the distribution of NPY‐immunoreactivity in varicose processes which are in close apposition with CRF‐expressing neurons in the CeA, suggesting potential sites of interaction. At the ultrastructural level, NPY was visualized using immunoperoxidase, while CRF was identified through immunogold‐silver labeling. NPY was found in large axon terminals containing dense‐core and synaptic vesicles which formed synaptic specialization with CRF‐labeled dendrites. Of NPY‐labeled axon terminals forming discernable synapses, 88% established symmetric, inhibitory‐type synapses with CRF‐labeled dendrites. These findings provide ultrastructural evidence of direct synaptic relationship between NPY‐containing axon terminals and CRF‐containing dendrites within the rat CeA. The predominance of symmetric synaptic contacts suggests a potential anatomical substrate for inhibitory modulation of CRF‐containing neurons by NPY, although the functional significance of these interactions remains to be elucidated.</jats:p>",
+      "authors": [
+        "Beverly A. S. Reyes",
+        "Joy Onyekachi",
+        "Joy Onyekachi, Tenzing Lhamo, Ruxu Zhai, Prashant Badgujar, Yibin Xu, Nina Petrova, Ole V. Mortensen, Beverly A. S. Reyes",
+        "Nina Petrova",
+        "Ole V. Mortensen",
+        "Prashant Badgujar",
+        "Ruxu Zhai",
+        "Tenzing Lhamo",
+        "Yibin Xu"
+      ],
+      "doi": "10.1002/ar.70423",
+      "id": "doi:10.1002/ar.70423",
+      "publication_date": "2026-12-29",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:The Anatomical Record"
+      ],
+      "summary": "《大鼠杏仁中央核中神经肽Y与促肾上腺皮质激素释放因子系统的超微结构组织》：该研究利用双重免疫荧光和电镜观察未受应激雄性大鼠杏仁中央核内NPY与CRF的解剖关系，发现NPY标记轴突终末与CRF标记树突形成直接突触，其中88%为对称性抑制型突触，为NPY抑制性调控CRF神经元提供了超微结构证据，值得关注。",
+      "title": "Ultrastructural organization of neuropeptide Y and corticotropin‐releasing factor systems in the rat central nucleus of the amygdala",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70423",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>This study evaluated the effects of probiotic, astaxanthin, and quercetin supplementation during a barley‐induced forced molting program on bone morphometric characteristics across successive production stages. Forced molting was induced without feed withdrawal by feeding whole barley ad libitum for 14 days. During the subsequent 14‐day recovery period, hens received either a control diet or diets supplemented with probiotics, astaxanthin, or quercetin. Bone samples were collected from a total of 120 hens at four production periods: the end of the first laying period, after the barley‐feeding period, at the onset of the second laying period, and at peak egg production. The antebrachium, carpometacarpus, femur, tarsometatarsus, and tibiotarsus were evaluated using computed tomography‐based three‐dimensional reconstruction, geometric morphometric analysis, and conventional morphometric analysis of bone surface area and volume. The greatest geometric shape variation was observed in the antebrachium and tarsometatarsus. Significant antebrachial shape variation occurred in all supplemented groups, whereas no overall temporal effect was detected in the control group. The tarsometatarsus showed consistent production stage‐related variation across all experimental groups. In contrast, femoral morphology remained highly stable, whereas the carpometacarpus and tibiotarsus exhibited significant temporal shape variation across all experimental groups, albeit less extensive than that observed in the antebrachium and tarsometatarsus. The onset of the second laying period appears to represent a critical stage of skeletal remodeling, whereas the effects of probiotic supplementation appear to be limited to bone size‐related characteristics rather than overall bone shape and require confirmation in studies including densitometric and biomechanical measurements.</jats:p>",
+      "authors": [
+        "Barış Batur",
+        "Caner Bakıcı",
+        "Esin Ebru Onbaşılar",
+        "Ezgi Deniz Mavili",
+        "Hilal Çapar Akyüz",
+        "İhsan Berat Kılıçlı",
+        "Necmettin Ünal",
+        "Sakine Yalçın",
+        "Tuncay Güntay",
+        "Umut Can Gündoğar"
+      ],
+      "doi": "10.1002/ar.70435",
+      "id": "doi:10.1002/ar.70435",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《益生菌、虾青素和槲皮素补充对强制换羽程序中蛋鸡连续生产阶段骨骼形态特征的影响》：该研究以全大麦自由采食诱导强制换羽，比较益生菌、虾青素和槲皮素补充对蛋鸡前臂骨、腕掌骨、股骨、跗跖骨和胫跗骨形态的影响，发现第二产蛋期开始可能是骨骼重塑的关键阶段，益生菌的作用似乎限于骨骼大小相关特征，值得关注蛋鸡换羽期骨骼健康的研究者阅读。",
+      "title": "Effects of probiotic, astaxanthin, and quercetin supplementation during a forced molting program on skeletal morphometric characteristics of laying hens across successive production stages",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70435",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Rhynchosaurs were abundant components of Triassic terrestrial ecosystems in southwestern Pangea, representing the main large‐bodied herbivores in several assemblages. However, their postcranial anatomy remains comparatively poorly known. Here, we describe the hindlimb osteology of two rhynchosaur specimens (CAPPA/UFSM 0435 and CAPPA/UFSM 0436) from the Carnian\n                    <jats:italic>Hyperodapedon</jats:italic>\n                    Assemblage Zone of the Candelária Sequence, southern Brazil, and compare their morphology with that of other hyperodapedontines. The specimens preserve most of the hindlimb, including the femur, tibia, fibula, astragalus, calcaneum, distal tarsals, metatarsals, and phalanges. Their morphology is generally consistent with Hyperodapedontinae, while also revealing features that expand the known postcranial variation of the group. Particularly, CAPPA/UFSM 0435 bears a prominent tibial crest and rugose depression associated with extensor musculature, whereas both specimens show partial fusion between the astragalus and centrale, a poorly developed posteromedial astragalar prominence, and a weakly defined astragalocalcaneal canal. CAPPA/UFSM 0436 also preserves all four distal tarsals, allowing the first detailed characterization of the complete hind autopodium of a Brazilian\n                    <jats:italic>Hyperodapedon‐</jats:italic>\n                    like rhynchosaur. Although some features may have phylogenetic relevance, the absence of associated cranial elements and limited comparative material preclude a precise taxonomic assignment. These specimens provide new data on rhynchosaur postcranial morphology and highlight the need for additional associated material to distinguish taxonomic variation from intraspecific and taphonomic sources of morphological disparity.\n                  </jats:p>",
+      "authors": [
+        "Alexia De Los Santos Echevarria",
+        "Maurício S. Garcia",
+        "Rodrigo T. Müller"
+      ],
+      "doi": "10.1002/ar.70441",
+      "id": "doi:10.1002/ar.70441",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《巴西南部上三叠统新喙头龙标本的后肢骨骼学》：该研究描述了两件来自巴西南部卡尼期Hyperodapedon组合带的喙头龙标本的后肢骨骼，并与其它Hyperodapedontinae类群比较，揭示了胫骨嵴、距骨与中央骨部分愈合等特征，扩展了该类群颅后骨骼的已知变异范围，值得关注三叠纪喙头龙颅后解剖的研究者阅读。",
+      "title": "Hindlimb osteology of new rhynchosaur specimens from the Upper Triassic of southern Brazil",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ar.70441",
+      "venue": "The Anatomical Record",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:p>The construction of a double‐track railway, the East Link, between Järna and Linköping, eastern south‐central Sweden, has motivated extensive archaeological investigations along the planned track. To describe changes in shoreline configuration along the coast of Södermanland County, which is crossed by the railway, nine isolation basins have been investigated. Based on diatom analysis and radiocarbon dating of terrestrial macrofossils, the isolation ages of the basins have been determined and two shore displacement curves from the northern and central parts of the area have been constructed. These show a rapid regression of the shoreline following deglaciation, slowing down around 9.2 cal. ka BP as a result of accelerated global sea‐level rise. The transition to the brackish waters of the Littorina Sea occurs at 8.15 cal. ka BP in the area, and the first Littorina transgression culminates between 8.0 and 7.9 cal. ka BP. After the transgression, a near‐steady but reducing regression follows until the present day. The isobase for the maximum Littorina Sea level in this region shows a NE‐SW extent and is determined to ~50 m a.s.l. The data presented correspond well to records of global sea‐level change and can further be used to improve models of shore displacement and isostatic adjustment.</jats:p>",
+      "authors": [
+        "Anna Plikk",
+        "Jan Risberg",
+        "Jonas Bergman"
+      ],
+      "doi": "10.1111/bor.70106",
+      "id": "doi:10.1111/bor.70106",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《瑞典中南部东海岸南曼兰县全新世海岸线变迁》：该研究通过九个隔离盆地的硅藻分析与陆生大化石放射性碳测年，重建了南曼兰县北部和中部的两条海岸线变迁曲线，揭示冰消期后海岸线快速后退、约9.2 cal. ka BP因全球海平面加速上升而放缓，以及8.15 cal. ka BP向利托里纳海咸淡水过渡和8.0至7.9 cal. ka BP首次海侵高峰，并确定该区域利…",
+      "title": "Holocene shore displacement along the coast of Södermanland County, eastern south‐central Sweden",
+      "topics": [],
+      "url": "https://doi.org/10.1111/bor.70106",
+      "venue": "Boreas",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:0dd95b9872373eca5e3c354f419a1355fdba2eeb4af2d0af1ac6b3f4f6475b39",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《晚更新世—全新世拉乔拉洞穴的遗址形成及其沿海资源利用背景补充信息与补充数据1》：该文献围绕拉乔拉洞穴晚更新世至全新世的遗址形成过程展开，并将其置于沿海资源利用的背景中考察，适合关注洞穴遗址堆积与海岸带资源开发关系的研究者参考。",
+      "title": "Supplementary Information and Supplementary Data 1 for: Late Pleistocene-Holocene site formation at La Chora Cave in the context of coastal resource exploitation ...",
+      "topics": [
+        "site formation"
+      ],
+      "url": "https://investigacion.ubu.es/documentos/6b1afaa37ae8ef17dfdfb99c",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:8efa65b79200af80d5f24e14f23856736b0562ecd0520442ba2cc359800d67ea",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《雷丁遗址：科罗拉多州圣路易斯谷北部边界的福尔瑟姆石器技术》：该研究聚焦圣路易斯谷北部边界的福尔瑟姆石器技术，为理解这一地区史前人类的石器制作与使用提供了考古学视角，值得对北美史前考古和石器技术感兴趣的读者关注。",
+      "title": "The Reddin Site: Folsom Lithic Technology in the Northern Frontier of the San Luis Valley, Colorado",
+      "topics": [
+        "lithic technology"
+      ],
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/20555563.2026.2773772",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:aad8b094ddcbea33572337b70485887911335fec9b7b6a75fa4efb3b3ac98675",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《尼安德特人与智人股骨的不同生物力学模型：来自曲率和截面特性的启示》：该研究通过股骨曲率与截面特性比较尼安德特人和智人的股骨生物力学模型，有助于理解两者在骨骼力学适应上的差异。",
+      "title": "Distinct biomechanical models of the femur among Neandertals and Homo sapiens: Insights from curvature and cross‐sectional properties",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://anatomypubs.onlinelibrary.wiley.com/doi/abs/10.1002/ar.70415&hl=zh-CN&sa=X&d=2512898921607681622&ei=f_U0a-u6HfqY6rQP8YXZOQ&scisig=AC6f9edOZSbFuse_BqMvrbCCZa2t&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=3&folt=rel",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:12fb4731b885f12c501b255a7c8b524c8329e97b74910e62afa166ec9faa20db",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《阿伦东克最终旧石器时代遗址周边景观演化的年代学建立（比利时东北部）：初步结果》：该研究尝试为阿伦东克最终旧石器时代遗址周边景观演化建立年代序列，并报告初步结果，可供关注旧石器时代晚期遗址环境背景与年代学方法的读者参考。",
+      "title": "ESTABLISHING A CHRONOLOGY FOR LANDSCAPE EVOLUTION AROUND A FINAL PALAEOLITHIC SITE AT ARENDONK-*. 1'-(NE BELGIUM): FIRST RESULTS ...",
+      "topics": [],
+      "url": "https://www.academia.edu/download/136202471/5_Derese.pdf",
+      "venue": "",
+      "work_type": ""
+    },
+    {
+      "abstract": "",
+      "authors": [],
+      "doi": "",
+      "id": "paperfp:3bc534d1cc8e24978267be6dd2f1ab32a07c298757d436951e71b1e8d5b8c72c",
+      "publication_date": "",
+      "sources": [
+        "scholar_email"
+      ],
+      "summary": "《石器时代挪威北部的猎人—渔夫板岩刀：通过使用痕迹与残留物分析考察工具功能》：该研究以挪威北部石器时代的板岩刀为对象，借助使用痕迹与残留物分析探讨其工具功能，适合关注史前工具功能与微痕分析的读者。",
+      "title": "Hunter-Fisher Slate Knives From Stone Age Northern Norway: Tool Functions Examined Through Use-Wear And Residue Analyses",
+      "topics": [],
+      "url": "https://scholar.google.com.hk/scholar_url?url=https://www.tandfonline.com/doi/pdf/10.1080/00293652.2026.2772030&hl=zh-CN&sa=X&d=10628689042508609412&ei=f_U0a-u6HfqY6rQP8YXZOQ&scisig=AC6f9ecUgAgjZrF4cwxaZApDOTjp&oi=scholaralrt&hist=cauAAVQAAAAJ:13123906264898342985:AC6f9ec3F0LShTH8nZfFMy_OyZJy&html=&pos=6&folt=rel",
+      "venue": "",
+      "work_type": ""
+    }
+  ],
+  "schema_version": 1
+}
