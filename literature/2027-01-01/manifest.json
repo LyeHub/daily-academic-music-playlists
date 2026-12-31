@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "abstract": "<jats:p xml:lang=\"en\">Miocene Anatolia occupied a pivotal position at the intersection of Africa, Europe, and Asia, functioning not merely as a passive geographic bridge but potentially as a dynamic ecological filter shaped by tectonic restructuring, climatic instability, and environmental heterogeneity. Recent paleoanthropological and paleontological discoveries increasingly highlight the significance of the Anatolian peninsula in discussions of hominoid evolution and Eastern Mediterranean paleobiogeography. Nevertheless, the region remains underrepresented in broader narratives of Miocene hominoid adaptation and dispersal. This narrative review evaluates the paleoanthropological importance of Miocene Anatolia through an integrated examination of paleobiogeography, paleoecology, biodiversity dynamics, and vertebrate paleontology. Particular attention is given to the role of habitat mosaics, faunal turnover, aridification, and refugial environments in relation to hominoid persistence and ecological flexibility. By integrating evidence from hominoid localities, large mammal assemblages, micromammal communities, and paleoenvironmental reconstructions, this article reevaluates the paleoanthropological significance of Miocene Anatolia and considers how regional environmental dynamics may have influenced hominoid evolution, ecological adaptation, and biogeographic connectivity. Working definitions are proposed for distinguishing an ecological filter from a geographic barrier, a dispersal corridor, and a refugium, and competing interpretations of the phylogenetic position of the Anatolian taxa are considered.</jats:p>",
+      "authors": [
+        "Selcen İlbey İren"
+      ],
+      "doi": "10.33613/antropolojidergisi.1980558",
+      "id": "doi:10.33613/antropolojidergisi.1980558",
+      "publication_date": "2026-12-31",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《中新世安纳托利亚作为生态过滤器：古环境异质性与人猿超科演化》：该综述整合古生物地理、古生态、生物多样性动态与脊椎动物古生物学证据，重新评估安纳托利亚在中新世人猿超科适应与扩散中的作用，并区分生态过滤器与地理屏障、扩散走廊和避难所，值得关注古环境异质性如何影响人猿超科演化与生物地理连通性的读者阅读。",
+      "title": "Miocene Anatolia as an Ecological Filter: Paleoenvironmental Heterogeneity and Hominoid Evolution",
+      "topics": [
+        "paleoenvironment"
+      ],
+      "url": "https://doi.org/10.33613/antropolojidergisi.1980558",
+      "venue": "Antropoloji",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "",
+      "authors": [
+        "Takahiro Kojima"
+      ],
+      "doi": "10.2517/prpsj.260036",
+      "id": "doi:10.2517/prpsj.260036",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "crossref"
+      ],
+      "summary": "《基于上新世硅藻对日本三重县长谷丘陵北部东海群龟山组的地层再审视：兼论非海相硅藻生物地层学的实用性》：该研究利用上新世硅藻重新审视龟山组地层划分，并探讨非海相硅藻生物地层学的应用价值，适合关注地层学与微体古生物地层对比的读者参考。",
+      "title": "Stratigraphic re-examination of the Kameyama Formation of the Tokai Group in the northern Hase Hills, Mie, Japan, based on Pliocene diatoms: implications for the utility of non-marine diatom biostratigraphy",
+      "topics": [
+        "stratigraphy"
+      ],
+      "url": "https://doi.org/10.2517/prpsj.260036",
+      "venue": "Paleontological Research",
+      "work_type": "journal-article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Variation in dental plasticity may be related to strategies in life history tradeoffs as a response to stress during fetal development. Fluctuating asymmetry (FA), random deviation in antimeric structures, reflects gestational stress when estimated from specific dental traits. This study evaluated FA against environmental temperature exposure to isolate discrete periods when stress is encoded in developing dental tissues.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>Serial dental casts of deciduous and permanent dentitions were measured from child participants (81 females and 91 males) of the longitudinal Burlington Growth Study. FA was calculated separately for deciduous and permanent teeth from molar intercuspal distances and mesiodistal diameters of incisors. Mean temperatures in each trimester were tested as predictive variables of FA using multiple regression, separated by sex.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      For males, only permanent dental FA was associated with increased temperatures in the fourth and fifth prenatal months (\n                      <jats:italic>p</jats:italic>\n                       &lt; 0.05). For females, only deciduous dental FA was significantly associated with increased temperature in the second and third prenatal months (\n                      <jats:italic>p</jats:italic>\n                       &lt; 0.5).\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>Results are consistent with clinical literature showing sex‐biased investment in fetal growth where females invest more in body weight in the second trimester compared to the first and third, while the reverse is true for males. Dental morphological plasticity may be greatest during periods when somatic investment is restricted. Sex and window of exposure likely impact stress‐related plasticity, but evidence is often hidden by later development. Analyzing permanent and deciduous dentitions together offers a unique approach to understanding stress experiences and patterns of plasticity.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "Emily Moes"
+      ],
+      "doi": "10.1002/ajpa.70434",
+      "id": "doi:10.1002/ajpa.70434",
+      "publication_date": "2026-12-31",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《胎儿发育期的牙齿可塑性——从波动不对称性视角观察》：该研究利用伯灵顿生长研究的乳牙与恒牙序列模型，以波动不对称性为指标，检验孕期各三月平均气温与牙齿发育压力的关联，发现男性恒牙不对称性与孕第四、五月高温相关，女性乳牙不对称性与孕第二、三月高温相关，为理解胎儿期压力暴露的时间窗口与性别差异提供了独特视角。",
+      "title": "Dental Plasticity During Fetal Development—A View Through Fluctuating Asymmetry",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70434",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    },
+    {
+      "abstract": "<jats:title>ABSTRACT</jats:title>\n                  <jats:sec>\n                    <jats:title>Objectives</jats:title>\n                    <jats:p>Flexor sheath ridges of the proximal phalanges serve as the attachment site of the A2 pulley ligament, which is integral to the function of the primary flexor tendons. This feature exhibits significant morphological variation across primates and “Validated Enthesis‐based Reconstruction of Activity” (VERA) 2.0 is a novel framework for quantifying patterns of entheseal surface modification reflecting habitual loading. The objective of our study is to assess the utility of VERA in characterizing variation across primate hands by investigating the four entheses of each manual proximal phalanx (16 total), including the A2 ligaments and the intrinsic hand musculature.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Materials and Methods</jats:title>\n                    <jats:p>We use VERA 2.0 to analyze the entheseal attachments of the proximal phalanges I–IV. Our primate models were obtained from the MorphoSource database. Eight muscle insertions and eight ligament attachment sites were chosen to evaluate how morphological variation in primates relates to differences in locomotion. The total sample size included 91 primate specimens from 40 species representing 27 genera.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>Entheseal delineation and quantification using VERA 2.0 was both precise and repeatable across primates, indicating it is an effective method for analyzing interspecific variation. Overall, the observed variation in the patterning of phalange entheseal surface areas appears to reflect locomotor and phylogenetic differences across primates.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Discussion</jats:title>\n                    <jats:p>We found entheseal patterning was most apparent when comparing specific groups with clear locomotor differences. Additionally, maximizing the number of entheses for each specimen allows for a more effective comparative analysis of entheseal size patterning within the hand.</jats:p>\n                  </jats:sec>",
+      "authors": [
+        "John Hawks",
+        "Sarah Nicole Johnson",
+        "Sarah Nicole Johnson, John Hawks"
+      ],
+      "doi": "10.1002/ajpa.70421",
+      "id": "doi:10.1002/ajpa.70421",
+      "publication_date": "2026-12-30",
+      "sources": [
+        "crossref",
+        "rss",
+        "rss:American Journal of Biological Anthropology"
+      ],
+      "summary": "《灵长类近节指骨附着点比较形态学》：该研究运用VERA 2.0框架分析91件灵长类标本近节指骨I–IV的16处肌腱与韧带附着点，发现附着点表面面积模式可反映运动方式与系统发育差异，并表明VERA 2.0在跨物种比较中精确且可重复，值得关注灵长类手部功能形态与附着点重建方法的读者阅读。",
+      "title": "Comparative Morphology of Proximal Phalanx Entheses Across Primates",
+      "topics": [],
+      "url": "https://doi.org/10.1002/ajpa.70421",
+      "venue": "American Journal of Biological Anthropology",
+      "work_type": "journal_article"
+    }
+  ],
+  "schema_version": 1
+}

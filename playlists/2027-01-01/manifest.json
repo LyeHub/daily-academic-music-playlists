@@ -1,0 +1,98 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "artists": [
+        "Fleeting Forms"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "ep",
+      "title": "Fleeting Forms"
+    },
+    {
+      "artists": [
+        "Archive Dystopia"
+      ],
+      "release_date": "2026-12-30",
+      "release_type": "album",
+      "title": "Anno Domini 1045"
+    },
+    {
+      "artists": [
+        "SonnyJim",
+        "Rillflyninja"
+      ],
+      "release_date": "2026-12-25",
+      "release_type": "album",
+      "title": "Heavy Marinara"
+    },
+    {
+      "artists": [
+        "Die Gryn"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "single",
+      "title": "Climax (Extended Version)"
+    },
+    {
+      "artists": [
+        "Acidgvrl",
+        "Snwbass"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "album",
+      "title": "YOU STUPID PINK GIRL 3! (Ok, Can You Leave Me Alone?)"
+    },
+    {
+      "artists": [
+        "Nick Trovert"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "single",
+      "title": "The Past Is Gone (For Now)"
+    },
+    {
+      "artists": [
+        "3rdDK",
+        "TokimekiFM"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "single",
+      "title": "자정의 롱패딩"
+    },
+    {
+      "artists": [
+        "Neon Retro Compilations"
+      ],
+      "release_date": "2026-12-25",
+      "release_type": "album",
+      "title": "Dark Faders"
+    },
+    {
+      "artists": [
+        "Tape & Timber"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "single",
+      "title": "Hairline"
+    },
+    {
+      "artists": [
+        "lvndquist"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "ep",
+      "title": "Slow Moving"
+    },
+    {
+      "artists": [
+        "Ulver"
+      ],
+      "release_date": "2026-12-31",
+      "release_type": "album",
+      "title": "Neverland II"
+    }
+  ],
+  "playlist_name": "每日音乐 2027-01-01",
+  "schema_version": 1
+}
