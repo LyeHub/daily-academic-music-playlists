@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "artists": [
+        "And One"
+      ],
+      "release_date": "2026-12-31",
+      "release_type": "album",
+      "title": "Virgin Superstar"
+    },
+    {
+      "artists": [
+        "Petra Kapš"
+      ],
+      "release_date": "2026-10-02",
+      "release_type": "album",
+      "title": "TSUYU"
+    },
+    {
+      "artists": [
+        "Buddy DML"
+      ],
+      "release_date": "2027-01-02",
+      "release_type": "album",
+      "title": "RealLion"
+    },
+    {
+      "artists": [
+        "Naomi Kimpenu"
+      ],
+      "release_date": "2027-01-01",
+      "release_type": "single",
+      "title": "No Ordinary Love"
+    },
+    {
+      "artists": [
+        "ADÉLA"
+      ],
+      "release_date": "2026-12-31",
+      "release_type": "single",
+      "title": "Nasty Dirty Gross"
+    },
+    {
+      "artists": [
+        "Deadtrees"
+      ],
+      "release_date": "2026-02-19",
+      "release_type": "album",
+      "title": "New World"
+    }
+  ],
+  "playlist_name": "每日音乐 2027-01-02",
+  "schema_version": 1
+}
